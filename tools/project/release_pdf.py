@@ -7,16 +7,19 @@ and a successful search audit for every reference on every page.
 """
 from __future__ import annotations
 
+import csv
 import ctypes
 import hashlib
 from io import BytesIO
+import json
 import math
 import os
 from pathlib import Path
 import re
+import shutil
 import sys
 
-from circuit_io import children, one, properties, sexpr, value
+from circuit_io import children, one, properties, sexpr, source_files, value
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / 'vendor'))
 from pypdf import PdfReader, PdfWriter
@@ -33,6 +36,51 @@ PAPER_MM = {'A0': (1189, 841), 'A1': (841, 594), 'A2': (594, 420),
 
 class PdfEnhancementError(ValueError):
     pass
+
+
+def assembly_schematic(schematic, bom, board, variant, destination):
+    """Create plot-only sheets with the verified BOM values and fit flags."""
+    with Path(bom).open(encoding='utf-8-sig', newline='') as stream:
+        rows = [row for row in csv.DictReader(stream) if row['Board'] == board]
+    parts = {row['Reference']: row for row in rows}
+    require(parts and len(parts) == len(rows), 'Invalid board BOM: ' + board)
+
+    def serialize(item):
+        return '(' + ' '.join(map(serialize, item)) + ')' if isinstance(item, list) else item
+
+    def quote(text):
+        return json.dumps(text, ensure_ascii=False)
+
+    schematic, destination = Path(schematic), Path(destination)
+    seen = set()
+    for source in source_files(schematic):
+        require(source.parent == schematic.resolve().parent, 'Assembly sheet escapes native project')
+        tree = sexpr(source.read_text('utf-8-sig'))
+        for symbol in children(tree, 'symbol'):
+            fields = {value(prop[1]): prop for prop in children(symbol, 'property')}
+            ref = value(fields['Reference'][2])
+            if ref.startswith('#'):
+                continue
+            require(ref in parts and ref not in seen, 'Assembly BOM/schematic mismatch: ' + ref)
+            seen.add(ref)
+            row = parts[ref]
+            fit, nominal = row['Fit_' + variant], row['Value_' + variant]
+            require(fit in ('yes', 'no') and nominal.strip(), 'Invalid assembly BOM row: ' + ref)
+            fields['Value'][2] = quote(nominal if fit == 'yes' else 'DNP')
+            if 'MPN' in fields:
+                fields['MPN'][2] = quote(row['MPN_' + variant] if fit == 'yes' else '')
+            dnp = one(symbol, 'dnp')
+            require(dnp is not None, 'Missing native DNP flag: ' + ref)
+            dnp[1] = 'no' if fit == 'yes' else 'yes'
+        title = one(one(tree, 'title_block') or [], 'title')
+        if title is not None:
+            title[1] = quote(value(title[1]) + ' / ' + variant)
+        (destination / source.name).write_text(serialize(tree) + '\n', encoding='utf-8')
+    require(seen == set(parts), 'Assembly BOM has references missing from ' + board)
+    project = schematic.with_suffix('.kicad_pro')
+    if project.is_file():
+        shutil.copyfile(project, destination / project.name)
+    return destination / schematic.name
 
 
 def require(condition, message):

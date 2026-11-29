@@ -159,9 +159,9 @@ class NexusBundleTests(unittest.TestCase):
             for variant in BOARDVIEW_VARIANTS:
                 cad, _ = self.product.boardview_paths(board, variant)
                 members[self.product.key + '/output/current/' + cad] = b'CAD fixture'
-            if board.get('schematic'):
-                name = board['name']
-                members[self.product.key + '/output/current/' + name + '/' + name + '_schematic.pdf'] = b'PDF fixture'
+                if board.get('schematic'):
+                    pdf, _ = self.product.board_pdf_paths(board['name'], variant)
+                    members[self.product.key + '/output/current/' + pdf] = b'PDF fixture'
         return members
 
     def test_both_products_launch_correct_current_cad_and_pdf(self):
@@ -186,6 +186,9 @@ class NexusBundleTests(unittest.TestCase):
                         self.assertIn('start "" /D "%~dp0third_party\\NexusBV\\0.9" ', command)
                         self.assertIn('"%~dp0' + (key + '/output/current/' + cad).replace('/', '\\') + '"', command)
                         self.assertEqual(command.count('.pdf"'), 0 if board['name'] == 'SHIELD' else 1)
+                        if board.get('schematic'):
+                            pdf, _ = self.product.board_pdf_paths(board['name'], variant)
+                            self.assertIn('"%~dp0' + (key + '/output/current/' + pdf).replace('/', '\\') + '"', command)
 
     def test_launchers_reject_missing_exe_cad_or_pdf(self):
         original = self.launcher_members()

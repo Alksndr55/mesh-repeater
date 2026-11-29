@@ -81,7 +81,7 @@ def _parse(text):
             _require(t[1] not in data['components'], 'Duplicate GenCAD component: ' + t[1])
             current = {}
             data['components'][t[1]] = current
-        elif t[0] in ('PLACE', 'ROTATION', 'SHAPE', 'LAYER', 'DEVICE'):
+        elif t[0] in ('PLACE', 'ROTATION', 'SHAPE', 'LAYER', 'DEVICE', 'SHEET'):
             current[t[0]] = t[1:]
     for _, t in sections['SIGNALS']:
         if t[0] == 'SIGNAL':
@@ -242,6 +242,13 @@ def _repair(text, native, pcbnew, device_values=None):
                 ref = t[1]
             elif t[0] == 'DEVICE':
                 line = 'DEVICE ' + _quote(device_values[ref] if device_values is not None else native[ref].GetValue())
+            elif device_values is not None and t[0] == 'SHEET' and t[1].startswith(f'RefDes: {ref}, Value: '):
+                line = 'SHEET ' + _quote(f'RefDes: {ref}, Value: {device_values[ref]}')
+            elif (device_values is not None and t[0] == 'TEXT' and ref != native[ref].GetValue()
+                    and t[7] == native[ref].GetValue()):
+                fields = re.findall(r'"(?:[^"\\]|\\.)*"|\S+', line)
+                fields[7] = _quote(device_values[ref])
+                line = ' '.join(fields)
         output.append(line)
     _require(not any(remaining.values()), 'Native pads missing from GenCAD export')
     result = '\n'.join(output) + '\n'
@@ -343,6 +350,9 @@ def _validate(text, board, native, pcbnew, device_values=None):
         component = parsed['components'][ref]
         expected_value = device_values[ref] if device_values is not None else footprint.GetValue()
         _require(component['DEVICE'] == [expected_value], 'Component value mismatch: ' + ref)
+        if device_values is not None and 'SHEET' in component and component['SHEET'][0].startswith(f'RefDes: {ref}, Value: '):
+            _require(component['SHEET'] == [f'RefDes: {ref}, Value: {expected_value}'],
+                     'Component sheet value mismatch: ' + ref)
         position = tuple(float(v) * parsed['scale'] * sign for v, sign in zip(component['PLACE'], (1, -1)))
         _require(math.dist(position, _position(footprint.GetPosition(), pcbnew)) < 1e-5, 'Component position mismatch: ' + ref)
         expected_side = 'BOTTOM' if footprint.GetLayer() == pcbnew.B_Cu else 'TOP'

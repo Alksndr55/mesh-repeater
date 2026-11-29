@@ -17,6 +17,7 @@ import re
 import shutil
 import subprocess
 import sys
+import tempfile
 from urllib.parse import unquote, urlsplit
 import zipfile
 
@@ -24,7 +25,7 @@ from release_bom import verify_bom
 from release_watchdog import verify_watchdog
 from release_routing import verify_routing
 from release_boardview import export_boardview
-from release_pdf import enhance_schematic_pdf
+from release_pdf import assembly_schematic, enhance_schematic_pdf
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -430,17 +431,8 @@ class Product:
                 require(self.run([*args, '-o', file, pcb], name + ' native ' + side + ' SVG') and file.is_file(),
                         'Failed SVG export: ' + name + '/' + side)
                 artifacts[file.relative_to(self.output).as_posix()] = digest(file)
-            if board.get('schematic'):
-                file = out / (name + '_schematic.pdf')
-                require(self.run(['sch', 'export', 'pdf', '-o', file, self.path(board['schematic'])], name + ' schematic PDF')
-                        and file.is_file(), 'Failed schematic PDF: ' + name)
-                self.enhance_pdf(board['schematic'], file, name, artifacts)
-                artifacts[file.relative_to(self.output).as_posix()] = digest(file)
-        file = self.output / 'shared_schematic.pdf'
-        require(self.run(['sch', 'export', 'pdf', '-o', file, self.path(self.config['circuit']['schematic'])], 'common schematic PDF')
-                and file.is_file(), 'Failed common schematic PDF')
-        self.enhance_pdf(self.config['circuit']['schematic'], file, 'COMMON_CIRCUIT', artifacts)
-        artifacts[file.relative_to(self.output).as_posix()] = digest(file)
+        for record in self.pdf_records():
+            self.export_pdf(*record, artifacts, frozen)
         require(all(digest(self.path(p)) == h for p, h in frozen.items()), 'Source changed during export')
         proof = {'format_version': 1, 'product': self.key, 'version': self.version, 'status': 'PASS',
                  'kicad_version': self.args.kicad_version,
@@ -450,21 +442,43 @@ class Product:
         return proof
 
     def pdf_records(self):
-        return [(b['name'], b['name'] + '/' + b['name'] + '_schematic.pdf',
-                 b['name'] + '/' + b['name'] + '_pdf_clickmap.json')
-                for b in self.spec['boards'] if b.get('schematic')] + [
-                    ('COMMON_CIRCUIT', 'shared_schematic.pdf', 'shared_pdf_clickmap.json')]
+        return [(board['name'], variant, *self.board_pdf_paths(board['name'], variant))
+                for board in self.spec['boards'] if board.get('schematic')
+                for variant in BOARDVIEW_VARIANTS] + [
+                    ('COMMON_CIRCUIT', None, 'shared_schematic.pdf', 'shared_pdf_clickmap.json')]
 
-    def enhance_pdf(self, schematic, file, name, artifacts):
-        proof = enhance_schematic_pdf(self.path(schematic), file)
-        proof['schematic_sha256'] = {self.rel(Path(p)): h for p, h in proof['schematic_sha256'].items()}
-        proof.update(product=self.key, version=self.version, board=name)
-        proof_name = next(record[2] for record in self.pdf_records() if record[0] == name)
+    @staticmethod
+    def board_pdf_paths(name, variant):
+        stem = f'{name}/{name}_{variant}'
+        return stem + '_schematic.pdf', stem + '_pdf_clickmap.json'
+
+    def export_pdf(self, name, variant, pdf_name, proof_name, artifacts, frozen):
+        file = self.output / pdf_name
+        sources = {p: frozen[p] for p in self.dependencies[name]['schematics']}
+
+        def plot(schematic):
+            require(self.run(['sch', 'export', 'pdf', '-o', file, schematic], f'{name} {variant or "common"} schematic PDF')
+                    and file.is_file(), 'Failed schematic PDF: ' + pdf_name)
+            return enhance_schematic_pdf(schematic, file)
+
+        if variant is None:
+            proof = plot(self.path(self.config['circuit']['schematic']))
+        else:
+            board = next(board for board in self.spec['boards'] if board['name'] == name)
+            with tempfile.TemporaryDirectory(prefix='.assembly-pdf-', dir=self.output) as folder:
+                bom = self.spec['bom']
+                projected = assembly_schematic(self.path(board['schematic']), self.path(bom), name, variant, Path(folder))
+                proof = plot(projected)
+            proof['projected_schematic_sha256'] = {Path(p).name: h for p, h in proof['schematic_sha256'].items()}
+            proof['bom_sha256'] = frozen[bom]
+        proof.update(product=self.key, version=self.version, board=name, assembly_variant=variant,
+                     schematic_sha256=sources)
         write_json(self.output / proof_name, self.portable(proof))
         artifacts[proof_name] = digest(self.output / proof_name)
+        artifacts[pdf_name] = digest(file)
 
     def validate_pdf_clickmaps(self, exports, check):
-        for name, pdf_name, proof_name in self.pdf_records():
+        for name, variant, pdf_name, proof_name in self.pdf_records():
             for artifact in (pdf_name, proof_name):
                 expected = exports['artifacts_sha256'].get(artifact)
                 file = self.output / artifact
@@ -474,6 +488,8 @@ class Product:
             sources = {p: check['source_sha256'][p] for p in self.dependencies[name]['schematics']}
             require(proof.get('status') == 'PASS' and proof.get('product') == self.key
                     and proof.get('version') == self.version and proof.get('board') == name
+                    and proof.get('assembly_variant') == variant
+                    and (variant is None or proof.get('bom_sha256') == check['source_sha256'][self.spec['bom']])
                     and proof.get('pdf_sha256') == digest(self.output / pdf_name)
                     and proof.get('schematic_sha256') == sources
                     and proof.get('original_text_has_priority') is True
@@ -519,7 +535,8 @@ class Product:
                 cad, _ = self.boardview_paths(board, variant)
                 targets = [self.spec['root'] + '/output/current/' + cad]
                 if board.get('schematic'):
-                    targets.append(self.spec['root'] + '/output/current/' + name + '/' + name + '_schematic.pdf')
+                    pdf, _ = self.board_pdf_paths(name, variant)
+                    targets.append(self.spec['root'] + '/output/current/' + pdf)
                 for target in targets:
                     require(target in members, 'Missing NexusBV launcher target: ' + target)
                     require(not any(c in target for c in ('%', '"', '\r', '\n')),
@@ -605,8 +622,8 @@ class Product:
             'Для перехода со схемы дважды щёлкните по телу символа или его обозначению\n'
             '(например R15) в PDF внутри NexusBV. Имена цепей также доступны для поиска.\n'
             'Надписи внутри символа сохраняют свой поиск: нажимайте по свободной части тела.\n'
-            'PDF схемы находится рядом с CAD: <плата>_schematic.pdf; для SHIELD схемы нет.\n'
-            'PDF показывает общую схему; номиналы/FIT выбранной химии смотрите в CAD и BOM.\n'
+            'PDF схемы выбранной сборки находится рядом с CAD: <плата>_<вариант>_schematic.pdf.\n'
+            'Для SHIELD схемы нет. Общая схема также доступна в shared_schematic.pdf.\n'
             'Проверка: python tools/project/release.py check --product ' + self.key + '\n'
             'Пакет содержит выбранную аппаратную версию и общую схему/профили.\n'
             'Производственные пакеты, расчёты заказа, исторические снимки и среды сборки исключены.\n'

@@ -30,7 +30,7 @@
       "passed": true,
       "detail": {
         "returncode": 0,
-        "file": "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\v1\\audit\\current\\circuit\\COMMON.xml"
+        "file": "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\nexus-chemistry-fix\\main\\v1\\audit\\current\\circuit\\COMMON.xml"
       }
     },
     {
@@ -67,7 +67,7 @@
       "passed": true,
       "detail": {
         "returncode": 0,
-        "file": "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\v1\\audit\\current\\circuit\\v1_MAIN.xml"
+        "file": "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\nexus-chemistry-fix\\main\\v1\\audit\\current\\circuit\\v1_MAIN.xml"
       }
     },
     {
@@ -170,7 +170,6 @@
     "shared/schematic/LTO_Balancer.kicad_sch": "1b4f5384a7740ddc65490376bf0cd68f564d689d464a5c9af270fe2b61bd73ac",
     "shared/schematic/Meshcore.kicad_sym": "19d4253538c44e5035b8866fef46422965dbf2c815ba1079547e4142a655886c",
     "shared/schematic/Meshcore.pretty/BatteryHolder_Keystone_1060_1x2032.kicad_mod": "318b78aa5d1358a85ee459ab3066c94891e282421ccde246afc1680b9b5e97f9",
-    "shared/schematic/Meshcore.pretty/C_0603_1608Metric.kicad_mod": "b572d165cd408fc7f013191402e4b4032f46d5d5042c51f2c8e89db2f02a1e54",
     "shared/schematic/Meshcore.pretty/C_0805_2012Metric.kicad_mod": "0245e163141ea35355f5f869c5fbb49e9341062d4bf9fcfd2bc6828619e17b55",
     "shared/schematic/Meshcore.pretty/C_1206_3216Metric.kicad_mod": "f3edc714e67d7692a1b69be6d55d0510da3827e65e6e319a0f650d234eabc6df",
     "shared/schematic/Meshcore.pretty/CP_Elec_10x10.2.kicad_mod": "f168d5807d1652894dc96a4d313a880066dcec89e626523d0f15a3ff3040c895",
@@ -178,7 +177,6 @@
     "shared/schematic/Meshcore.pretty/D_SMB.kicad_mod": "6fda1a86ab98cd0e176e27f5bd08903ae616be6b07fdd2d009e8f565955e18b7",
     "shared/schematic/Meshcore.pretty/Ferrite_Murata_BLM21PG.kicad_mod": "05ade9b3116576a9570b4b78f95209b59094b27b3fe21d523016d959f61f564b",
     "shared/schematic/Meshcore.pretty/HT_RA62.kicad_mod": "fd2071032464197b8483f57a3e85ac808193e368e3865887e9ac70206697fe2b",
-    "shared/schematic/Meshcore.pretty/L_Coilcraft_XGL4020_471MEC.kicad_mod": "e3cbf76ae8fc3785af6ea3310443fe7e7981c184f1725e7985099b7182cab4dd",
     "shared/schematic/Meshcore.pretty/L_Coilcraft_XGL4020_471MEC_HandSolderUniversal.kicad_mod": "473b20fa7136b5122648a3611793aa0520de9c7f2236916fe187fa14f415b247",
     "shared/schematic/Meshcore.pretty/L_Sumida_CDRH127_LD.kicad_mod": "a980e32083b08ff442be4d6ae5eaebdaf8918529ab5bb2e1a0a1922e431a0bb7",
     "shared/schematic/Meshcore.pretty/L_Sumida_CDRH127_LDNP_101MC.kicad_mod": "0e84c55693e604a1f3e7f6dbe43986e627c869f02617824f32395cc501e3d6c3",
@@ -233,7 +231,7 @@
     "v1/design/Meshcore_NaIon/Watchdog.kicad_sch": "84fba5e49cd59e54f653a5f9f27f9a87562839e355849e18d4b2300af496542c"
   },
   "configuration_sha256": {
-    "project.json": "0198d3d59b78929e72e507aaa5a2f053eeb78a0512c8a6d7ae7538b6a519853d",
+    "project.json": "09d3d1ed6477ab372445bd842a15fba6932f1260ce7ce709e5c011c595b76d2b",
     "shared/variants.json": "613ad0c51151fb8e7d084b62813d2b1f00fbec0da3fb58ab32a7674b0fe74ac2"
   },
   "commands": [
@@ -245,8 +243,8 @@
         "--format",
         "kicadxml",
         "-o",
-        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\v1\\audit\\current\\circuit\\COMMON.xml",
-        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\shared\\schematic\\MeshRepeater.kicad_sch"
+        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\nexus-chemistry-fix\\main\\v1\\audit\\current\\circuit\\COMMON.xml",
+        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\nexus-chemistry-fix\\source\\Mesh_Repeater_v1.27\\shared\\schematic\\MeshRepeater.kicad_sch"
       ],
       "returncode": 0,
       "stdout": "",
@@ -261,11 +259,11 @@
         "--severity-all",
         "--exit-code-violations",
         "-o",
-        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\v1\\audit\\current\\circuit\\COMMON_erc.json",
-        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\shared\\schematic\\MeshRepeater.kicad_sch"
+        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\nexus-chemistry-fix\\main\\v1\\audit\\current\\circuit\\COMMON_erc.json",
+        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\nexus-chemistry-fix\\source\\Mesh_Repeater_v1.27\\shared\\schematic\\MeshRepeater.kicad_sch"
       ],
       "returncode": 0,
-      "stdout": "Найдено 0 нарушений\nОтчёт ERC сохранен в C:/Users/Alksndr/Desktop/codex/Meshcore/v1/audit/current/circuit/COMMON_erc.json\n",
+      "stdout": "Найдено 0 нарушений\nОтчёт ERC сохранен в C:/Users/Alksndr/Desktop/codex/Meshcore/output/nexus-chemistry-fix/main/v1/audit/current/circuit/COMMON_erc.json\n",
       "stderr": ""
     },
     {
@@ -276,8 +274,8 @@
         "--format",
         "kicadxml",
         "-o",
-        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\v1\\audit\\current\\circuit\\v1_MAIN.xml",
-        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\v1\\design\\Meshcore_NaIon\\Meshcore_NaIon.kicad_sch"
+        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\nexus-chemistry-fix\\main\\v1\\audit\\current\\circuit\\v1_MAIN.xml",
+        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\nexus-chemistry-fix\\source\\Mesh_Repeater_v1.27\\v1\\design\\Meshcore_NaIon\\Meshcore_NaIon.kicad_sch"
       ],
       "returncode": 0,
       "stdout": "",
