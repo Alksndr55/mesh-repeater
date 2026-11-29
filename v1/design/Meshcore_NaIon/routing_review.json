@@ -1,10 +1,10 @@
 {
   "format_version": 1,
   "status": "PASS",
-  "product_version": "v1.27",
-  "date": "2026-11-26",
-  "pcb_sha256": "2bfeed198162f9dbff2d4fe1f1bbf42338202a2093b40b03af518be6b4c98258",
-  "reviewer": "Codex: 2026-11-26 exact copper comparison and two-face review",
+  "product_version": "v1.28",
+  "date": "2026-11-29",
+  "pcb_sha256": "80dbc3c6420a821a3b1fa7c727c2e4761911442bc0aafb2df6a4f5d4c9aa47fa",
+  "reviewer": "Codex: TPS63802 two-face copper review, geometry delta, and KiCad parity",
   "reviewed_faces": [
     "F.Cu",
     "B.Cu"
@@ -417,5 +417,17 @@
       "electrical_reason": "Expanded L2 land conflicts with this 5 mm ground grid point"
     }
   ],
-  "current_revision_review": "C65 is on F.Cu, with a direct MCU_RESET segment and a thermal GND pad. Reviewed local filled copper on both sides; inherited tracks, vias and exception geometry compared with the previous revision."
+  "current_revision_review": "C65 is on F.Cu, with a direct MCU_RESET segment and a thermal GND pad. Reviewed local filled copper on both sides; inherited tracks, vias and exception geometry compared with the previous revision.",
+  "change_review": {
+    "previous_pcb_sha256": "2bfeed198162f9dbff2d4fe1f1bbf42338202a2093b40b03af518be6b4c98258",
+    "scope_ru": "SYS_PRE, SYS_LC_IN, площадки конденсаторов и R55. Проверены обе стороны, тепловые контакты и переходы. Добавлены локальные ответвления R75 и R76. Зазоры, вводы в площадки и геометрия 45/90 проверены.",
+    "ground_grid_change_mm": [
+      [
+        50,
+        70
+      ]
+    ],
+    "ground_grid_change_reason_ru": "Точка пересекалась с выводом измерительной цепи TP3. Смещение не потребовалось.",
+    "existing_tracks_and_vias_with_same_uuid_unchanged": true
+  }
 }

@@ -1,7 +1,7 @@
 {
   "project": "Meshcore_NaIon",
-  "revision": "v1.27",
-  "schematic_revision": "v1.27",
+  "revision": "v1.28",
+  "schematic_revision": "v1.28",
   "schematic_date": "2026-10-24",
   "board": {
     "width": 90,
@@ -955,7 +955,7 @@
     {
       "ref": "C12",
       "kind": "C",
-      "value": "10uF 16V X7R",
+      "value": "22uF 25V X5R",
       "nets": {
         "1": "BAT_SYS",
         "2": "GND"
@@ -964,13 +964,13 @@
       "x": 42.0,
       "y": 54.65,
       "rotation": 180.0,
-      "mpn": "CL21B106KOQNNNE",
+      "mpn": "CL21A226MAQNNNE",
       "lcsc": "",
-      "note": "Danomsk S4.6 approved substitution. Предлагается местный 16V Samsung, но Cin TPS63802 должен быть не менее 4µF эффективных при максимальном BAT=4,0V. Типовая кривая даёт около6,20µF; оценка с допуском/температурой около4,74µF. Это кандидат для квалификации, не гарантированное доказательство запаса.",
+      "note": "Local input bypass, BAT_SYS to GND.",
       "dnp": false,
       "group": "converter",
       "vendor": "Danomsk",
-      "vendor_url": "https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/194763-chip-kond-0805-x7r-10uf-10-16v-cl21b106koqnnne-cc0805-sam/",
+      "vendor_url": "https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/196759-chip-kond-0805-x5r-22uf-10-25v-cl21a226maqnnne-cc0805-sam/",
       "qualification": {
         "requirement": "Ceff >=4µF at BAT=4.0V across the accepted temperature/lifetime range",
         "ti_datasheet_url": "https://www.ti.com/lit/ds/symlink/tps63802.pdf",
@@ -992,9 +992,14 @@
       "assembly_default_dnp": false,
       "assembly": "Na-ion: FIT; LTO 2S: FIT",
       "fit_naion_no_cold": true,
-      "value_naion_no_cold": "10uF 16V X7R",
-      "mpn_naion_no_cold": "CL21B106KOQNNNE",
-      "native_layer": "F.Cu"
+      "value_naion_no_cold": "22uF 25V X5R",
+      "mpn_naion_no_cold": "CL21A226MAQNNNE",
+      "native_layer": "F.Cu",
+      "detailing": "0805 X5R, 22 uF, 25 V",
+      "value_naion": "22uF 25V X5R",
+      "mpn_naion": "CL21A226MAQNNNE",
+      "value_lto2s": "22uF 25V X5R",
+      "mpn_lto2s": "CL21A226MAQNNNE"
     },
     {
       "ref": "C13",
@@ -1075,7 +1080,7 @@
     {
       "ref": "C52",
       "kind": "C",
-      "value": "10uF 16V X7R",
+      "value": "22uF 25V X5R",
       "nets": {
         "1": "BAT_SYS",
         "2": "GND"
@@ -1084,13 +1089,13 @@
       "x": 42.0,
       "y": 52.25,
       "rotation": 180.0,
-      "mpn": "CL21B106KOQNNNE",
+      "mpn": "CL21A226MAQNNNE",
       "lcsc": "",
-      "note": "Second populated10uF16V0805 local input bypass, exactsamepartasC12. C53 remains DNP reserve. DC-bias engineering budget; qualify actual capacitance.",
+      "note": "Local input bypass, BAT_SYS to GND.",
       "dnp": false,
       "group": "converter",
       "vendor": "Danomsk",
-      "vendor_url": "https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/194763-chip-kond-0805-x7r-10uf-10-16v-cl21b106koqnnne-cc0805-sam/",
+      "vendor_url": "https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/196759-chip-kond-0805-x5r-22uf-10-25v-cl21a226maqnnne-cc0805-sam/",
       "schematic_uuid": "50733131-068e-509c-bad7-0016c1397cd3",
       "sheet_path": "/d05d4919-6348-5c78-8cfc-0476c0d7a5be/03ee4acb-a737-5c74-974d-bf1467f75f16",
       "fit_naion": true,
@@ -1098,53 +1103,30 @@
       "assembly_default_dnp": false,
       "assembly": "Na-ion: FIT; LTO 2S: FIT",
       "fit_naion_no_cold": true,
-      "value_naion_no_cold": "10uF 16V X7R",
-      "mpn_naion_no_cold": "CL21B106KOQNNNE",
-      "native_layer": "F.Cu"
-    },
-    {
-      "ref": "C53",
-      "kind": "C",
-      "value": "DNP",
-      "nets": {
-        "1": "BAT_SYS",
-        "2": "GND"
-      },
-      "footprint": "Meshcore:C_1206_3216Metric",
-      "x": 46.1,
-      "y": 51.3,
-      "rotation": 0.0,
-      "mpn": "",
-      "lcsc": "",
-      "note": "DNP reserve 1206 capacitor site directly in parallel with C12, BAT to GND. Capacitance and MPN are not selected; populate only after TPS63802 input transient qualification.",
-      "dnp": false,
-      "group": "converter",
-      "schematic_uuid": "4fe4dd63-fcb4-5e28-b06a-dc61142d5636",
-      "sheet_path": "/d05d4919-6348-5c78-8cfc-0476c0d7a5be/03ee4acb-a737-5c74-974d-bf1467f75f16",
-      "fit_naion": false,
-      "fit_lto2s": false,
-      "assembly_default_dnp": true,
-      "assembly": "Na-ion: DNP; LTO 2S: DNP",
-      "fit_naion_no_cold": false,
-      "value_naion_no_cold": "DNP",
-      "mpn_naion_no_cold": "",
-      "native_layer": "F.Cu"
+      "value_naion_no_cold": "22uF 25V X5R",
+      "mpn_naion_no_cold": "CL21A226MAQNNNE",
+      "native_layer": "F.Cu",
+      "detailing": "0805 X5R, 22 uF, 25 V",
+      "value_naion": "22uF 25V X5R",
+      "mpn_naion": "CL21A226MAQNNNE",
+      "value_lto2s": "22uF 25V X5R",
+      "mpn_lto2s": "CL21A226MAQNNNE"
     },
     {
       "ref": "C54",
       "kind": "C",
-      "value": "DNP",
+      "value": "22uF 25V X5R / DNP",
       "nets": {
         "1": "SYS_PRE",
         "2": "GND"
       },
-      "footprint": "Meshcore:C_1206_3216Metric",
-      "x": 45.5,
-      "y": 67.0,
-      "rotation": 180.0,
-      "mpn": "",
+      "footprint": "Meshcore:C_0805_2012Metric",
+      "x": 44.2,
+      "y": 63.15,
+      "rotation": -90.0,
+      "mpn": "CL21A226MAQNNNE",
       "lcsc": "",
-      "note": "DNP reserve 1206 capacitor site directly in parallel with C14, SYS_PRE to GND before L3. Capacitance and MPN are not selected; populate only after TPS63802 output stability qualification.",
+      "note": "Optional output 0805 site, SYS_PRE to GND. DNP at initial assembly.",
       "dnp": false,
       "group": "converter",
       "schematic_uuid": "0c25c6d7-d038-5060-97ab-743523e408ec",
@@ -1154,25 +1136,32 @@
       "assembly_default_dnp": true,
       "assembly": "Na-ion: DNP; LTO 2S: DNP",
       "fit_naion_no_cold": false,
-      "value_naion_no_cold": "DNP",
-      "mpn_naion_no_cold": "",
-      "native_layer": "F.Cu"
+      "value_naion_no_cold": "22uF 25V X5R / DNP",
+      "mpn_naion_no_cold": "CL21A226MAQNNNE",
+      "native_layer": "F.Cu",
+      "vendor": "Danomsk",
+      "vendor_url": "https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/196759-chip-kond-0805-x5r-22uf-10-25v-cl21a226maqnnne-cc0805-sam/",
+      "detailing": "0805 X5R, 22 uF, 25 V",
+      "value_naion": "22uF 25V X5R / DNP",
+      "mpn_naion": "CL21A226MAQNNNE",
+      "value_lto2s": "22uF 25V X5R / DNP",
+      "mpn_lto2s": "CL21A226MAQNNNE"
     },
     {
       "ref": "C55",
       "kind": "C",
-      "value": "DNP",
+      "value": "22uF 25V X5R / DNP",
       "nets": {
         "1": "SYS_PRE",
         "2": "GND"
       },
-      "footprint": "Meshcore:C_1206_3216Metric",
-      "x": 45.5,
-      "y": 69.7,
-      "rotation": 180.0,
-      "mpn": "",
+      "footprint": "Meshcore:C_0805_2012Metric",
+      "x": 46.22,
+      "y": 62.85,
+      "rotation": -90.0,
+      "mpn": "CL21A226MAQNNNE",
       "lcsc": "",
-      "note": "DNP reserve 1206 capacitor site directly in parallel with C14, SYS_PRE to GND before L3. Capacitance and MPN are not selected; populate only after TPS63802 output stability qualification.",
+      "note": "Optional output 0805 site, SYS_PRE to GND. DNP at initial assembly.",
       "dnp": false,
       "group": "converter",
       "schematic_uuid": "4981a20d-efab-59f8-bfc9-7ac3ed587e70",
@@ -1182,16 +1171,23 @@
       "assembly_default_dnp": true,
       "assembly": "Na-ion: DNP; LTO 2S: DNP",
       "fit_naion_no_cold": false,
-      "value_naion_no_cold": "DNP",
-      "mpn_naion_no_cold": "",
-      "native_layer": "F.Cu"
+      "value_naion_no_cold": "22uF 25V X5R / DNP",
+      "mpn_naion_no_cold": "CL21A226MAQNNNE",
+      "native_layer": "F.Cu",
+      "vendor": "Danomsk",
+      "vendor_url": "https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/196759-chip-kond-0805-x5r-22uf-10-25v-cl21a226maqnnne-cc0805-sam/",
+      "detailing": "0805 X5R, 22 uF, 25 V",
+      "value_naion": "22uF 25V X5R / DNP",
+      "mpn_naion": "CL21A226MAQNNNE",
+      "value_lto2s": "22uF 25V X5R / DNP",
+      "mpn_lto2s": "CL21A226MAQNNNE"
     },
     {
       "ref": "R13",
       "kind": "R",
       "value": "56k 1%",
       "nets": {
-        "1": "SYS_PRE",
+        "1": "FB_TRIM",
         "2": "FB_SYS"
       },
       "footprint": "Meshcore:R_0805_2012Metric",
@@ -1256,7 +1252,7 @@
       "kind": "R",
       "value": "40.2k 1%",
       "nets": {
-        "1": "BAT",
+        "1": "EN_TRIM",
         "2": "EN_UV"
       },
       "footprint": "Meshcore:R_0805_2012Metric",
@@ -2489,9 +2485,9 @@
         "1": "SYS_PRE"
       },
       "footprint": "Meshcore:TestPoint_Pad_D1.5mm",
-      "x": 49.5,
-      "y": 67.5,
-      "rotation": 0.0,
+      "x": 51.5,
+      "y": 70.85,
+      "rotation": 0,
       "mpn": "",
       "lcsc": "",
       "note": "No assemblycomponent",
@@ -4028,8 +4024,8 @@
       },
       "footprint": "Meshcore:R_Vishay_WSL2512_A3__A3_R55",
       "x": 47.0,
-      "y": 63.7,
-      "rotation": 0.0,
+      "y": 67.5,
+      "rotation": 0,
       "mpn": "WSL2512R0470FEA",
       "lcsc": "",
       "vendor": "ChipDip / Vishay",
@@ -5142,6 +5138,142 @@
       "value_naion_no_cold": "100nF 50V X7R",
       "mpn_naion_no_cold": "CL21B104KBCNNNC",
       "native_layer": "F.Cu"
+    },
+    {
+      "ref": "C67",
+      "kind": "C",
+      "value": "22uF 25V X5R / DNP",
+      "nets": {
+        "1": "SYS_PRE",
+        "2": "GND"
+      },
+      "footprint": "Meshcore:C_0805_2012Metric",
+      "x": 48.24,
+      "y": 62.85,
+      "rotation": -90.0,
+      "mpn": "CL21A226MAQNNNE",
+      "lcsc": "",
+      "note": "Optional output 0805 site, SYS_PRE to GND. DNP at initial assembly.",
+      "dnp": false,
+      "group": "converter",
+      "schematic_uuid": "b43cc877-5859-4c54-9783-4e6cd8c293f2",
+      "sheet_path": "/d05d4919-6348-5c78-8cfc-0476c0d7a5be/03ee4acb-a737-5c74-974d-bf1467f75f16",
+      "fit_naion": false,
+      "fit_lto2s": false,
+      "assembly_default_dnp": true,
+      "assembly": "Na-ion: DNP; LTO 2S: DNP",
+      "fit_naion_no_cold": false,
+      "value_naion_no_cold": "22uF 25V X5R / DNP",
+      "mpn_naion_no_cold": "CL21A226MAQNNNE",
+      "native_layer": "F.Cu",
+      "vendor": "Danomsk",
+      "vendor_url": "https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/196759-chip-kond-0805-x5r-22uf-10-25v-cl21a226maqnnne-cc0805-sam/",
+      "detailing": "0805 X5R, 22 uF, 25 V",
+      "value_naion": "22uF 25V X5R / DNP",
+      "mpn_naion": "CL21A226MAQNNNE",
+      "value_lto2s": "22uF 25V X5R / DNP",
+      "mpn_lto2s": "CL21A226MAQNNNE"
+    },
+    {
+      "ref": "C68",
+      "kind": "C",
+      "value": "22uF 25V X5R / DNP",
+      "nets": {
+        "1": "SYS_PRE",
+        "2": "GND"
+      },
+      "footprint": "Meshcore:C_0805_2012Metric",
+      "x": 50.26,
+      "y": 62.85,
+      "rotation": -90.0,
+      "mpn": "CL21A226MAQNNNE",
+      "lcsc": "",
+      "note": "Optional output 0805 site, SYS_PRE to GND. DNP at initial assembly.",
+      "dnp": false,
+      "group": "converter",
+      "schematic_uuid": "a5151816-65d6-41dd-b58e-8a01fc37989f",
+      "sheet_path": "/d05d4919-6348-5c78-8cfc-0476c0d7a5be/03ee4acb-a737-5c74-974d-bf1467f75f16",
+      "fit_naion": false,
+      "fit_lto2s": false,
+      "assembly_default_dnp": true,
+      "assembly": "Na-ion: DNP; LTO 2S: DNP",
+      "fit_naion_no_cold": false,
+      "value_naion_no_cold": "22uF 25V X5R / DNP",
+      "mpn_naion_no_cold": "CL21A226MAQNNNE",
+      "native_layer": "F.Cu",
+      "vendor": "Danomsk",
+      "vendor_url": "https://www.danomsk.ru/shop/5-kondensatory/89-kondensatory-keramicheskie/732-kondensatory-smd-0805/196759-chip-kond-0805-x5r-22uf-10-25v-cl21a226maqnnne-cc0805-sam/",
+      "detailing": "0805 X5R, 22 uF, 25 V",
+      "value_naion": "22uF 25V X5R / DNP",
+      "mpn_naion": "CL21A226MAQNNNE",
+      "value_lto2s": "22uF 25V X5R / DNP",
+      "mpn_lto2s": "CL21A226MAQNNNE"
+    },
+    {
+      "ref": "R75",
+      "kind": "R",
+      "value": "0R",
+      "nets": {
+        "1": "SYS_PRE",
+        "2": "FB_TRIM"
+      },
+      "footprint": "Meshcore:R_0805_2012Metric",
+      "x": 37.4,
+      "y": 57.5,
+      "rotation": 0,
+      "mpn": "RC0805FR-070RL",
+      "lcsc": "",
+      "note": "Series trim; fit 0R by default.",
+      "dnp": false,
+      "group": "converter",
+      "schematic_uuid": "dcf51bf0-def2-4528-8e37-031be06a081a",
+      "sheet_path": "/d05d4919-6348-5c78-8cfc-0476c0d7a5be/03ee4acb-a737-5c74-974d-bf1467f75f16",
+      "fit_naion": true,
+      "fit_lto2s": true,
+      "assembly_default_dnp": false,
+      "assembly": "Na-ion: FIT; LTO 2S: FIT",
+      "fit_naion_no_cold": true,
+      "native_layer": "F.Cu",
+      "vendor": "Danomsk",
+      "value_naion": "0R",
+      "mpn_naion": "RC0805FR-070RL",
+      "value_lto2s": "0R",
+      "mpn_lto2s": "RC0805FR-070RL",
+      "value_naion_no_cold": "0R",
+      "mpn_naion_no_cold": "RC0805FR-070RL"
+    },
+    {
+      "ref": "R76",
+      "kind": "R",
+      "value": "0R",
+      "nets": {
+        "1": "BAT",
+        "2": "EN_TRIM"
+      },
+      "footprint": "Meshcore:R_0805_2012Metric",
+      "x": 37.4,
+      "y": 50.7,
+      "rotation": 0,
+      "mpn": "RC0805FR-070RL",
+      "lcsc": "",
+      "note": "Series trim; fit 0R by default.",
+      "dnp": false,
+      "group": "converter",
+      "schematic_uuid": "45cde21c-2824-443d-8f2a-96406423b10f",
+      "sheet_path": "/d05d4919-6348-5c78-8cfc-0476c0d7a5be/03ee4acb-a737-5c74-974d-bf1467f75f16",
+      "fit_naion": true,
+      "fit_lto2s": true,
+      "assembly_default_dnp": false,
+      "assembly": "Na-ion: FIT; LTO 2S: FIT",
+      "fit_naion_no_cold": true,
+      "native_layer": "F.Cu",
+      "vendor": "Danomsk",
+      "value_naion": "0R",
+      "mpn_naion": "RC0805FR-070RL",
+      "value_lto2s": "0R",
+      "mpn_lto2s": "RC0805FR-070RL",
+      "value_naion_no_cold": "0R",
+      "mpn_naion_no_cold": "RC0805FR-070RL"
     }
   ],
   "usb_isolation_jumper": {
@@ -5186,19 +5318,22 @@
   },
   "board_status": "S4.16 layout refinements from independent audit. Circuit, selected parts and battery assembly options preserved. Physical EMI/thermal/startup validation remains a prototype task.",
   "dcdc_reserve_s4_5": {
-    "input_parallel_C12": [
-      "C53"
+    "populated_input": [
+      "C12",
+      "C52",
+      "C13"
     ],
-    "output_parallel_C14": [
+    "populated_output": [
+      "C14"
+    ],
+    "optional_output_0805": [
       "C54",
-      "C55"
+      "C55",
+      "C67",
+      "C68"
     ],
-    "footprint": "Meshcore:C_1206_3216Metric",
-    "assembly": "C52 populated0805, samepartasC12. C53/C54/C55 remain DNP1206.",
-    "qualification": "C12+C52 local input capacitance; confirm actual DC-biased capacitance. Output reserve only after stability qualification.",
-    "populated_input_parallel_C12": [
-      "C52"
-    ]
+    "node": "SYS_PRE",
+    "output_voltage_V": 3.3
   },
   "filter_bank": {
     "count_per_stage": 1,
@@ -5707,7 +5842,7 @@
     "GPIO_preserved": true,
     "new_placement_owned_by_routing": true
   },
-  "board_revision": "v1.27",
+  "board_revision": "v1.28",
   "board_date": "2026-10-24",
   "manual_routing_review": {
     "revision": "S4.21",
@@ -5749,5 +5884,16 @@
     "R3_naion_ohm": 60400,
     "R3_lto_ohm": 118000,
     "R4_ohm": 100000
+  },
+  "tps63802_series_trim": {
+    "feedback_upper": [
+      "R13",
+      "R75"
+    ],
+    "enable_upper": [
+      "R15",
+      "R76"
+    ],
+    "nominal_trim_ohm": 0
   }
 }

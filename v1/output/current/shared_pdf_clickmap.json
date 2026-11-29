@@ -1,19 +1,19 @@
 {
   "status": "PASS",
   "format": "KiCad PDF with invisible component-body text",
-  "native_pdf_sha256": "97aeb6475cd6a20dd57e556d43b69f67b9e05c6579fed9ff1db729b687fc43d2",
-  "pdf_sha256": "51fdfeccccf0e097030a8d8f6ca909d66378088d1fee3e3491d6962a17da513b",
+  "native_pdf_sha256": "3166ca31512b63379afcc680239a450b8399fcc86ded5489e48a161e1603d733",
+  "pdf_sha256": "5d30874b45e3d82a8a8e37ad3a047c1c91cf67215532bd9508ac93daa5935e9d",
   "schematic_sha256": {
-    "shared/schematic/BatteryMonitor.kicad_sch": "8f58de20f7874c35ec527a2d65d15480b754f677f1a32f4c3e506654e8e1972a",
-    "shared/schematic/Converter.kicad_sch": "4ad81c109190dd0b110128de462918ec307c1dac5439ff2aafd12b9102ab60bb",
-    "shared/schematic/LTO_Balancer.kicad_sch": "1b4f5384a7740ddc65490376bf0cd68f564d689d464a5c9af270fe2b61bd73ac",
-    "shared/schematic/MeshRepeater.kicad_sch": "7a3e16f776ed35ebb66a22eebf5b250da04e38dd5a17401a1e88db64ff415124",
-    "shared/schematic/Modules.kicad_sch": "aca619eee40c8647f45ea33de04e087dd8f2e7246fcb6282b5ddeec9c663e008",
-    "shared/schematic/RTC_IO.kicad_sch": "936308a58cbadb88b37d5b3048771e0b0e1a996cc91ff3cd02fd44b661a653c7",
-    "shared/schematic/Thermal.kicad_sch": "abc3142d07633a732e8ee2b9956deba418f2b894985a61f02423d3b927800ca0",
-    "shared/schematic/Watchdog.kicad_sch": "7e90f9406eb6c6366bd21944817b91145c681085c1c0fb44e86e18ba43ea4b57"
+    "shared/schematic/BatteryMonitor.kicad_sch": "75e1259cdeaeaec07447fb8987b52d63affad51b5ca59126d4b642d29c6d83f3",
+    "shared/schematic/Converter.kicad_sch": "4028abf4f34577e3ad2c9652c3af8b873183b59f15fac9db7875ec6e4f337cd1",
+    "shared/schematic/LTO_Balancer.kicad_sch": "9fda95356f06a2c28a4019c9cf88150eb7823c19dd7c9e3121db1e1a019a4217",
+    "shared/schematic/MeshRepeater.kicad_sch": "79ebc9e4927ec3d1f5234a517e3c652eec7eeeb716266867f88ba1fcde093941",
+    "shared/schematic/Modules.kicad_sch": "cee0f969ea2eaf888e752c03698fe9c1fd7f6618aa6930cd359493c9fc4a1505",
+    "shared/schematic/RTC_IO.kicad_sch": "cffcff7343eb5a1df3f098f8521e3bf5ff31fae8c6e55f7b0e2f01f1eeaa2df8",
+    "shared/schematic/Thermal.kicad_sch": "0a76470cef9ab0c903d9d4e81c6a3374c4c0b65f2c0a4ea2f1eaf3c8f2390180",
+    "shared/schematic/Watchdog.kicad_sch": "846032eadccb27833c476066867db0204c9d8953427cff4f57479079b8072749"
   },
-  "components": 151,
+  "components": 154,
   "pages": 8,
   "body_regions": {
     "1": [
@@ -566,19 +566,6 @@
         ]
       },
       {
-        "reference": "C53",
-        "body_pdf": [
-          132.48000000000002,
-          711.9359999999999,
-          148.32000000000002,
-          727.0559999999999
-        ],
-        "label_pdf": [
-          151.1552126016,
-          720.3645354312
-        ]
-      },
-      {
         "reference": "C52",
         "body_pdf": [
           71.28000000000002,
@@ -784,6 +771,58 @@
         "label_pdf": [
           68.35521260159999,
           518.7645354312
+        ]
+      },
+      {
+        "reference": "C67",
+        "body_pdf": [
+          496.08000000000004,
+          711.9359999999999,
+          511.92000000000013,
+          727.0559999999999
+        ],
+        "label_pdf": [
+          514.7552126016,
+          720.3645354312
+        ]
+      },
+      {
+        "reference": "C68",
+        "body_pdf": [
+          568.08,
+          711.9359999999999,
+          583.9200000000001,
+          727.0559999999999
+        ],
+        "label_pdf": [
+          586.7552126016,
+          720.3645354312
+        ]
+      },
+      {
+        "reference": "R75",
+        "body_pdf": [
+          648.3600000000001,
+          722.736,
+          654.84,
+          737.856
+        ],
+        "label_pdf": [
+          662.3552126016,
+          731.1645354312
+        ]
+      },
+      {
+        "reference": "R76",
+        "body_pdf": [
+          720.3600000000001,
+          722.736,
+          726.8400000000001,
+          737.856
+        ],
+        "label_pdf": [
+          734.3552126016,
+          731.1645354312
         ]
       }
     ],
@@ -2000,7 +2039,7 @@
     {
       "page": 1,
       "render_144dpi_identical": true,
-      "render_sha256": "d9b97def01a42431f2e488bfd68212c6ee417a6495bf04467127a0210502de83",
+      "render_sha256": "c2e7e3f7107549f1fe4e6d22430e25d4c045b2403f93e36d9d505737cbb773b1",
       "body_targets": [
         {
           "reference": "C1",
@@ -2187,7 +2226,7 @@
     {
       "page": 2,
       "render_144dpi_identical": true,
-      "render_sha256": "41c5176c4e36c84b2ebed3840ead95a16b0052dba505fa6dadf556f791eb7664",
+      "render_sha256": "4623cee678209cc997df84b8d8c7425fe0f7d40da9b380e7fa6af6dde0082db9",
       "body_targets": [
         {
           "reference": "C12",
@@ -2226,12 +2265,6 @@
           "reference_search_hits": 2
         },
         {
-          "reference": "C53",
-          "body_hit_samples": 15,
-          "samples": 15,
-          "reference_search_hits": 2
-        },
-        {
           "reference": "C54",
           "body_hit_samples": 15,
           "samples": 15,
@@ -2239,6 +2272,18 @@
         },
         {
           "reference": "C55",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "C67",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "C68",
           "body_hit_samples": 15,
           "samples": 15,
           "reference_search_hits": 2
@@ -2328,6 +2373,18 @@
           "reference_search_hits": 2
         },
         {
+          "reference": "R75",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "R76",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
           "reference": "TP1",
           "body_hit_samples": 15,
           "samples": 15,
@@ -2368,7 +2425,7 @@
     {
       "page": 3,
       "render_144dpi_identical": true,
-      "render_sha256": "db19ebaff82cdd569e8fc664f8054627ed7e80b89500804f4f671906a443cb58",
+      "render_sha256": "28908c5420a79974900abe1b1886370176e5bbc5c97eba095294b0aa968fb3a5",
       "body_targets": [
         {
           "reference": "C21",
@@ -2507,7 +2564,7 @@
     {
       "page": 4,
       "render_144dpi_identical": true,
-      "render_sha256": "76002fd1b11ffed068ba41473e17ab2f81af1b57085ca196087e41330ea8523c",
+      "render_sha256": "08ffd3b0ccbafe236a542ad557929ffa4bcf95f59351e97b88a23e22a05c857e",
       "body_targets": [
         {
           "reference": "BT1",
@@ -2622,7 +2679,7 @@
     {
       "page": 5,
       "render_144dpi_identical": true,
-      "render_sha256": "6b2ecbc7d2ff62f56e95ce28263854c07a385b7b00fac930e0d8eedfff26d4b6",
+      "render_sha256": "78a3892f0a9eedc50acbd93c1ea59e1d71720aa105295c633913066ee690e76f",
       "body_targets": [
         {
           "reference": "C33",
@@ -2683,7 +2740,7 @@
     {
       "page": 6,
       "render_144dpi_identical": true,
-      "render_sha256": "8e28fa43af672e1ab6c9ab1a54c23557b335ece0111426becb62d11be1f3cae8",
+      "render_sha256": "b7acc8e32a9da439260a085575d552acffa24828635bf120ec18fd8370666c9c",
       "body_targets": [
         {
           "reference": "C58",
@@ -2768,7 +2825,7 @@
     {
       "page": 7,
       "render_144dpi_identical": true,
-      "render_sha256": "3d16e806eb4083f8d74e29a6544c8424875db46c1ba22970b75a2e0303ec1eb4",
+      "render_sha256": "6d5f1fe1bcf02e442fa221c1629f93d51b53631d61560d0af254da42268ed1df",
       "body_targets": [
         {
           "reference": "C60",
@@ -2919,7 +2976,7 @@
     {
       "page": 8,
       "render_144dpi_identical": true,
-      "render_sha256": "fd953f42f7df401c28bf7a20a0097b1527aa589e35c9dc5704bc4d99807e9d33",
+      "render_sha256": "43c255e6f286ff2dd0a28b433089d3e5e9074f4d7c58082aa2c0da960b403836",
       "body_targets": [
         {
           "reference": "C63",
@@ -2981,24 +3038,6 @@
     "2": [
       "L2",
       "L1",
-      "NT2",
-      "R55",
-      "L3",
-      "C14",
-      "R55",
-      "R15",
-      "R16",
-      "R15",
-      "R16",
-      "L3",
-      "C14",
-      "C12",
-      "C52",
-      "C53",
-      "C54",
-      "C55",
-      "J11",
-      "NT2",
       "L3",
       "L4",
       "R40",
@@ -3006,8 +3045,32 @@
       "C15",
       "C16",
       "C14",
+      "R55",
+      "L3",
+      "C14",
+      "R55",
+      "C12",
+      "C52",
+      "C14",
+      "C54",
+      "C55",
+      "C67",
+      "C68",
+      "J11",
+      "NT2",
+      "NT2",
+      "L3",
+      "C14",
+      "R15",
+      "R16",
+      "R15",
+      "R16",
       "C13",
+      "C68",
       "TP7",
+      "C67",
+      "C55",
+      "C54",
       "U2",
       "L2",
       "L1"
@@ -3100,7 +3163,7 @@
   "schematics_unchanged": true,
   "scope": "Component bodies and printed references. Mentions in other text are excluded from reference search.",
   "product": "v1",
-  "version": "v1.27",
+  "version": "v1.28",
   "board": "COMMON_CIRCUIT",
   "assembly_variant": null
 }
