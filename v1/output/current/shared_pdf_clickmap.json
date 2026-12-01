@@ -1,20 +1,21 @@
 {
   "status": "PASS",
   "format": "KiCad PDF with invisible component-body text",
-  "native_pdf_sha256": "3166ca31512b63379afcc680239a450b8399fcc86ded5489e48a161e1603d733",
-  "pdf_sha256": "5d30874b45e3d82a8a8e37ad3a047c1c91cf67215532bd9508ac93daa5935e9d",
+  "native_pdf_sha256": "ae169d6870c34490e4afd817166456daedc52aee85076ef1de028e3314535926",
+  "pdf_sha256": "a19218e94584ab5ad4128dcc3143b16160c7959e08583caaa402f122d0e660ca",
   "schematic_sha256": {
-    "shared/schematic/BatteryMonitor.kicad_sch": "75e1259cdeaeaec07447fb8987b52d63affad51b5ca59126d4b642d29c6d83f3",
-    "shared/schematic/Converter.kicad_sch": "4028abf4f34577e3ad2c9652c3af8b873183b59f15fac9db7875ec6e4f337cd1",
-    "shared/schematic/LTO_Balancer.kicad_sch": "9fda95356f06a2c28a4019c9cf88150eb7823c19dd7c9e3121db1e1a019a4217",
-    "shared/schematic/MeshRepeater.kicad_sch": "79ebc9e4927ec3d1f5234a517e3c652eec7eeeb716266867f88ba1fcde093941",
-    "shared/schematic/Modules.kicad_sch": "cee0f969ea2eaf888e752c03698fe9c1fd7f6618aa6930cd359493c9fc4a1505",
-    "shared/schematic/RTC_IO.kicad_sch": "cffcff7343eb5a1df3f098f8521e3bf5ff31fae8c6e55f7b0e2f01f1eeaa2df8",
-    "shared/schematic/Thermal.kicad_sch": "0a76470cef9ab0c903d9d4e81c6a3374c4c0b65f2c0a4ea2f1eaf3c8f2390180",
-    "shared/schematic/Watchdog.kicad_sch": "846032eadccb27833c476066867db0204c9d8953427cff4f57479079b8072749"
+    "shared/schematic/BatteryMonitor.kicad_sch": "7f5cbcbed7f0b4c01b6e8124f113485c7303034e9c3f62620b38931e9db9936a",
+    "shared/schematic/BatteryProtection.kicad_sch": "8e6ae35d1315183e31b4d066a905d889465d62690ad9ee59e0e0bcff1afc33d2",
+    "shared/schematic/Converter.kicad_sch": "6b5ab3f045b335c2fa9f8262afbd95fbd119dd92f1b93b7048fed971eb070406",
+    "shared/schematic/LTO_Balancer.kicad_sch": "e930ae119d50a5217b68785a4c8e6332d8d469793b6c2c694dea0d7437e21443",
+    "shared/schematic/MeshRepeater.kicad_sch": "866b75dc13fdfdf3e73fc781d1e7d2a45551513a7e8630f4ade9471e9126aed8",
+    "shared/schematic/Modules.kicad_sch": "9c697fb1b2b1a022944bb4e17c73642fe55dacdb04ac151ca4846375a31292c0",
+    "shared/schematic/RTC_IO.kicad_sch": "0579547b606238849255dcf78e788fe3f0cef82f14a7e6a4ba59b3e101413ebe",
+    "shared/schematic/Thermal.kicad_sch": "55fa00f2dcef137aa8c57b5c872ab3e4826403785d50e29346968d48a22e3e69",
+    "shared/schematic/Watchdog.kicad_sch": "44882284c0b36699e17f1136b82c96eb8a9a481ebb8d8bf9754ac95940f09316"
   },
-  "components": 154,
-  "pages": 8,
+  "components": 161,
+  "pages": 9,
   "body_regions": {
     "1": [
       {
@@ -184,6 +185,19 @@
         "label_pdf": [
           791.9552126016,
           561.9645354312
+        ]
+      },
+      {
+        "reference": "R77",
+        "body_pdf": [
+          777.96,
+          596.736,
+          784.4399999999999,
+          611.856
+        ],
+        "label_pdf": [
+          791.9552126016,
+          605.1645354312
         ]
       },
       {
@@ -579,6 +593,45 @@
         ]
       },
       {
+        "reference": "R76",
+        "body_pdf": [
+          720.3600000000001,
+          722.736,
+          726.8400000000001,
+          737.856
+        ],
+        "label_pdf": [
+          734.3552126016,
+          731.1645354312
+        ]
+      },
+      {
+        "reference": "C67",
+        "body_pdf": [
+          496.08000000000004,
+          711.9359999999999,
+          511.92000000000013,
+          727.0559999999999
+        ],
+        "label_pdf": [
+          514.7552126016,
+          720.3645354312
+        ]
+      },
+      {
+        "reference": "C68",
+        "body_pdf": [
+          568.08,
+          711.9359999999999,
+          583.9200000000001,
+          727.0559999999999
+        ],
+        "label_pdf": [
+          586.7552126016,
+          720.3645354312
+        ]
+      },
+      {
         "reference": "C12",
         "body_pdf": [
           71.28000000000002,
@@ -641,6 +694,19 @@
         "label_pdf": [
           131.21149606560002,
           468.3645354312
+        ]
+      },
+      {
+        "reference": "R75",
+        "body_pdf": [
+          648.3600000000001,
+          722.736,
+          654.84,
+          737.856
+        ],
+        "label_pdf": [
+          662.3552126016,
+          731.1645354312
         ]
       },
       {
@@ -722,6 +788,19 @@
         ]
       },
       {
+        "reference": "D5",
+        "body_pdf": [
+          968.0400000000001,
+          513.9359999999999,
+          975.96,
+          521.856
+        ],
+        "label_pdf": [
+          986.3552126016001,
+          520.5503622023999
+        ]
+      },
+      {
         "reference": "TP3",
         "body_pdf": [
           422.28000000000003,
@@ -731,19 +810,6 @@
         ],
         "label_pdf": [
           419.55448818959997,
-          666.3645354312
-        ]
-      },
-      {
-        "reference": "R55",
-        "body_pdf": [
-          442.44000000000005,
-          637.0559999999999,
-          457.56000000000006,
-          643.536
-        ],
-        "label_pdf": [
-          444.4114960656,
           666.3645354312
         ]
       },
@@ -774,55 +840,29 @@
         ]
       },
       {
-        "reference": "C67",
+        "reference": "C69",
         "body_pdf": [
-          496.08000000000004,
-          711.9359999999999,
-          511.92000000000013,
-          727.0559999999999
+          612.504,
+          521.9999999999999,
+          625.8960000000001,
+          533.232
         ],
         "label_pdf": [
-          514.7552126016,
-          720.3645354312
+          633.5552126016,
+          486.3645354312
         ]
       },
       {
-        "reference": "C68",
+        "reference": "C70",
         "body_pdf": [
-          568.08,
-          711.9359999999999,
-          583.9200000000001,
-          727.0559999999999
+          907.7040000000002,
+          521.9999999999999,
+          921.096,
+          533.232
         ],
         "label_pdf": [
-          586.7552126016,
-          720.3645354312
-        ]
-      },
-      {
-        "reference": "R75",
-        "body_pdf": [
-          648.3600000000001,
-          722.736,
-          654.84,
-          737.856
-        ],
-        "label_pdf": [
-          662.3552126016,
-          731.1645354312
-        ]
-      },
-      {
-        "reference": "R76",
-        "body_pdf": [
-          720.3600000000001,
-          722.736,
-          726.8400000000001,
-          737.856
-        ],
-        "label_pdf": [
-          734.3552126016,
-          731.1645354312
+          928.7552126016,
+          486.3645354312
         ]
       }
     ],
@@ -2033,13 +2073,67 @@
           612.3645354312
         ]
       }
+    ],
+    "9": [
+      {
+        "reference": "F1",
+        "body_pdf": [
+          312.84000000000003,
+          643.536,
+          327.96000000000004,
+          651.4559999999999
+        ],
+        "label_pdf": [
+          316.78299212400003,
+          666.3645354312
+        ]
+      },
+      {
+        "reference": "D6",
+        "body_pdf": [
+          526.3455118110237,
+          582.3359999999999,
+          539.2544881889764,
+          597.4559999999999
+        ],
+        "label_pdf": [
+          579.3258897648,
+          593.6445354312
+        ]
+      },
+      {
+        "reference": "F2",
+        "body_pdf": [
+          312.84000000000003,
+          423.9359999999999,
+          327.96000000000004,
+          431.8559999999999
+        ],
+        "label_pdf": [
+          316.78299212400003,
+          446.7645354312
+        ]
+      },
+      {
+        "reference": "D7",
+        "body_pdf": [
+          526.3455118110237,
+          362.7359999999999,
+          539.2544881889764,
+          377.8559999999999
+        ],
+        "label_pdf": [
+          579.3258897648,
+          374.04453543119996
+        ]
+      }
     ]
   },
   "verification": [
     {
       "page": 1,
       "render_144dpi_identical": true,
-      "render_sha256": "c2e7e3f7107549f1fe4e6d22430e25d4c045b2403f93e36d9d505737cbb773b1",
+      "render_sha256": "1fce72154fe46a2d3734f87914a129a660bbe5b3ba5900a335c6404b4b4f55e1",
       "body_targets": [
         {
           "reference": "C1",
@@ -2198,6 +2292,12 @@
           "reference_search_hits": 2
         },
         {
+          "reference": "R77",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
           "reference": "R8",
           "body_hit_samples": 15,
           "samples": 15,
@@ -2226,7 +2326,7 @@
     {
       "page": 2,
       "render_144dpi_identical": true,
-      "render_sha256": "4623cee678209cc997df84b8d8c7425fe0f7d40da9b380e7fa6af6dde0082db9",
+      "render_sha256": "42fd482177d918997e6b054d33dd87a2e871ebb402cac14f6c6eb06bb8063377",
       "body_targets": [
         {
           "reference": "C12",
@@ -2284,6 +2384,24 @@
         },
         {
           "reference": "C68",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "C69",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "C70",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "D5",
           "body_hit_samples": 15,
           "samples": 15,
           "reference_search_hits": 2
@@ -2367,12 +2485,6 @@
           "reference_search_hits": 2
         },
         {
-          "reference": "R55",
-          "body_hit_samples": 15,
-          "samples": 15,
-          "reference_search_hits": 2
-        },
-        {
           "reference": "R75",
           "body_hit_samples": 15,
           "samples": 15,
@@ -2425,7 +2537,7 @@
     {
       "page": 3,
       "render_144dpi_identical": true,
-      "render_sha256": "28908c5420a79974900abe1b1886370176e5bbc5c97eba095294b0aa968fb3a5",
+      "render_sha256": "f901044a5bedb2b8635d6ce19ec49518347b2bd5f8f9250001cee40a8707f4c2",
       "body_targets": [
         {
           "reference": "C21",
@@ -2564,7 +2676,7 @@
     {
       "page": 4,
       "render_144dpi_identical": true,
-      "render_sha256": "08ffd3b0ccbafe236a542ad557929ffa4bcf95f59351e97b88a23e22a05c857e",
+      "render_sha256": "e5eb51767546099839e90203e1bf92d184222deb4240387c0a52ef82716d4c3a",
       "body_targets": [
         {
           "reference": "BT1",
@@ -2679,7 +2791,7 @@
     {
       "page": 5,
       "render_144dpi_identical": true,
-      "render_sha256": "78a3892f0a9eedc50acbd93c1ea59e1d71720aa105295c633913066ee690e76f",
+      "render_sha256": "3ff0da2687a955867387d6d34cc4fb4d518d69545ed7547195fd5b2b3346b463",
       "body_targets": [
         {
           "reference": "C33",
@@ -2740,7 +2852,7 @@
     {
       "page": 6,
       "render_144dpi_identical": true,
-      "render_sha256": "b7acc8e32a9da439260a085575d552acffa24828635bf120ec18fd8370666c9c",
+      "render_sha256": "e9a70ae56ff7463334466ecf2493af6fca1eb3cee2715a7fdb481d7b0d1d0daa",
       "body_targets": [
         {
           "reference": "C58",
@@ -2825,7 +2937,7 @@
     {
       "page": 7,
       "render_144dpi_identical": true,
-      "render_sha256": "6d5f1fe1bcf02e442fa221c1629f93d51b53631d61560d0af254da42268ed1df",
+      "render_sha256": "61de925c9cbd6063be47c22ac8b5c73664ad3cfbc56e1d75bb154f6ac59ab782",
       "body_targets": [
         {
           "reference": "C60",
@@ -2976,7 +3088,7 @@
     {
       "page": 8,
       "render_144dpi_identical": true,
-      "render_sha256": "43c255e6f286ff2dd0a28b433089d3e5e9074f4d7c58082aa2c0da960b403836",
+      "render_sha256": "56ffa43dae6761e0605aca7fa004369946af2e17101c8393aa4cbf6967fae429",
       "body_targets": [
         {
           "reference": "C63",
@@ -3015,21 +3127,53 @@
           "reference_search_hits": 2
         }
       ]
+    },
+    {
+      "page": 9,
+      "render_144dpi_identical": true,
+      "render_sha256": "55ec07cb19900691f2a9924ec32d008ca0fd6b38bcaa7e0c586269cb65004e04",
+      "body_targets": [
+        {
+          "reference": "D6",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "D7",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "F1",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        },
+        {
+          "reference": "F2",
+          "body_hit_samples": 15,
+          "samples": 15,
+          "reference_search_hits": 2
+        }
+      ]
     }
   ],
   "suppressed_reference_mentions": {
     "1": [
-      "R56",
-      "R1",
-      "R56",
-      "R56",
-      "R1",
       "R3",
       "R4",
       "C30",
       "R3",
       "R4",
       "C30",
+      "R56",
+      "R56",
+      "R1",
+      "D6",
+      "R56",
+      "R1",
       "R7",
       "R8",
       "R7",
@@ -3038,17 +3182,16 @@
     "2": [
       "L2",
       "L1",
+      "NT2",
       "L3",
       "L4",
       "R40",
       "R41",
-      "C15",
-      "C16",
+      "R15",
+      "R16",
       "C14",
-      "R55",
-      "L3",
-      "C14",
-      "R55",
+      "J11",
+      "NT2",
       "C12",
       "C52",
       "C14",
@@ -3056,24 +3199,27 @@
       "C55",
       "C67",
       "C68",
-      "J11",
-      "NT2",
-      "NT2",
+      "C15",
+      "C69",
+      "C16",
+      "C70",
+      "R40",
+      "R41",
       "L3",
       "C14",
       "R15",
       "R16",
-      "R15",
-      "R16",
-      "C13",
+      "L3",
+      "C14",
       "C68",
-      "TP7",
       "C67",
-      "C55",
-      "C54",
+      "TP7",
       "U2",
       "L2",
-      "L1"
+      "L1",
+      "C13",
+      "C55",
+      "C54"
     ],
     "3": [
       "FL1",
@@ -3108,8 +3254,8 @@
       "J3"
     ],
     "5": [
-      "J10",
       "R37",
+      "J10",
       "R38",
       "J10"
     ],
@@ -3157,13 +3303,21 @@
       "R71",
       "C64",
       "U12"
+    ],
+    "9": [
+      "J8",
+      "J12",
+      "J8",
+      "J12",
+      "J12",
+      "J12"
     ]
   },
   "original_text_has_priority": true,
   "schematics_unchanged": true,
   "scope": "Component bodies and printed references. Mentions in other text are excluded from reference search.",
   "product": "v1",
-  "version": "v1.28",
+  "version": "v1.37",
   "board": "COMMON_CIRCUIT",
   "assembly_variant": null
 }

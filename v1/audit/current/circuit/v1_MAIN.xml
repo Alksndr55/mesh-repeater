@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>C:\Users\Alksndr\Desktop\codex\Meshcore\output\tps63802-revision\v1\design\Meshcore_NaIon\Meshcore_NaIon.kicad_sch</source>
-    <date>2026-11-29T17:27:53</date>
+    <source>C:\Users\Alksndr\Desktop\codex\Meshcore\v1\design\MeshRepeater_v1\MeshRepeater_v1.kicad_sch</source>
+    <date>2026-12-01T15:40:27</date>
     <tool>Eeschema 10.0.7</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
-        <title>CN3722 / зарядка Na-ion и LTO</title>
+        <title>Mesh Repeater v1</title>
         <company/>
-        <rev>v1.28</rev>
-        <date>2026-11-29</date>
-        <source>Meshcore_NaIon.kicad_sch</source>
+        <rev>v1.37</rev>
+        <date>2026-12-01</date>
+        <source>MeshRepeater_v1.kicad_sch</source>
         <comment number="1" value="Электрическая принципиальная; прототип"/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
@@ -26,8 +26,8 @@
       <title_block>
         <title>TPS63802 / питание и фильтр</title>
         <company/>
-        <rev>v1.28</rev>
-        <date>2026-11-29</date>
+        <rev>v1.37</rev>
+        <date>2026-12-01</date>
         <source>Converter.kicad_sch</source>
         <comment number="1" value="Электрическая принципиальная; прототип"/>
         <comment number="2" value=""/>
@@ -44,8 +44,8 @@
       <title_block>
         <title>Nice!Nano / HT-RA62</title>
         <company/>
-        <rev>v1.28</rev>
-        <date>2026-11-29</date>
+        <rev>v1.37</rev>
+        <date>2026-12-01</date>
         <source>Modules.kicad_sch</source>
         <comment number="1" value="Электрическая принципиальная; прототип"/>
         <comment number="2" value=""/>
@@ -62,8 +62,8 @@
       <title_block>
         <title>DS3231M / разъёмы</title>
         <company/>
-        <rev>v1.28</rev>
-        <date>2026-11-29</date>
+        <rev>v1.37</rev>
+        <date>2026-12-01</date>
         <source>RTC_IO.kicad_sch</source>
         <comment number="1" value="Электрическая принципиальная; прототип"/>
         <comment number="2" value=""/>
@@ -80,8 +80,8 @@
       <title_block>
         <title>ATtiny13A / watchdog</title>
         <company/>
-        <rev>v1.28</rev>
-        <date>2026-11-29</date>
+        <rev>v1.37</rev>
+        <date>2026-12-01</date>
         <source>Watchdog.kicad_sch</source>
         <comment number="1" value="Электрическая принципиальная; прототип"/>
         <comment number="2" value=""/>
@@ -98,8 +98,8 @@
       <title_block>
         <title>LMV431A / LTO 2S опция</title>
         <company/>
-        <rev>v1.28</rev>
-        <date>2026-11-29</date>
+        <rev>v1.37</rev>
+        <date>2026-12-01</date>
         <source>LTO_Balancer.kicad_sch</source>
         <comment number="1" value="Электрическая принципиальная; прототип"/>
         <comment number="2" value=""/>
@@ -116,8 +116,8 @@
       <title_block>
         <title>LM393XK / холодный заряд Na-ion</title>
         <company/>
-        <rev>v1.28</rev>
-        <date>2026-11-29</date>
+        <rev>v1.37</rev>
+        <date>2026-12-01</date>
         <source>Thermal.kicad_sch</source>
         <comment number="1" value="Электрическая принципиальная; прототип"/>
         <comment number="2" value=""/>
@@ -134,9 +134,27 @@
       <title_block>
         <title>INA219 / батарея и ток</title>
         <company/>
-        <rev>v1.28</rev>
-        <date>2026-11-29</date>
+        <rev>v1.37</rev>
+        <date>2026-12-01</date>
         <source>BatteryMonitor.kicad_sch</source>
+        <comment number="1" value="Электрическая принципиальная; прототип"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="9" name="/9. BatteryProtection/" tstamps="/71847587-e478-5205-ad6a-d2a4a4e97e5a/">
+      <title_block>
+        <title>CN3722 / зарядка Na-ion и LTO</title>
+        <company/>
+        <rev>v1.37</rev>
+        <date>2026-12-01</date>
+        <source>BatteryProtection.kicad_sch</source>
         <comment number="1" value="Электрическая принципиальная; прототип"/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
@@ -190,8 +208,8 @@
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="10uF 50V X7R"/>
       <property name="MPN_NaIon_NoCold" value="CL31B106KBHNNNE"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>c748a9e1-4744-508a-b412-fcdab251682c</tstamps>
       <units>
@@ -247,8 +265,8 @@
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="100nF 50V X7R"/>
       <property name="MPN_NaIon_NoCold" value="CL21B104KBCNNNC"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>8636b32c-ae81-5d8c-bcc9-376cfd9949f5</tstamps>
       <units>
@@ -300,8 +318,8 @@
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="100nF 50V X7R"/>
       <property name="MPN_NaIon_NoCold" value="CL21B104KBCNNNC"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>42918363-be96-53fa-a5fd-69885c4cc67e</tstamps>
       <units>
@@ -353,8 +371,8 @@
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="22uF 25V X5R"/>
       <property name="MPN_NaIon_NoCold" value="CL21A226MAQNNNE"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>02df1bd7-ee09-5915-b894-caf2f51ad0fb</tstamps>
       <units>
@@ -410,8 +428,8 @@
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="470pF 50V C0G"/>
       <property name="MPN_NaIon_NoCold" value="CC0805JRNPO9BN471"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>0c804a61-5d4c-59cb-85db-a02c05c90f4e</tstamps>
       <units>
@@ -463,8 +481,8 @@
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="220nF 50V X7R"/>
       <property name="MPN_NaIon_NoCold" value="CC0805KKX7R9BB224"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>2d49e591-ab1d-538d-a004-cac582c0bae1</tstamps>
       <units>
@@ -516,8 +534,8 @@
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="100nF 50V X7R"/>
       <property name="MPN_NaIon_NoCold" value="CL21B104KBCNNNC"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>34d6ceb1-a1bf-5a53-a881-b8a90668be33</tstamps>
       <units>
@@ -569,8 +587,8 @@
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="47uF 35V"/>
       <property name="MPN_NaIon_NoCold" value="EEEFK1V470P"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>e5a05a83-d037-5c69-8669-679910b2be21</tstamps>
       <units>
@@ -623,8 +641,8 @@ LTO:6.8pF</field>
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="12pF 50V C0G"/>
       <property name="MPN_NaIon_NoCold" value="CC0805JRNPO9BN120"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>3005d9e7-1511-5c73-af3d-f44a01111ddd</tstamps>
       <units>
@@ -676,8 +694,8 @@ LTO:6.8pF</field>
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="SS24"/>
       <property name="MPN_NaIon_NoCold" value="SS24"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>14a3d3a0-a89c-56a2-83f7-44d8d82da036</tstamps>
       <units>
@@ -729,8 +747,8 @@ LTO:6.8pF</field>
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="SS24"/>
       <property name="MPN_NaIon_NoCold" value="SS24"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>e767b096-1994-5fc2-81e3-1de59912d20e</tstamps>
       <units>
@@ -782,8 +800,8 @@ LTO:6.8pF</field>
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="RED"/>
       <property name="MPN_NaIon_NoCold" value="FYLS-0805BURC"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>982b1776-7e5c-5da6-9a3a-0ae95d35f41a</tstamps>
       <units>
@@ -835,8 +853,8 @@ LTO:6.8pF</field>
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="GREEN"/>
       <property name="MPN_NaIon_NoCold" value="FYLS-0805BUGC"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>4d97c1bf-39c7-5982-a2a7-b9578dca5d36</tstamps>
       <units>
@@ -850,46 +868,47 @@ LTO:6.8pF</field>
     </comp>
     <comp ref="J7">
       <value>SOLAR 12V</value>
-      <footprint>Meshcore:PinHeader_1x02_P2.54mm_Vertical</footprint>
-      <description>Danomsk S4.6 approved substitution. Одна заготовка на все восемь разъёмов: три отрезка по 4 и пять по 2 контакта, всего 22. Штырь 0,64 мм, 3 A/контакт. J1/J2 в S4.5 отсутствуют.</description>
+      <footprint>Meshcore:Degson_15EDGVC_1x02_P3.50mm</footprint>
+      <datasheet>https://www.degson.com/content/details_552_4404684.html?lang=en</datasheet>
+      <description>Degson 3.5 mm pluggable terminal. Mate with 15EDGK-3.5-02P. Solar panel: 1 SOLAR+, 2 GND.</description>
       <fields>
-        <field name="MPN">DS1021-1X40SF11-B</field>
+        <field name="MPN">15EDGVC-3.5-02P</field>
         <field name="LCSC"/>
-        <field name="Vendor">Danomsk</field>
-        <field name="Vendor URL">https://www.danomsk.ru/shop/7-kommutatsiya/121-razemy/306-soediniteli-pryamougolnye/195992-pls-40-ds1021-1x40sf11-b-vilka-na-platu-shag-2-54mm-maks-dopust-tok-3a-connfly/</field>
+        <field name="Vendor">Degson</field>
+        <field name="Vendor URL">https://www.degson.com/content/details_552_4404684.html?lang=en</field>
         <field name="Fit_NaIon">yes</field>
         <field name="Fit_LTO_2S">yes</field>
         <field name="Value_NaIon">SOLAR 12V</field>
         <field name="Value_LTO_2S">SOLAR 12V</field>
         <field name="Assembly">Na-ion: FIT; LTO 2S: FIT</field>
         <field name="Nominal">SOLAR</field>
-        <field name="MPN_NaIon">DS1021-1X40SF11-B</field>
-        <field name="MPN_LTO_2S">DS1021-1X40SF11-B</field>
+        <field name="MPN_NaIon">15EDGVC-3.5-02P</field>
+        <field name="MPN_LTO_2S">15EDGVC-3.5-02P</field>
         <field name="Fit_NaIon_NoCold">yes</field>
         <field name="Value_NaIon_NoCold">SOLAR 12V</field>
-        <field name="MPN_NaIon_NoCold">DS1021-1X40SF11-B</field>
-        <field name="Footprint">Meshcore:PinHeader_1x02_P2.54mm_Vertical</field>
-        <field name="Datasheet"/>
-        <field name="Description">Danomsk S4.6 approved substitution. Одна заготовка на все восемь разъёмов: три отрезка по 4 и пять по 2 контакта, всего 22. Штырь 0,64 мм, 3 A/контакт. J1/J2 в S4.5 отсутствуют.</field>
+        <field name="MPN_NaIon_NoCold">15EDGVC-3.5-02P</field>
+        <field name="Footprint">Meshcore:Degson_15EDGVC_1x02_P3.50mm</field>
+        <field name="Datasheet">https://www.degson.com/content/details_552_4404684.html?lang=en</field>
+        <field name="Description">Degson 3.5 mm pluggable terminal. Mate with 15EDGK-3.5-02P. Solar panel: 1 SOLAR+, 2 GND.</field>
       </fields>
       <libsource lib="Meshcore" part="J2" description=""/>
-      <property name="MPN" value="DS1021-1X40SF11-B"/>
+      <property name="MPN" value="15EDGVC-3.5-02P"/>
       <property name="LCSC" value=""/>
-      <property name="Vendor" value="Danomsk"/>
-      <property name="Vendor URL" value="https://www.danomsk.ru/shop/7-kommutatsiya/121-razemy/306-soediniteli-pryamougolnye/195992-pls-40-ds1021-1x40sf11-b-vilka-na-platu-shag-2-54mm-maks-dopust-tok-3a-connfly/"/>
+      <property name="Vendor" value="Degson"/>
+      <property name="Vendor URL" value="https://www.degson.com/content/details_552_4404684.html?lang=en"/>
       <property name="Fit_NaIon" value="yes"/>
       <property name="Fit_LTO_2S" value="yes"/>
       <property name="Value_NaIon" value="SOLAR 12V"/>
       <property name="Value_LTO_2S" value="SOLAR 12V"/>
       <property name="Assembly" value="Na-ion: FIT; LTO 2S: FIT"/>
       <property name="Nominal" value="SOLAR"/>
-      <property name="MPN_NaIon" value="DS1021-1X40SF11-B"/>
-      <property name="MPN_LTO_2S" value="DS1021-1X40SF11-B"/>
+      <property name="MPN_NaIon" value="15EDGVC-3.5-02P"/>
+      <property name="MPN_LTO_2S" value="15EDGVC-3.5-02P"/>
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="SOLAR 12V"/>
-      <property name="MPN_NaIon_NoCold" value="DS1021-1X40SF11-B"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="MPN_NaIon_NoCold" value="15EDGVC-3.5-02P"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>f0636ed8-7c04-54ec-9310-2cd6c5c5c4c4</tstamps>
       <units>
@@ -903,46 +922,47 @@ LTO:6.8pF</field>
     </comp>
     <comp ref="J8">
       <value>Na-ion 1S</value>
-      <footprint>Meshcore:PinHeader_1x02_P2.54mm_Vertical</footprint>
-      <description>Danomsk S4.6 approved substitution. Одна заготовка на все восемь разъёмов: три отрезка по 4 и пять по 2 контакта, всего 22. Штырь 0,64 мм, 3 A/контакт. J1/J2 в S4.5 отсутствуют.</description>
+      <footprint>Meshcore:Degson_15EDGVC_1x02_P3.50mm</footprint>
+      <datasheet>https://www.degson.com/content/details_552_4404684.html?lang=en</datasheet>
+      <description>Degson 3.5 mm pluggable terminal. Mate with 15EDGK-3.5-02P. Na-ion: 1 PACK+, 2 GND.</description>
       <fields>
-        <field name="MPN">DS1021-1X40SF11-B</field>
+        <field name="MPN">15EDGVC-3.5-02P</field>
         <field name="LCSC"/>
-        <field name="Vendor">Danomsk</field>
-        <field name="Vendor URL">https://www.danomsk.ru/shop/7-kommutatsiya/121-razemy/306-soediniteli-pryamougolnye/195992-pls-40-ds1021-1x40sf11-b-vilka-na-platu-shag-2-54mm-maks-dopust-tok-3a-connfly/</field>
+        <field name="Vendor">Degson</field>
+        <field name="Vendor URL">https://www.degson.com/content/details_552_4404684.html?lang=en</field>
         <field name="Fit_NaIon">yes</field>
         <field name="Fit_LTO_2S">yes</field>
         <field name="Value_NaIon">Na-ion 1S</field>
         <field name="Value_LTO_2S">Na-ion 1S</field>
         <field name="Assembly">Na-ion: FIT; LTO 2S: FIT</field>
         <field name="Nominal">BAT</field>
-        <field name="MPN_NaIon">DS1021-1X40SF11-B</field>
-        <field name="MPN_LTO_2S">DS1021-1X40SF11-B</field>
+        <field name="MPN_NaIon">15EDGVC-3.5-02P</field>
+        <field name="MPN_LTO_2S">15EDGVC-3.5-02P</field>
         <field name="Fit_NaIon_NoCold">yes</field>
         <field name="Value_NaIon_NoCold">Na-ion 1S</field>
-        <field name="MPN_NaIon_NoCold">DS1021-1X40SF11-B</field>
-        <field name="Footprint">Meshcore:PinHeader_1x02_P2.54mm_Vertical</field>
-        <field name="Datasheet"/>
-        <field name="Description">Danomsk S4.6 approved substitution. Одна заготовка на все восемь разъёмов: три отрезка по 4 и пять по 2 контакта, всего 22. Штырь 0,64 мм, 3 A/контакт. J1/J2 в S4.5 отсутствуют.</field>
+        <field name="MPN_NaIon_NoCold">15EDGVC-3.5-02P</field>
+        <field name="Footprint">Meshcore:Degson_15EDGVC_1x02_P3.50mm</field>
+        <field name="Datasheet">https://www.degson.com/content/details_552_4404684.html?lang=en</field>
+        <field name="Description">Degson 3.5 mm pluggable terminal. Mate with 15EDGK-3.5-02P. Na-ion: 1 PACK+, 2 GND.</field>
       </fields>
       <libsource lib="Meshcore" part="J2" description=""/>
-      <property name="MPN" value="DS1021-1X40SF11-B"/>
+      <property name="MPN" value="15EDGVC-3.5-02P"/>
       <property name="LCSC" value=""/>
-      <property name="Vendor" value="Danomsk"/>
-      <property name="Vendor URL" value="https://www.danomsk.ru/shop/7-kommutatsiya/121-razemy/306-soediniteli-pryamougolnye/195992-pls-40-ds1021-1x40sf11-b-vilka-na-platu-shag-2-54mm-maks-dopust-tok-3a-connfly/"/>
+      <property name="Vendor" value="Degson"/>
+      <property name="Vendor URL" value="https://www.degson.com/content/details_552_4404684.html?lang=en"/>
       <property name="Fit_NaIon" value="yes"/>
       <property name="Fit_LTO_2S" value="yes"/>
       <property name="Value_NaIon" value="Na-ion 1S"/>
       <property name="Value_LTO_2S" value="Na-ion 1S"/>
       <property name="Assembly" value="Na-ion: FIT; LTO 2S: FIT"/>
       <property name="Nominal" value="BAT"/>
-      <property name="MPN_NaIon" value="DS1021-1X40SF11-B"/>
-      <property name="MPN_LTO_2S" value="DS1021-1X40SF11-B"/>
+      <property name="MPN_NaIon" value="15EDGVC-3.5-02P"/>
+      <property name="MPN_LTO_2S" value="15EDGVC-3.5-02P"/>
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="Na-ion 1S"/>
-      <property name="MPN_NaIon_NoCold" value="DS1021-1X40SF11-B"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="MPN_NaIon_NoCold" value="15EDGVC-3.5-02P"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>b584f182-69a0-5df8-8ce5-b369065f287d</tstamps>
       <units>
@@ -994,8 +1014,8 @@ LTO:6.8pF</field>
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="100uH"/>
       <property name="MPN_NaIon_NoCold" value="CDRH127/LDNP-101MC"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>eaef6955-e9cb-519a-9ca7-2c441dc753d4</tstamps>
       <units>
@@ -1047,8 +1067,8 @@ LTO:6.8pF</field>
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="AO3401A"/>
       <property name="MPN_NaIon_NoCold" value="AO3401A"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>1ea43b28-d6f6-5178-b7bb-97363ebd9efa</tstamps>
       <units>
@@ -1104,8 +1124,8 @@ LTO:6.8pF</field>
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="0.28R 1%"/>
       <property name="MPN_NaIon_NoCold" value="WSL2512R2800FEA"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>daa43230-62a6-5c46-a9a5-9742c700d2df</tstamps>
       <units>
@@ -1160,8 +1180,8 @@ LTO:118k</field>
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="60.4k 1%"/>
       <property name="MPN_NaIon_NoCold" value="RC0805FR-0760K4L"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>4edd2469-2346-5a61-a642-c1f883e7606c</tstamps>
       <units>
@@ -1216,8 +1236,8 @@ LTO:100k</field>
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="100k 1%"/>
       <property name="MPN_NaIon_NoCold" value="RC0805FR-07100KL"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>b5ff845d-d836-5400-898a-fdfd25fcd9b3</tstamps>
       <units>
@@ -1269,8 +1289,8 @@ LTO:100k</field>
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="1M 1%"/>
       <property name="MPN_NaIon_NoCold" value="RC0805FR-071ML"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>023155ef-4df1-5942-ab53-aa0ba577223a</tstamps>
       <units>
@@ -1322,8 +1342,8 @@ LTO:100k</field>
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="120R"/>
       <property name="MPN_NaIon_NoCold" value="RC0805FR-07120RL"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>062f9791-2193-52dd-bec1-aac935abbe52</tstamps>
       <units>
@@ -1375,8 +1395,8 @@ LTO:100k</field>
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="100k 1%"/>
       <property name="MPN_NaIon_NoCold" value="RC0805FR-07100KL"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>867a719f-a164-5a84-9366-94b1c690445c</tstamps>
       <units>
@@ -1428,8 +1448,8 @@ LTO:100k</field>
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="10k 1%"/>
       <property name="MPN_NaIon_NoCold" value="RC0805FR-0710KL"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>5ed44b99-5853-5f4c-80c5-a4096d1a901e</tstamps>
       <units>
@@ -1481,8 +1501,8 @@ LTO:100k</field>
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="10k"/>
       <property name="MPN_NaIon_NoCold" value="RC0805FR-0710KL"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>79534171-f7e8-50eb-9c6b-3cb5a00b8d57</tstamps>
       <units>
@@ -1534,8 +1554,8 @@ LTO:100k</field>
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="10k"/>
       <property name="MPN_NaIon_NoCold" value="RC0805FR-0710KL"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>66f1fb44-8675-58f7-acf2-98717b3b077a</tstamps>
       <units>
@@ -1587,8 +1607,8 @@ LTO:100k</field>
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="10k"/>
       <property name="MPN_NaIon_NoCold" value="RC0805FR-0710KL"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>5efa1631-9de0-51f1-9699-6853128e2e3d</tstamps>
       <units>
@@ -1644,10 +1664,65 @@ LTO:0R</field>
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="0R jumper"/>
       <property name="MPN_NaIon_NoCold" value="RC2512JK-070RL"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>570e3d6c-b205-5414-96ca-ddc242128d9b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R77">
+      <value>0R</value>
+      <footprint>Meshcore:R_0805_2012Metric</footprint>
+      <description>CN3722 upper charge-voltage divider trim; fit 0 ohms by default.</description>
+      <fields>
+        <field name="Value display 1">0R</field>
+        <field name="MPN">RC0805FR-070RL</field>
+        <field name="LCSC"/>
+        <field name="Vendor"/>
+        <field name="Vendor URL"/>
+        <field name="Fit_NaIon">yes</field>
+        <field name="Fit_LTO_2S">yes</field>
+        <field name="Value_NaIon">0R</field>
+        <field name="Value_LTO_2S">0R</field>
+        <field name="Assembly">Na-ion: FIT; LTO 2S: FIT</field>
+        <field name="Nominal">0R</field>
+        <field name="MPN_NaIon">RC0805FR-070RL</field>
+        <field name="MPN_LTO_2S">RC0805FR-070RL</field>
+        <field name="Fit_NaIon_NoCold">yes</field>
+        <field name="Value_NaIon_NoCold">0R</field>
+        <field name="MPN_NaIon_NoCold">RC0805FR-070RL</field>
+        <field name="Footprint">Meshcore:R_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">CN3722 upper charge-voltage divider trim; fit 0 ohms by default.</field>
+      </fields>
+      <libsource lib="Meshcore" part="R_V" description=""/>
+      <property name="Value display 1" value="0R"/>
+      <property name="MPN" value="RC0805FR-070RL"/>
+      <property name="LCSC" value=""/>
+      <property name="Vendor" value=""/>
+      <property name="Vendor URL" value=""/>
+      <property name="Fit_NaIon" value="yes"/>
+      <property name="Fit_LTO_2S" value="yes"/>
+      <property name="Value_NaIon" value="0R"/>
+      <property name="Value_LTO_2S" value="0R"/>
+      <property name="Assembly" value="Na-ion: FIT; LTO 2S: FIT"/>
+      <property name="Nominal" value="0R"/>
+      <property name="MPN_NaIon" value="RC0805FR-070RL"/>
+      <property name="MPN_LTO_2S" value="RC0805FR-070RL"/>
+      <property name="Fit_NaIon_NoCold" value="yes"/>
+      <property name="Value_NaIon_NoCold" value="0R"/>
+      <property name="MPN_NaIon_NoCold" value="RC0805FR-070RL"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>acca7953-0aee-412f-82fb-19c42be14ac3</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1697,8 +1772,8 @@ LTO:0R</field>
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="SOLAR"/>
       <property name="MPN_NaIon_NoCold" value="PCB test pad / not purchased"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <property name="exclude_from_bom"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>a462633a-eda0-5abb-9938-b5983fba7b97</tstamps>
@@ -1749,8 +1824,8 @@ LTO:0R</field>
       <property name="Fit_NaIon_NoCold" value="yes"/>
       <property name="Value_NaIon_NoCold" value="CN3722"/>
       <property name="MPN_NaIon_NoCold" value="CN3722"/>
-      <property name="Sheetname" value="Meshcore_NaIon"/>
-      <property name="Sheetfile" value="Meshcore_NaIon.kicad_sch"/>
+      <property name="Sheetname" value="MeshRepeater_v1"/>
+      <property name="Sheetfile" value="MeshRepeater_v1.kicad_sch"/>
       <sheetpath names="/" tstamps="/"/>
       <tstamps>3398d773-ca06-57de-a940-53b712d8b420</tstamps>
       <units>
@@ -1940,48 +2015,48 @@ LTO:0R</field>
       </units>
     </comp>
     <comp ref="C15">
-      <value>470uF 25V</value>
-      <footprint>Meshcore:CP_Elec_10x10.2</footprint>
-      <datasheet>https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1181.pdf</datasheet>
-      <description>Panasonic FK polarized SMD aluminum electrolytic, 470uF 25V +/-20%, diameter10mm, height10.2mm. One per LC stage; plus to R40/R41, minus to GND. At20C nominal minus20%=376uF. Impedance &lt;=80mOhm and ripple850mArms at100kHz; cold/transient performance requires prototype validation.</description>
+      <value>680uF 16V</value>
+      <footprint>Meshcore:CP_Panasonic_EEUFC1C681L_Horizontal</footprint>
+      <datasheet>https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEUFC1C681L</datasheet>
+      <description>Panasonic EEUFC1C681L polarized leaded aluminum electrolytic, 680uF 16V +/-20%, diameter 8mm by length 20mm, mounted horizontally with short leads and mechanical retention. Two in parallel per LC stage; positive after R40/R41, negative to GND. Bench ESR and cold transient validation required.</description>
       <fields>
-        <field name="MPN">EEEFK1E471P</field>
+        <field name="MPN">EEUFC1C681L</field>
         <field name="LCSC"/>
         <field name="Vendor">Danomsk</field>
-        <field name="Vendor URL">https://www.danomsk.ru/shop/5-kondensatory/88-kondensatory-elektroliticheskie/737-kondensatory-elektroliticheskie-smd/197271-chip-el-lit-eeefk1e471p-25v-470uf-10-10-2-105-c-panasonic/</field>
+        <field name="Vendor URL">https://www.danomsk.ru/shop/5-kondensatory/88-kondensatory-elektroliticheskie/738-kondensatory-elektroliticheskie-vyvodnye/200647-eeufc1c681l-680-16-680uf-16v-8-20-105-c-2000ch-lowimp-panasonic/</field>
         <field name="Fit_NaIon">yes</field>
         <field name="Fit_LTO_2S">yes</field>
-        <field name="Value_NaIon">470uF 25V</field>
-        <field name="Value_LTO_2S">470uF 25V</field>
+        <field name="Value_NaIon">680uF 16V</field>
+        <field name="Value_LTO_2S">680uF 16V</field>
         <field name="Assembly">Na-ion: FIT; LTO 2S: FIT</field>
-        <field name="Nominal">470uF</field>
-        <field name="MPN_NaIon">EEEFK1E471P</field>
-        <field name="MPN_LTO_2S">EEEFK1E471P</field>
+        <field name="Nominal">680uF</field>
+        <field name="MPN_NaIon">EEUFC1C681L</field>
+        <field name="MPN_LTO_2S">EEUFC1C681L</field>
         <field name="Fit_NaIon_NoCold">yes</field>
-        <field name="Value_NaIon_NoCold">470uF 25V</field>
-        <field name="MPN_NaIon_NoCold">EEEFK1E471P</field>
-        <field name="Package">SMD D10 x H10.2 mm</field>
-        <field name="Footprint">Meshcore:CP_Elec_10x10.2</field>
-        <field name="Datasheet">https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1181.pdf</field>
-        <field name="Description">Panasonic FK polarized SMD aluminum electrolytic, 470uF 25V +/-20%, diameter10mm, height10.2mm. One per LC stage; plus to R40/R41, minus to GND. At20C nominal minus20%=376uF. Impedance &lt;=80mOhm and ripple850mArms at100kHz; cold/transient performance requires prototype validation.</field>
+        <field name="Value_NaIon_NoCold">680uF 16V</field>
+        <field name="MPN_NaIon_NoCold">EEUFC1C681L</field>
+        <field name="Package">THT diameter 8 x length 20 mm, horizontal</field>
+        <field name="Footprint">Meshcore:CP_Panasonic_EEUFC1C681L_Horizontal</field>
+        <field name="Datasheet">https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEUFC1C681L</field>
+        <field name="Description">Panasonic EEUFC1C681L polarized leaded aluminum electrolytic, 680uF 16V +/-20%, diameter 8mm by length 20mm, mounted horizontally with short leads and mechanical retention. Two in parallel per LC stage; positive after R40/R41, negative to GND. Bench ESR and cold transient validation required.</field>
       </fields>
       <libsource lib="Meshcore" part="C_Polarized_V" description="Polarized capacitor"/>
-      <property name="MPN" value="EEEFK1E471P"/>
+      <property name="MPN" value="EEUFC1C681L"/>
       <property name="LCSC" value=""/>
       <property name="Vendor" value="Danomsk"/>
-      <property name="Vendor URL" value="https://www.danomsk.ru/shop/5-kondensatory/88-kondensatory-elektroliticheskie/737-kondensatory-elektroliticheskie-smd/197271-chip-el-lit-eeefk1e471p-25v-470uf-10-10-2-105-c-panasonic/"/>
+      <property name="Vendor URL" value="https://www.danomsk.ru/shop/5-kondensatory/88-kondensatory-elektroliticheskie/738-kondensatory-elektroliticheskie-vyvodnye/200647-eeufc1c681l-680-16-680uf-16v-8-20-105-c-2000ch-lowimp-panasonic/"/>
       <property name="Fit_NaIon" value="yes"/>
       <property name="Fit_LTO_2S" value="yes"/>
-      <property name="Value_NaIon" value="470uF 25V"/>
-      <property name="Value_LTO_2S" value="470uF 25V"/>
+      <property name="Value_NaIon" value="680uF 16V"/>
+      <property name="Value_LTO_2S" value="680uF 16V"/>
       <property name="Assembly" value="Na-ion: FIT; LTO 2S: FIT"/>
-      <property name="Nominal" value="470uF"/>
-      <property name="MPN_NaIon" value="EEEFK1E471P"/>
-      <property name="MPN_LTO_2S" value="EEEFK1E471P"/>
+      <property name="Nominal" value="680uF"/>
+      <property name="MPN_NaIon" value="EEUFC1C681L"/>
+      <property name="MPN_LTO_2S" value="EEUFC1C681L"/>
       <property name="Fit_NaIon_NoCold" value="yes"/>
-      <property name="Value_NaIon_NoCold" value="470uF 25V"/>
-      <property name="MPN_NaIon_NoCold" value="EEEFK1E471P"/>
-      <property name="Package" value="SMD D10 x H10.2 mm"/>
+      <property name="Value_NaIon_NoCold" value="680uF 16V"/>
+      <property name="MPN_NaIon_NoCold" value="EEUFC1C681L"/>
+      <property name="Package" value="THT diameter 8 x length 20 mm, horizontal"/>
       <property name="Sheetname" value="2. Converter"/>
       <property name="Sheetfile" value="Converter.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -1998,48 +2073,48 @@ LTO:0R</field>
       </units>
     </comp>
     <comp ref="C16">
-      <value>470uF 25V</value>
-      <footprint>Meshcore:CP_Elec_10x10.2</footprint>
-      <datasheet>https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1181.pdf</datasheet>
-      <description>Panasonic FK polarized SMD aluminum electrolytic, 470uF 25V +/-20%, diameter10mm, height10.2mm. One per LC stage; plus to R40/R41, minus to GND. At20C nominal minus20%=376uF. Impedance &lt;=80mOhm and ripple850mArms at100kHz; cold/transient performance requires prototype validation.</description>
+      <value>680uF 16V</value>
+      <footprint>Meshcore:CP_Panasonic_EEUFC1C681L_Horizontal</footprint>
+      <datasheet>https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEUFC1C681L</datasheet>
+      <description>Panasonic EEUFC1C681L polarized leaded aluminum electrolytic, 680uF 16V +/-20%, diameter 8mm by length 20mm, mounted horizontally with short leads and mechanical retention. Two in parallel per LC stage; positive after R40/R41, negative to GND. Bench ESR and cold transient validation required.</description>
       <fields>
-        <field name="MPN">EEEFK1E471P</field>
+        <field name="MPN">EEUFC1C681L</field>
         <field name="LCSC"/>
         <field name="Vendor">Danomsk</field>
-        <field name="Vendor URL">https://www.danomsk.ru/shop/5-kondensatory/88-kondensatory-elektroliticheskie/737-kondensatory-elektroliticheskie-smd/197271-chip-el-lit-eeefk1e471p-25v-470uf-10-10-2-105-c-panasonic/</field>
+        <field name="Vendor URL">https://www.danomsk.ru/shop/5-kondensatory/88-kondensatory-elektroliticheskie/738-kondensatory-elektroliticheskie-vyvodnye/200647-eeufc1c681l-680-16-680uf-16v-8-20-105-c-2000ch-lowimp-panasonic/</field>
         <field name="Fit_NaIon">yes</field>
         <field name="Fit_LTO_2S">yes</field>
-        <field name="Value_NaIon">470uF 25V</field>
-        <field name="Value_LTO_2S">470uF 25V</field>
+        <field name="Value_NaIon">680uF 16V</field>
+        <field name="Value_LTO_2S">680uF 16V</field>
         <field name="Assembly">Na-ion: FIT; LTO 2S: FIT</field>
-        <field name="Nominal">470uF</field>
-        <field name="MPN_NaIon">EEEFK1E471P</field>
-        <field name="MPN_LTO_2S">EEEFK1E471P</field>
+        <field name="Nominal">680uF</field>
+        <field name="MPN_NaIon">EEUFC1C681L</field>
+        <field name="MPN_LTO_2S">EEUFC1C681L</field>
         <field name="Fit_NaIon_NoCold">yes</field>
-        <field name="Value_NaIon_NoCold">470uF 25V</field>
-        <field name="MPN_NaIon_NoCold">EEEFK1E471P</field>
-        <field name="Package">SMD D10 x H10.2 mm</field>
-        <field name="Footprint">Meshcore:CP_Elec_10x10.2</field>
-        <field name="Datasheet">https://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/ABA0000C1181.pdf</field>
-        <field name="Description">Panasonic FK polarized SMD aluminum electrolytic, 470uF 25V +/-20%, diameter10mm, height10.2mm. One per LC stage; plus to R40/R41, minus to GND. At20C nominal minus20%=376uF. Impedance &lt;=80mOhm and ripple850mArms at100kHz; cold/transient performance requires prototype validation.</field>
+        <field name="Value_NaIon_NoCold">680uF 16V</field>
+        <field name="MPN_NaIon_NoCold">EEUFC1C681L</field>
+        <field name="Package">THT diameter 8 x length 20 mm, horizontal</field>
+        <field name="Footprint">Meshcore:CP_Panasonic_EEUFC1C681L_Horizontal</field>
+        <field name="Datasheet">https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEUFC1C681L</field>
+        <field name="Description">Panasonic EEUFC1C681L polarized leaded aluminum electrolytic, 680uF 16V +/-20%, diameter 8mm by length 20mm, mounted horizontally with short leads and mechanical retention. Two in parallel per LC stage; positive after R40/R41, negative to GND. Bench ESR and cold transient validation required.</field>
       </fields>
       <libsource lib="Meshcore" part="C_Polarized_V" description="Polarized capacitor"/>
-      <property name="MPN" value="EEEFK1E471P"/>
+      <property name="MPN" value="EEUFC1C681L"/>
       <property name="LCSC" value=""/>
       <property name="Vendor" value="Danomsk"/>
-      <property name="Vendor URL" value="https://www.danomsk.ru/shop/5-kondensatory/88-kondensatory-elektroliticheskie/737-kondensatory-elektroliticheskie-smd/197271-chip-el-lit-eeefk1e471p-25v-470uf-10-10-2-105-c-panasonic/"/>
+      <property name="Vendor URL" value="https://www.danomsk.ru/shop/5-kondensatory/88-kondensatory-elektroliticheskie/738-kondensatory-elektroliticheskie-vyvodnye/200647-eeufc1c681l-680-16-680uf-16v-8-20-105-c-2000ch-lowimp-panasonic/"/>
       <property name="Fit_NaIon" value="yes"/>
       <property name="Fit_LTO_2S" value="yes"/>
-      <property name="Value_NaIon" value="470uF 25V"/>
-      <property name="Value_LTO_2S" value="470uF 25V"/>
+      <property name="Value_NaIon" value="680uF 16V"/>
+      <property name="Value_LTO_2S" value="680uF 16V"/>
       <property name="Assembly" value="Na-ion: FIT; LTO 2S: FIT"/>
-      <property name="Nominal" value="470uF"/>
-      <property name="MPN_NaIon" value="EEEFK1E471P"/>
-      <property name="MPN_LTO_2S" value="EEEFK1E471P"/>
+      <property name="Nominal" value="680uF"/>
+      <property name="MPN_NaIon" value="EEUFC1C681L"/>
+      <property name="MPN_LTO_2S" value="EEUFC1C681L"/>
       <property name="Fit_NaIon_NoCold" value="yes"/>
-      <property name="Value_NaIon_NoCold" value="470uF 25V"/>
-      <property name="MPN_NaIon_NoCold" value="EEEFK1E471P"/>
-      <property name="Package" value="SMD D10 x H10.2 mm"/>
+      <property name="Value_NaIon_NoCold" value="680uF 16V"/>
+      <property name="MPN_NaIon_NoCold" value="EEUFC1C681L"/>
+      <property name="Package" value="THT diameter 8 x length 20 mm, horizontal"/>
       <property name="Sheetname" value="2. Converter"/>
       <property name="Sheetfile" value="Converter.kicad_sch"/>
       <property name="ki_keywords" value="cap capacitor"/>
@@ -2111,7 +2186,7 @@ LTO:0R</field>
     <comp ref="C54">
       <value>22uF 25V X5R / DNP</value>
       <footprint>Meshcore:C_0805_2012Metric</footprint>
-      <description>Optional 22 uF 0805 output position, SYS_PRE to GND before R55. DNP at initial assembly.</description>
+      <description>Optional 22 uF 0805 output position, SYS_PRE to GND before L3. DNP at initial assembly.</description>
       <fields>
         <field name="MPN">CL21A226MAQNNNE</field>
         <field name="LCSC"/>
@@ -2130,7 +2205,7 @@ LTO:0R</field>
         <field name="MPN_NaIon_NoCold">CL21A226MAQNNNE</field>
         <field name="Footprint">Meshcore:C_0805_2012Metric</field>
         <field name="Datasheet"/>
-        <field name="Description">Optional 22 uF 0805 output position, SYS_PRE to GND before R55. DNP at initial assembly.</field>
+        <field name="Description">Optional 22 uF 0805 output position, SYS_PRE to GND before L3. DNP at initial assembly.</field>
       </fields>
       <libsource lib="Meshcore" part="C_V" description=""/>
       <property name="MPN" value="CL21A226MAQNNNE"/>
@@ -2164,7 +2239,7 @@ LTO:0R</field>
     <comp ref="C55">
       <value>22uF 25V X5R / DNP</value>
       <footprint>Meshcore:C_0805_2012Metric</footprint>
-      <description>Optional 22 uF 0805 output position, SYS_PRE to GND before R55. DNP at initial assembly.</description>
+      <description>Optional 22 uF 0805 output position, SYS_PRE to GND before L3. DNP at initial assembly.</description>
       <fields>
         <field name="MPN">CL21A226MAQNNNE</field>
         <field name="LCSC"/>
@@ -2183,7 +2258,7 @@ LTO:0R</field>
         <field name="MPN_NaIon_NoCold">CL21A226MAQNNNE</field>
         <field name="Footprint">Meshcore:C_0805_2012Metric</field>
         <field name="Datasheet"/>
-        <field name="Description">Optional 22 uF 0805 output position, SYS_PRE to GND before R55. DNP at initial assembly.</field>
+        <field name="Description">Optional 22 uF 0805 output position, SYS_PRE to GND before L3. DNP at initial assembly.</field>
       </fields>
       <libsource lib="Meshcore" part="C_V" description=""/>
       <property name="MPN" value="CL21A226MAQNNNE"/>
@@ -2217,7 +2292,7 @@ LTO:0R</field>
     <comp ref="C67">
       <value>22uF 25V X5R / DNP</value>
       <footprint>Meshcore:C_0805_2012Metric</footprint>
-      <description>Optional 22 uF 0805 output position, SYS_PRE to GND before R55. DNP at initial assembly.</description>
+      <description>Optional 22 uF 0805 output position, SYS_PRE to GND before L3. DNP at initial assembly.</description>
       <fields>
         <field name="MPN">CL21A226MAQNNNE</field>
         <field name="LCSC"/>
@@ -2236,7 +2311,7 @@ LTO:0R</field>
         <field name="MPN_NaIon_NoCold">CL21A226MAQNNNE</field>
         <field name="Footprint">Meshcore:C_0805_2012Metric</field>
         <field name="Datasheet"/>
-        <field name="Description">Optional 22 uF 0805 output position, SYS_PRE to GND before R55. DNP at initial assembly.</field>
+        <field name="Description">Optional 22 uF 0805 output position, SYS_PRE to GND before L3. DNP at initial assembly.</field>
       </fields>
       <libsource lib="Meshcore" part="C_V" description=""/>
       <property name="MPN" value="CL21A226MAQNNNE"/>
@@ -2270,7 +2345,7 @@ LTO:0R</field>
     <comp ref="C68">
       <value>22uF 25V X5R / DNP</value>
       <footprint>Meshcore:C_0805_2012Metric</footprint>
-      <description>Optional 22 uF 0805 output position, SYS_PRE to GND before R55. DNP at initial assembly.</description>
+      <description>Optional 22 uF 0805 output position, SYS_PRE to GND before L3. DNP at initial assembly.</description>
       <fields>
         <field name="MPN">CL21A226MAQNNNE</field>
         <field name="LCSC"/>
@@ -2289,7 +2364,7 @@ LTO:0R</field>
         <field name="MPN_NaIon_NoCold">CL21A226MAQNNNE</field>
         <field name="Footprint">Meshcore:C_0805_2012Metric</field>
         <field name="Datasheet"/>
-        <field name="Description">Optional 22 uF 0805 output position, SYS_PRE to GND before R55. DNP at initial assembly.</field>
+        <field name="Description">Optional 22 uF 0805 output position, SYS_PRE to GND before L3. DNP at initial assembly.</field>
       </fields>
       <libsource lib="Meshcore" part="C_V" description=""/>
       <property name="MPN" value="CL21A226MAQNNNE"/>
@@ -2311,6 +2386,179 @@ LTO:0R</field>
       <property name="Sheetfile" value="Converter.kicad_sch"/>
       <sheetpath names="/2. Converter/" tstamps="/03ee4acb-a737-5c74-974d-bf1467f75f16/"/>
       <tstamps>a5151816-65d6-41dd-b58e-8a01fc37989f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C69">
+      <value>680uF 16V</value>
+      <footprint>Meshcore:CP_Panasonic_EEUFC1C681L_Horizontal</footprint>
+      <datasheet>https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEUFC1C681L</datasheet>
+      <description>Panasonic EEUFC1C681L polarized leaded aluminum electrolytic, 680uF 16V +/-20%, diameter 8mm by length 20mm, mounted horizontally with short leads and mechanical retention. Two in parallel per LC stage; positive after R40/R41, negative to GND. Bench ESR and cold transient validation required.</description>
+      <fields>
+        <field name="MPN">EEUFC1C681L</field>
+        <field name="LCSC"/>
+        <field name="Vendor">Danomsk</field>
+        <field name="Vendor URL">https://www.danomsk.ru/shop/5-kondensatory/88-kondensatory-elektroliticheskie/738-kondensatory-elektroliticheskie-vyvodnye/200647-eeufc1c681l-680-16-680uf-16v-8-20-105-c-2000ch-lowimp-panasonic/</field>
+        <field name="Fit_NaIon">yes</field>
+        <field name="Fit_LTO_2S">yes</field>
+        <field name="Value_NaIon">680uF 16V</field>
+        <field name="Value_LTO_2S">680uF 16V</field>
+        <field name="Assembly">Na-ion: FIT; LTO 2S: FIT</field>
+        <field name="Nominal">680uF</field>
+        <field name="MPN_NaIon">EEUFC1C681L</field>
+        <field name="MPN_LTO_2S">EEUFC1C681L</field>
+        <field name="Fit_NaIon_NoCold">yes</field>
+        <field name="Value_NaIon_NoCold">680uF 16V</field>
+        <field name="MPN_NaIon_NoCold">EEUFC1C681L</field>
+        <field name="Package">THT diameter 8 x length 20 mm, horizontal</field>
+        <field name="Footprint">Meshcore:CP_Panasonic_EEUFC1C681L_Horizontal</field>
+        <field name="Datasheet">https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEUFC1C681L</field>
+        <field name="Description">Panasonic EEUFC1C681L polarized leaded aluminum electrolytic, 680uF 16V +/-20%, diameter 8mm by length 20mm, mounted horizontally with short leads and mechanical retention. Two in parallel per LC stage; positive after R40/R41, negative to GND. Bench ESR and cold transient validation required.</field>
+      </fields>
+      <libsource lib="Meshcore" part="C_Polarized_V" description="Polarized capacitor"/>
+      <property name="MPN" value="EEUFC1C681L"/>
+      <property name="LCSC" value=""/>
+      <property name="Vendor" value="Danomsk"/>
+      <property name="Vendor URL" value="https://www.danomsk.ru/shop/5-kondensatory/88-kondensatory-elektroliticheskie/738-kondensatory-elektroliticheskie-vyvodnye/200647-eeufc1c681l-680-16-680uf-16v-8-20-105-c-2000ch-lowimp-panasonic/"/>
+      <property name="Fit_NaIon" value="yes"/>
+      <property name="Fit_LTO_2S" value="yes"/>
+      <property name="Value_NaIon" value="680uF 16V"/>
+      <property name="Value_LTO_2S" value="680uF 16V"/>
+      <property name="Assembly" value="Na-ion: FIT; LTO 2S: FIT"/>
+      <property name="Nominal" value="680uF"/>
+      <property name="MPN_NaIon" value="EEUFC1C681L"/>
+      <property name="MPN_LTO_2S" value="EEUFC1C681L"/>
+      <property name="Fit_NaIon_NoCold" value="yes"/>
+      <property name="Value_NaIon_NoCold" value="680uF 16V"/>
+      <property name="MPN_NaIon_NoCold" value="EEUFC1C681L"/>
+      <property name="Package" value="THT diameter 8 x length 20 mm, horizontal"/>
+      <property name="Sheetname" value="2. Converter"/>
+      <property name="Sheetfile" value="Converter.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/2. Converter/" tstamps="/03ee4acb-a737-5c74-974d-bf1467f75f16/"/>
+      <tstamps>1842024a-f974-52a6-946a-fde571465385</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C70">
+      <value>680uF 16V</value>
+      <footprint>Meshcore:CP_Panasonic_EEUFC1C681L_Horizontal</footprint>
+      <datasheet>https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEUFC1C681L</datasheet>
+      <description>Panasonic EEUFC1C681L polarized leaded aluminum electrolytic, 680uF 16V +/-20%, diameter 8mm by length 20mm, mounted horizontally with short leads and mechanical retention. Two in parallel per LC stage; positive after R40/R41, negative to GND. Bench ESR and cold transient validation required.</description>
+      <fields>
+        <field name="MPN">EEUFC1C681L</field>
+        <field name="LCSC"/>
+        <field name="Vendor">Danomsk</field>
+        <field name="Vendor URL">https://www.danomsk.ru/shop/5-kondensatory/88-kondensatory-elektroliticheskie/738-kondensatory-elektroliticheskie-vyvodnye/200647-eeufc1c681l-680-16-680uf-16v-8-20-105-c-2000ch-lowimp-panasonic/</field>
+        <field name="Fit_NaIon">yes</field>
+        <field name="Fit_LTO_2S">yes</field>
+        <field name="Value_NaIon">680uF 16V</field>
+        <field name="Value_LTO_2S">680uF 16V</field>
+        <field name="Assembly">Na-ion: FIT; LTO 2S: FIT</field>
+        <field name="Nominal">680uF</field>
+        <field name="MPN_NaIon">EEUFC1C681L</field>
+        <field name="MPN_LTO_2S">EEUFC1C681L</field>
+        <field name="Fit_NaIon_NoCold">yes</field>
+        <field name="Value_NaIon_NoCold">680uF 16V</field>
+        <field name="MPN_NaIon_NoCold">EEUFC1C681L</field>
+        <field name="Package">THT diameter 8 x length 20 mm, horizontal</field>
+        <field name="Footprint">Meshcore:CP_Panasonic_EEUFC1C681L_Horizontal</field>
+        <field name="Datasheet">https://industrial.panasonic.com/ww/products/pt/aluminum-cap-lead/models/EEUFC1C681L</field>
+        <field name="Description">Panasonic EEUFC1C681L polarized leaded aluminum electrolytic, 680uF 16V +/-20%, diameter 8mm by length 20mm, mounted horizontally with short leads and mechanical retention. Two in parallel per LC stage; positive after R40/R41, negative to GND. Bench ESR and cold transient validation required.</field>
+      </fields>
+      <libsource lib="Meshcore" part="C_Polarized_V" description="Polarized capacitor"/>
+      <property name="MPN" value="EEUFC1C681L"/>
+      <property name="LCSC" value=""/>
+      <property name="Vendor" value="Danomsk"/>
+      <property name="Vendor URL" value="https://www.danomsk.ru/shop/5-kondensatory/88-kondensatory-elektroliticheskie/738-kondensatory-elektroliticheskie-vyvodnye/200647-eeufc1c681l-680-16-680uf-16v-8-20-105-c-2000ch-lowimp-panasonic/"/>
+      <property name="Fit_NaIon" value="yes"/>
+      <property name="Fit_LTO_2S" value="yes"/>
+      <property name="Value_NaIon" value="680uF 16V"/>
+      <property name="Value_LTO_2S" value="680uF 16V"/>
+      <property name="Assembly" value="Na-ion: FIT; LTO 2S: FIT"/>
+      <property name="Nominal" value="680uF"/>
+      <property name="MPN_NaIon" value="EEUFC1C681L"/>
+      <property name="MPN_LTO_2S" value="EEUFC1C681L"/>
+      <property name="Fit_NaIon_NoCold" value="yes"/>
+      <property name="Value_NaIon_NoCold" value="680uF 16V"/>
+      <property name="MPN_NaIon_NoCold" value="EEUFC1C681L"/>
+      <property name="Package" value="THT diameter 8 x length 20 mm, horizontal"/>
+      <property name="Sheetname" value="2. Converter"/>
+      <property name="Sheetfile" value="Converter.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/2. Converter/" tstamps="/03ee4acb-a737-5c74-974d-bf1467f75f16/"/>
+      <tstamps>5fe49ff5-8e3c-54ef-9567-3a7a8d9ea060</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D5">
+      <value>SMBJ3.3A / DNP</value>
+      <footprint>Meshcore:D_SMB</footprint>
+      <datasheet>https://datasheet.lcsc.com/lcsc/2410121913_JKSEMI-SMBJ3-3A_C362089.pdf</datasheet>
+      <description>Optional unidirectional 3.3 V VRWM TVS on FILTER_OUT directly at L4.2, before J11. Cathode to FILTER_OUT, anode to GND. DNP in all builds.</description>
+      <fields>
+        <field name="MPN">SMBJ3.3A</field>
+        <field name="LCSC">C362089</field>
+        <field name="Vendor">JKSEMI</field>
+        <field name="Vendor URL">https://www.lcsc.com/product-detail/C362089.html</field>
+        <field name="Fit_NaIon">no</field>
+        <field name="Fit_LTO_2S">no</field>
+        <field name="Value_NaIon">SMBJ3.3A / DNP</field>
+        <field name="Value_LTO_2S">SMBJ3.3A / DNP</field>
+        <field name="Assembly">Na-ion: DNP; Na-ion NoCOLD: DNP; LTO 2S: DNP</field>
+        <field name="Nominal">3.3 V VRWM</field>
+        <field name="MPN_NaIon">SMBJ3.3A</field>
+        <field name="MPN_LTO_2S">SMBJ3.3A</field>
+        <field name="Fit_NaIon_NoCold">no</field>
+        <field name="Value_NaIon_NoCold">SMBJ3.3A / DNP</field>
+        <field name="MPN_NaIon_NoCold">SMBJ3.3A</field>
+        <field name="Footprint">Meshcore:D_SMB</field>
+        <field name="Datasheet">https://datasheet.lcsc.com/lcsc/2410121913_JKSEMI-SMBJ3-3A_C362089.pdf</field>
+        <field name="Description">Optional unidirectional 3.3 V VRWM TVS on FILTER_OUT directly at L4.2, before J11. Cathode to FILTER_OUT, anode to GND. DNP in all builds.</field>
+      </fields>
+      <libsource lib="Meshcore" part="D_TVS_Unidirectional" description="Unidirectional transient-voltage suppressor"/>
+      <property name="MPN" value="SMBJ3.3A"/>
+      <property name="LCSC" value="C362089"/>
+      <property name="Vendor" value="JKSEMI"/>
+      <property name="Vendor URL" value="https://www.lcsc.com/product-detail/C362089.html"/>
+      <property name="Fit_NaIon" value="no"/>
+      <property name="Fit_LTO_2S" value="no"/>
+      <property name="Value_NaIon" value="SMBJ3.3A / DNP"/>
+      <property name="Value_LTO_2S" value="SMBJ3.3A / DNP"/>
+      <property name="Assembly" value="Na-ion: DNP; Na-ion NoCOLD: DNP; LTO 2S: DNP"/>
+      <property name="Nominal" value="3.3 V VRWM"/>
+      <property name="MPN_NaIon" value="SMBJ3.3A"/>
+      <property name="MPN_LTO_2S" value="SMBJ3.3A"/>
+      <property name="Fit_NaIon_NoCold" value="no"/>
+      <property name="Value_NaIon_NoCold" value="SMBJ3.3A / DNP"/>
+      <property name="MPN_NaIon_NoCold" value="SMBJ3.3A"/>
+      <property name="Sheetname" value="2. Converter"/>
+      <property name="Sheetfile" value="Converter.kicad_sch"/>
+      <property name="dnp"/>
+      <property name="ki_keywords" value="diode"/>
+      <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
+      <sheetpath names="/2. Converter/" tstamps="/03ee4acb-a737-5c74-974d-bf1467f75f16/"/>
+      <tstamps>c8fb7822-455e-4d1d-8c98-5f282aa387d3</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -2427,45 +2675,45 @@ LTO:0R</field>
       </units>
     </comp>
     <comp ref="L3">
-      <value>2.4uH</value>
-      <footprint>Meshcore:L_Sumida_CDRH127_LD</footprint>
-      <description>Requested Sumida CDRH127/LD. Procurement and transient qualification remain open.</description>
+      <value>10uH</value>
+      <footprint>Meshcore:L_Sumida_CDRH127_LDNP_100MC</footprint>
+      <description>Sumida CDRH127/LDNP-100MC, 10uH, first LC inductor. Verify saturation current and DCR in finished assembly.</description>
       <fields>
-        <field name="MPN">CDRH127/LDNP-2R4NC</field>
+        <field name="MPN">CDRH127/LDNP-100MC</field>
         <field name="LCSC"/>
         <field name="Vendor"/>
         <field name="Vendor URL"/>
         <field name="Fit_NaIon">yes</field>
         <field name="Fit_LTO_2S">yes</field>
-        <field name="Value_NaIon">2.4uH</field>
-        <field name="Value_LTO_2S">2.4uH</field>
+        <field name="Value_NaIon">10uH</field>
+        <field name="Value_LTO_2S">10uH</field>
         <field name="Assembly">Na-ion: FIT; LTO 2S: FIT</field>
-        <field name="Nominal">2.4uH</field>
-        <field name="MPN_NaIon">CDRH127/LDNP-2R4NC</field>
-        <field name="MPN_LTO_2S">CDRH127/LDNP-2R4NC</field>
+        <field name="Nominal">10uH</field>
+        <field name="MPN_NaIon">CDRH127/LDNP-100MC</field>
+        <field name="MPN_LTO_2S">CDRH127/LDNP-100MC</field>
         <field name="Fit_NaIon_NoCold">yes</field>
-        <field name="Value_NaIon_NoCold">2.4uH</field>
-        <field name="MPN_NaIon_NoCold">CDRH127/LDNP-2R4NC</field>
-        <field name="Footprint">Meshcore:L_Sumida_CDRH127_LD</field>
+        <field name="Value_NaIon_NoCold">10uH</field>
+        <field name="MPN_NaIon_NoCold">CDRH127/LDNP-100MC</field>
+        <field name="Footprint">Meshcore:L_Sumida_CDRH127_LDNP_100MC</field>
         <field name="Datasheet"/>
-        <field name="Description">Requested Sumida CDRH127/LD. Procurement and transient qualification remain open.</field>
+        <field name="Description">Sumida CDRH127/LDNP-100MC, 10uH, first LC inductor. Verify saturation current and DCR in finished assembly.</field>
       </fields>
       <libsource lib="Meshcore" part="L_H" description=""/>
-      <property name="MPN" value="CDRH127/LDNP-2R4NC"/>
+      <property name="MPN" value="CDRH127/LDNP-100MC"/>
       <property name="LCSC" value=""/>
       <property name="Vendor" value=""/>
       <property name="Vendor URL" value=""/>
       <property name="Fit_NaIon" value="yes"/>
       <property name="Fit_LTO_2S" value="yes"/>
-      <property name="Value_NaIon" value="2.4uH"/>
-      <property name="Value_LTO_2S" value="2.4uH"/>
+      <property name="Value_NaIon" value="10uH"/>
+      <property name="Value_LTO_2S" value="10uH"/>
       <property name="Assembly" value="Na-ion: FIT; LTO 2S: FIT"/>
-      <property name="Nominal" value="2.4uH"/>
-      <property name="MPN_NaIon" value="CDRH127/LDNP-2R4NC"/>
-      <property name="MPN_LTO_2S" value="CDRH127/LDNP-2R4NC"/>
+      <property name="Nominal" value="10uH"/>
+      <property name="MPN_NaIon" value="CDRH127/LDNP-100MC"/>
+      <property name="MPN_LTO_2S" value="CDRH127/LDNP-100MC"/>
       <property name="Fit_NaIon_NoCold" value="yes"/>
-      <property name="Value_NaIon_NoCold" value="2.4uH"/>
-      <property name="MPN_NaIon_NoCold" value="CDRH127/LDNP-2R4NC"/>
+      <property name="Value_NaIon_NoCold" value="10uH"/>
+      <property name="MPN_NaIon_NoCold" value="CDRH127/LDNP-100MC"/>
       <property name="Sheetname" value="2. Converter"/>
       <property name="Sheetfile" value="Converter.kicad_sch"/>
       <sheetpath names="/2. Converter/" tstamps="/03ee4acb-a737-5c74-974d-bf1467f75f16/"/>
@@ -2907,48 +3155,48 @@ LTO:49.9k</field>
       </units>
     </comp>
     <comp ref="R40">
-      <value>22mR 1%</value>
+      <value>56mR 1%</value>
       <footprint>Meshcore:R_Vishay_WSL2512_A3__A3_R40</footprint>
       <datasheet>https://www.vishay.com/docs/30100/wsl.pdf</datasheet>
-      <description>22mOhm series with the whole capacitor bank, not with load current.</description>
+      <description>56mOhm series with first whole capacitor bank, not with load current.</description>
       <fields>
-        <field name="MPN">WSL2512R0220FEA</field>
+        <field name="MPN">WSL2512R0560FEA</field>
         <field name="LCSC"/>
         <field name="Vendor"/>
         <field name="Vendor URL"/>
         <field name="Fit_NaIon">yes</field>
         <field name="Fit_LTO_2S">yes</field>
-        <field name="Value_NaIon">22mR 1%</field>
-        <field name="Value_LTO_2S">22mR 1%</field>
+        <field name="Value_NaIon">56mR 1%</field>
+        <field name="Value_LTO_2S">56mR 1%</field>
         <field name="Assembly">Na-ion: FIT; LTO 2S: FIT</field>
-        <field name="Nominal">22mR</field>
-        <field name="MPN_NaIon">WSL2512R0220FEA</field>
-        <field name="MPN_LTO_2S">WSL2512R0220FEA</field>
+        <field name="Nominal">56mR</field>
+        <field name="MPN_NaIon">WSL2512R0560FEA</field>
+        <field name="MPN_LTO_2S">WSL2512R0560FEA</field>
         <field name="Package">2512 / 1 W</field>
         <field name="Fit_NaIon_NoCold">yes</field>
-        <field name="Value_NaIon_NoCold">22mR 1%</field>
-        <field name="MPN_NaIon_NoCold">WSL2512R0220FEA</field>
+        <field name="Value_NaIon_NoCold">56mR 1%</field>
+        <field name="MPN_NaIon_NoCold">WSL2512R0560FEA</field>
         <field name="Footprint">Meshcore:R_Vishay_WSL2512_A3__A3_R40</field>
         <field name="Datasheet">https://www.vishay.com/docs/30100/wsl.pdf</field>
-        <field name="Description">22mOhm series with the whole capacitor bank, not with load current.</field>
+        <field name="Description">56mOhm series with first whole capacitor bank, not with load current.</field>
       </fields>
       <libsource lib="Meshcore" part="R_V" description=""/>
-      <property name="MPN" value="WSL2512R0220FEA"/>
+      <property name="MPN" value="WSL2512R0560FEA"/>
       <property name="LCSC" value=""/>
       <property name="Vendor" value=""/>
       <property name="Vendor URL" value=""/>
       <property name="Fit_NaIon" value="yes"/>
       <property name="Fit_LTO_2S" value="yes"/>
-      <property name="Value_NaIon" value="22mR 1%"/>
-      <property name="Value_LTO_2S" value="22mR 1%"/>
+      <property name="Value_NaIon" value="56mR 1%"/>
+      <property name="Value_LTO_2S" value="56mR 1%"/>
       <property name="Assembly" value="Na-ion: FIT; LTO 2S: FIT"/>
-      <property name="Nominal" value="22mR"/>
-      <property name="MPN_NaIon" value="WSL2512R0220FEA"/>
-      <property name="MPN_LTO_2S" value="WSL2512R0220FEA"/>
+      <property name="Nominal" value="56mR"/>
+      <property name="MPN_NaIon" value="WSL2512R0560FEA"/>
+      <property name="MPN_LTO_2S" value="WSL2512R0560FEA"/>
       <property name="Package" value="2512 / 1 W"/>
       <property name="Fit_NaIon_NoCold" value="yes"/>
-      <property name="Value_NaIon_NoCold" value="22mR 1%"/>
-      <property name="MPN_NaIon_NoCold" value="WSL2512R0220FEA"/>
+      <property name="Value_NaIon_NoCold" value="56mR 1%"/>
+      <property name="MPN_NaIon_NoCold" value="WSL2512R0560FEA"/>
       <property name="Sheetname" value="2. Converter"/>
       <property name="Sheetfile" value="Converter.kicad_sch"/>
       <sheetpath names="/2. Converter/" tstamps="/03ee4acb-a737-5c74-974d-bf1467f75f16/"/>
@@ -2963,108 +3211,52 @@ LTO:49.9k</field>
       </units>
     </comp>
     <comp ref="R41">
-      <value>22mR 1%</value>
+      <value>33mR 1%</value>
       <footprint>Meshcore:R_Vishay_WSL2512_A3__A3_R41</footprint>
       <datasheet>https://www.vishay.com/docs/30100/wsl.pdf</datasheet>
-      <description>22mOhm series with the whole capacitor bank, not with load current.</description>
+      <description>33mOhm series with second whole capacitor bank, not with load current.</description>
       <fields>
-        <field name="MPN">WSL2512R0220FEA</field>
+        <field name="MPN">WSL2512R0330FEA</field>
         <field name="LCSC"/>
         <field name="Vendor"/>
         <field name="Vendor URL"/>
         <field name="Fit_NaIon">yes</field>
         <field name="Fit_LTO_2S">yes</field>
-        <field name="Value_NaIon">22mR 1%</field>
-        <field name="Value_LTO_2S">22mR 1%</field>
+        <field name="Value_NaIon">33mR 1%</field>
+        <field name="Value_LTO_2S">33mR 1%</field>
         <field name="Assembly">Na-ion: FIT; LTO 2S: FIT</field>
-        <field name="Nominal">22mR</field>
-        <field name="MPN_NaIon">WSL2512R0220FEA</field>
-        <field name="MPN_LTO_2S">WSL2512R0220FEA</field>
+        <field name="Nominal">33mR</field>
+        <field name="MPN_NaIon">WSL2512R0330FEA</field>
+        <field name="MPN_LTO_2S">WSL2512R0330FEA</field>
         <field name="Package">2512 / 1 W</field>
         <field name="Fit_NaIon_NoCold">yes</field>
-        <field name="Value_NaIon_NoCold">22mR 1%</field>
-        <field name="MPN_NaIon_NoCold">WSL2512R0220FEA</field>
+        <field name="Value_NaIon_NoCold">33mR 1%</field>
+        <field name="MPN_NaIon_NoCold">WSL2512R0330FEA</field>
         <field name="Footprint">Meshcore:R_Vishay_WSL2512_A3__A3_R41</field>
         <field name="Datasheet">https://www.vishay.com/docs/30100/wsl.pdf</field>
-        <field name="Description">22mOhm series with the whole capacitor bank, not with load current.</field>
+        <field name="Description">33mOhm series with second whole capacitor bank, not with load current.</field>
       </fields>
       <libsource lib="Meshcore" part="R_V" description=""/>
-      <property name="MPN" value="WSL2512R0220FEA"/>
+      <property name="MPN" value="WSL2512R0330FEA"/>
       <property name="LCSC" value=""/>
       <property name="Vendor" value=""/>
       <property name="Vendor URL" value=""/>
       <property name="Fit_NaIon" value="yes"/>
       <property name="Fit_LTO_2S" value="yes"/>
-      <property name="Value_NaIon" value="22mR 1%"/>
-      <property name="Value_LTO_2S" value="22mR 1%"/>
+      <property name="Value_NaIon" value="33mR 1%"/>
+      <property name="Value_LTO_2S" value="33mR 1%"/>
       <property name="Assembly" value="Na-ion: FIT; LTO 2S: FIT"/>
-      <property name="Nominal" value="22mR"/>
-      <property name="MPN_NaIon" value="WSL2512R0220FEA"/>
-      <property name="MPN_LTO_2S" value="WSL2512R0220FEA"/>
+      <property name="Nominal" value="33mR"/>
+      <property name="MPN_NaIon" value="WSL2512R0330FEA"/>
+      <property name="MPN_LTO_2S" value="WSL2512R0330FEA"/>
       <property name="Package" value="2512 / 1 W"/>
       <property name="Fit_NaIon_NoCold" value="yes"/>
-      <property name="Value_NaIon_NoCold" value="22mR 1%"/>
-      <property name="MPN_NaIon_NoCold" value="WSL2512R0220FEA"/>
+      <property name="Value_NaIon_NoCold" value="33mR 1%"/>
+      <property name="MPN_NaIon_NoCold" value="WSL2512R0330FEA"/>
       <property name="Sheetname" value="2. Converter"/>
       <property name="Sheetfile" value="Converter.kicad_sch"/>
       <sheetpath names="/2. Converter/" tstamps="/03ee4acb-a737-5c74-974d-bf1467f75f16/"/>
       <tstamps>a7aa8af0-5616-5c58-9842-0a027af0d632</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="R55">
-      <value>47mR 1%</value>
-      <footprint>Meshcore:R_Vishay_WSL2512_A3__A3_R55</footprint>
-      <datasheet>https://www.vishay.com/docs/30100/wsl.pdf</datasheet>
-      <description>47mOhm series resistor after local TPS63802 C14/FB sense, before L3. Voltage loss I*0.047 ohm, dissipated power I^2*0.047 ohm.</description>
-      <fields>
-        <field name="MPN">WSL2512R0470FEA</field>
-        <field name="LCSC"/>
-        <field name="Vendor">ChipDip / Vishay</field>
-        <field name="Vendor URL"/>
-        <field name="Fit_NaIon">yes</field>
-        <field name="Fit_LTO_2S">yes</field>
-        <field name="Value_NaIon">47mR 1%</field>
-        <field name="Value_LTO_2S">47mR 1%</field>
-        <field name="Assembly">Na-ion: FIT; LTO 2S: FIT</field>
-        <field name="Nominal">47mR</field>
-        <field name="MPN_NaIon">WSL2512R0470FEA</field>
-        <field name="MPN_LTO_2S">WSL2512R0470FEA</field>
-        <field name="Package">2512 / 1 W</field>
-        <field name="Fit_NaIon_NoCold">yes</field>
-        <field name="Value_NaIon_NoCold">47mR 1%</field>
-        <field name="MPN_NaIon_NoCold">WSL2512R0470FEA</field>
-        <field name="Footprint">Meshcore:R_Vishay_WSL2512_A3__A3_R55</field>
-        <field name="Datasheet">https://www.vishay.com/docs/30100/wsl.pdf</field>
-        <field name="Description">47mOhm series resistor after local TPS63802 C14/FB sense, before L3. Voltage loss I*0.047 ohm, dissipated power I^2*0.047 ohm.</field>
-      </fields>
-      <libsource lib="Meshcore" part="R_H" description=""/>
-      <property name="MPN" value="WSL2512R0470FEA"/>
-      <property name="LCSC" value=""/>
-      <property name="Vendor" value="ChipDip / Vishay"/>
-      <property name="Vendor URL" value=""/>
-      <property name="Fit_NaIon" value="yes"/>
-      <property name="Fit_LTO_2S" value="yes"/>
-      <property name="Value_NaIon" value="47mR 1%"/>
-      <property name="Value_LTO_2S" value="47mR 1%"/>
-      <property name="Assembly" value="Na-ion: FIT; LTO 2S: FIT"/>
-      <property name="Nominal" value="47mR"/>
-      <property name="MPN_NaIon" value="WSL2512R0470FEA"/>
-      <property name="MPN_LTO_2S" value="WSL2512R0470FEA"/>
-      <property name="Package" value="2512 / 1 W"/>
-      <property name="Fit_NaIon_NoCold" value="yes"/>
-      <property name="Value_NaIon_NoCold" value="47mR 1%"/>
-      <property name="MPN_NaIon_NoCold" value="WSL2512R0470FEA"/>
-      <property name="Sheetname" value="2. Converter"/>
-      <property name="Sheetfile" value="Converter.kicad_sch"/>
-      <sheetpath names="/2. Converter/" tstamps="/03ee4acb-a737-5c74-974d-bf1467f75f16/"/>
-      <tstamps>e8a5f84d-4522-559e-96fe-0f01a70f51d6</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -6494,44 +6686,45 @@ LTO:49.9k</field>
     </comp>
     <comp ref="J12">
       <value>LTO 2S + MID -</value>
-      <footprint>Meshcore:PinHeader_1x03_P2.54mm_Vertical</footprint>
-      <description>LTO ONLY. 1 PACK+, 2 CELL MIDPOINT, 3 PACK-. Na-ion uses J8; do not bridge midpoint to ground.</description>
+      <footprint>Meshcore:Degson_15EDGVC_1x03_P3.50mm</footprint>
+      <datasheet>https://www.degson.com/content/details_552_4151632.html?lang=en</datasheet>
+      <description>Degson 3.5 mm pluggable terminal. Mate with 15EDGK-3.5-03P. LTO 2S: 1 PACK+, 2 CELL MIDPOINT, 3 PACK-.</description>
       <fields>
-        <field name="MPN">DS1021-1X40SF11-B</field>
+        <field name="MPN">15EDGVC-3.5-03P</field>
         <field name="LCSC"/>
-        <field name="Vendor">Danomsk</field>
-        <field name="Vendor URL">https://www.danomsk.ru/shop/7-kommutatsiya/121-razemy/306-soediniteli-pryamougolnye/195992-pls-40-ds1021-1x40sf11-b-vilka-na-platu-shag-2-54mm-maks-dopust-tok-3a-connfly/</field>
+        <field name="Vendor">Degson</field>
+        <field name="Vendor URL">https://www.degson.com/content/details_552_4151632.html?lang=en</field>
         <field name="Fit_NaIon">no</field>
         <field name="Fit_LTO_2S">yes</field>
         <field name="Value_NaIon">LTO 2S + MID -</field>
         <field name="Value_LTO_2S">LTO 2S + MID -</field>
         <field name="Assembly">Na-ion: DNP; LTO 2S: FIT</field>
         <field name="Nominal">BAT/MID</field>
-        <field name="MPN_NaIon">DS1021-1X40SF11-B</field>
-        <field name="MPN_LTO_2S">DS1021-1X40SF11-B</field>
+        <field name="MPN_NaIon">15EDGVC-3.5-03P</field>
+        <field name="MPN_LTO_2S">15EDGVC-3.5-03P</field>
         <field name="Fit_NaIon_NoCold">no</field>
         <field name="Value_NaIon_NoCold">LTO 2S + MID -</field>
-        <field name="MPN_NaIon_NoCold">DS1021-1X40SF11-B</field>
-        <field name="Footprint">Meshcore:PinHeader_1x03_P2.54mm_Vertical</field>
-        <field name="Datasheet"/>
-        <field name="Description">LTO ONLY. 1 PACK+, 2 CELL MIDPOINT, 3 PACK-. Na-ion uses J8; do not bridge midpoint to ground.</field>
+        <field name="MPN_NaIon_NoCold">15EDGVC-3.5-03P</field>
+        <field name="Footprint">Meshcore:Degson_15EDGVC_1x03_P3.50mm</field>
+        <field name="Datasheet">https://www.degson.com/content/details_552_4151632.html?lang=en</field>
+        <field name="Description">Degson 3.5 mm pluggable terminal. Mate with 15EDGK-3.5-03P. LTO 2S: 1 PACK+, 2 CELL MIDPOINT, 3 PACK-.</field>
       </fields>
       <libsource lib="Meshcore" part="J3_LTO" description=""/>
-      <property name="MPN" value="DS1021-1X40SF11-B"/>
+      <property name="MPN" value="15EDGVC-3.5-03P"/>
       <property name="LCSC" value=""/>
-      <property name="Vendor" value="Danomsk"/>
-      <property name="Vendor URL" value="https://www.danomsk.ru/shop/7-kommutatsiya/121-razemy/306-soediniteli-pryamougolnye/195992-pls-40-ds1021-1x40sf11-b-vilka-na-platu-shag-2-54mm-maks-dopust-tok-3a-connfly/"/>
+      <property name="Vendor" value="Degson"/>
+      <property name="Vendor URL" value="https://www.degson.com/content/details_552_4151632.html?lang=en"/>
       <property name="Fit_NaIon" value="no"/>
       <property name="Fit_LTO_2S" value="yes"/>
       <property name="Value_NaIon" value="LTO 2S + MID -"/>
       <property name="Value_LTO_2S" value="LTO 2S + MID -"/>
       <property name="Assembly" value="Na-ion: DNP; LTO 2S: FIT"/>
       <property name="Nominal" value="BAT/MID"/>
-      <property name="MPN_NaIon" value="DS1021-1X40SF11-B"/>
-      <property name="MPN_LTO_2S" value="DS1021-1X40SF11-B"/>
+      <property name="MPN_NaIon" value="15EDGVC-3.5-03P"/>
+      <property name="MPN_LTO_2S" value="15EDGVC-3.5-03P"/>
       <property name="Fit_NaIon_NoCold" value="no"/>
       <property name="Value_NaIon_NoCold" value="LTO 2S + MID -"/>
-      <property name="MPN_NaIon_NoCold" value="DS1021-1X40SF11-B"/>
+      <property name="MPN_NaIon_NoCold" value="15EDGVC-3.5-03P"/>
       <property name="Sheetname" value="6. LTO_Balancer"/>
       <property name="Sheetfile" value="LTO_Balancer.kicad_sch"/>
       <sheetpath names="/6. LTO_Balancer/" tstamps="/1dfbf739-a242-594d-ad3e-4df964b37f0f/"/>
@@ -8709,6 +8902,222 @@ LTO:49.9k</field>
         </unit>
       </units>
     </comp>
+    <comp ref="D6">
+      <value>SM6T7V5A</value>
+      <footprint>Meshcore:D_SMB</footprint>
+      <datasheet>https://www.st.com/resource/en/datasheet/sm6t7v5a.pdf</datasheet>
+      <description>Unidirectional TVS. K to BAT after F1, A to GND. 6.4 V standoff, 7.13 V min VBR at 10 mA.</description>
+      <fields>
+        <field name="MPN">SM6T7V5A</field>
+        <field name="LCSC"/>
+        <field name="Vendor">STMicroelectronics</field>
+        <field name="Vendor URL">https://www.st.com/resource/en/datasheet/sm6t7v5a.pdf</field>
+        <field name="Assembly">All variants</field>
+        <field name="Nominal">SM6T7V5A</field>
+        <field name="Value_NaIon">SM6T7V5A</field>
+        <field name="MPN_NaIon">SM6T7V5A</field>
+        <field name="Fit_NaIon">yes</field>
+        <field name="Value_NaIon_NoCold">SM6T7V5A</field>
+        <field name="MPN_NaIon_NoCold">SM6T7V5A</field>
+        <field name="Fit_NaIon_NoCold">yes</field>
+        <field name="Value_LTO_2S">SM6T7V5A</field>
+        <field name="MPN_LTO_2S">SM6T7V5A</field>
+        <field name="Fit_LTO_2S">yes</field>
+        <field name="Footprint">Meshcore:D_SMB</field>
+        <field name="Datasheet">https://www.st.com/resource/en/datasheet/sm6t7v5a.pdf</field>
+        <field name="Description">Unidirectional TVS. K to BAT after F1, A to GND. 6.4 V standoff, 7.13 V min VBR at 10 mA.</field>
+      </fields>
+      <libsource lib="Meshcore" part="BatteryTVS_V" description=""/>
+      <property name="MPN" value="SM6T7V5A"/>
+      <property name="LCSC" value=""/>
+      <property name="Vendor" value="STMicroelectronics"/>
+      <property name="Vendor URL" value="https://www.st.com/resource/en/datasheet/sm6t7v5a.pdf"/>
+      <property name="Assembly" value="All variants"/>
+      <property name="Nominal" value="SM6T7V5A"/>
+      <property name="Value_NaIon" value="SM6T7V5A"/>
+      <property name="MPN_NaIon" value="SM6T7V5A"/>
+      <property name="Fit_NaIon" value="yes"/>
+      <property name="Value_NaIon_NoCold" value="SM6T7V5A"/>
+      <property name="MPN_NaIon_NoCold" value="SM6T7V5A"/>
+      <property name="Fit_NaIon_NoCold" value="yes"/>
+      <property name="Value_LTO_2S" value="SM6T7V5A"/>
+      <property name="MPN_LTO_2S" value="SM6T7V5A"/>
+      <property name="Fit_LTO_2S" value="yes"/>
+      <property name="Sheetname" value="9. BatteryProtection"/>
+      <property name="Sheetfile" value="BatteryProtection.kicad_sch"/>
+      <sheetpath names="/9. BatteryProtection/" tstamps="/71847587-e478-5205-ad6a-d2a4a4e97e5a/"/>
+      <tstamps>a8606cc3-646a-537b-a4c0-9e8662464131</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D7">
+      <value>SMBJ3V3</value>
+      <footprint>Meshcore:D_SMB</footprint>
+      <datasheet>https://www.vishay.com/docs/88940/smbj3v3.pdf</datasheet>
+      <description>Unidirectional TVS on protected LTO midpoint. K to LTO_MID after F2, A to GND. 3.3 V standoff.</description>
+      <fields>
+        <field name="MPN">SMBJ3V3-E3/52</field>
+        <field name="LCSC"/>
+        <field name="Vendor">Vishay</field>
+        <field name="Vendor URL">https://www.vishay.com/docs/88940/smbj3v3.pdf</field>
+        <field name="Assembly">LTO 2S only</field>
+        <field name="Nominal">SMBJ3V3</field>
+        <field name="Value_NaIon">SMBJ3V3</field>
+        <field name="MPN_NaIon">SMBJ3V3-E3/52</field>
+        <field name="Fit_NaIon">no</field>
+        <field name="Value_NaIon_NoCold">SMBJ3V3</field>
+        <field name="MPN_NaIon_NoCold">SMBJ3V3-E3/52</field>
+        <field name="Fit_NaIon_NoCold">no</field>
+        <field name="Value_LTO_2S">SMBJ3V3</field>
+        <field name="MPN_LTO_2S">SMBJ3V3-E3/52</field>
+        <field name="Fit_LTO_2S">yes</field>
+        <field name="Footprint">Meshcore:D_SMB</field>
+        <field name="Datasheet">https://www.vishay.com/docs/88940/smbj3v3.pdf</field>
+        <field name="Description">Unidirectional TVS on protected LTO midpoint. K to LTO_MID after F2, A to GND. 3.3 V standoff.</field>
+      </fields>
+      <libsource lib="Meshcore" part="BatteryTVS_V" description=""/>
+      <property name="MPN" value="SMBJ3V3-E3/52"/>
+      <property name="LCSC" value=""/>
+      <property name="Vendor" value="Vishay"/>
+      <property name="Vendor URL" value="https://www.vishay.com/docs/88940/smbj3v3.pdf"/>
+      <property name="Assembly" value="LTO 2S only"/>
+      <property name="Nominal" value="SMBJ3V3"/>
+      <property name="Value_NaIon" value="SMBJ3V3"/>
+      <property name="MPN_NaIon" value="SMBJ3V3-E3/52"/>
+      <property name="Fit_NaIon" value="no"/>
+      <property name="Value_NaIon_NoCold" value="SMBJ3V3"/>
+      <property name="MPN_NaIon_NoCold" value="SMBJ3V3-E3/52"/>
+      <property name="Fit_NaIon_NoCold" value="no"/>
+      <property name="Value_LTO_2S" value="SMBJ3V3"/>
+      <property name="MPN_LTO_2S" value="SMBJ3V3-E3/52"/>
+      <property name="Fit_LTO_2S" value="yes"/>
+      <property name="Sheetname" value="9. BatteryProtection"/>
+      <property name="Sheetfile" value="BatteryProtection.kicad_sch"/>
+      <sheetpath names="/9. BatteryProtection/" tstamps="/71847587-e478-5205-ad6a-d2a4a4e97e5a/"/>
+      <tstamps>c40fc4f8-04a5-585a-9553-8efdf510b2ab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F1">
+      <value>2A / 1206</value>
+      <footprint>Meshcore:Fuse_1206_3216Metric</footprint>
+      <datasheet>https://www.schurter.com/en/datasheet/MGA</datasheet>
+      <description>MGA fast-acting 1206 between battery terminals and BAT. Interrupt rating 300 A at 125 VDC.</description>
+      <fields>
+        <field name="MPN">3410.0035.01</field>
+        <field name="LCSC"/>
+        <field name="Vendor">Schurter</field>
+        <field name="Vendor URL">https://www.schurter.com/en/datasheet/MGA</field>
+        <field name="Assembly">All variants</field>
+        <field name="Nominal">2A / 1206</field>
+        <field name="Value_NaIon">2A / 1206</field>
+        <field name="MPN_NaIon">3410.0035.01</field>
+        <field name="Fit_NaIon">yes</field>
+        <field name="Value_NaIon_NoCold">2A / 1206</field>
+        <field name="MPN_NaIon_NoCold">3410.0035.01</field>
+        <field name="Fit_NaIon_NoCold">yes</field>
+        <field name="Value_LTO_2S">2A / 1206</field>
+        <field name="MPN_LTO_2S">3410.0035.01</field>
+        <field name="Fit_LTO_2S">yes</field>
+        <field name="Footprint">Meshcore:Fuse_1206_3216Metric</field>
+        <field name="Datasheet">https://www.schurter.com/en/datasheet/MGA</field>
+        <field name="Description">MGA fast-acting 1206 between battery terminals and BAT. Interrupt rating 300 A at 125 VDC.</field>
+      </fields>
+      <libsource lib="Meshcore" part="BatteryFuse_H" description=""/>
+      <property name="MPN" value="3410.0035.01"/>
+      <property name="LCSC" value=""/>
+      <property name="Vendor" value="Schurter"/>
+      <property name="Vendor URL" value="https://www.schurter.com/en/datasheet/MGA"/>
+      <property name="Assembly" value="All variants"/>
+      <property name="Nominal" value="2A / 1206"/>
+      <property name="Value_NaIon" value="2A / 1206"/>
+      <property name="MPN_NaIon" value="3410.0035.01"/>
+      <property name="Fit_NaIon" value="yes"/>
+      <property name="Value_NaIon_NoCold" value="2A / 1206"/>
+      <property name="MPN_NaIon_NoCold" value="3410.0035.01"/>
+      <property name="Fit_NaIon_NoCold" value="yes"/>
+      <property name="Value_LTO_2S" value="2A / 1206"/>
+      <property name="MPN_LTO_2S" value="3410.0035.01"/>
+      <property name="Fit_LTO_2S" value="yes"/>
+      <property name="Sheetname" value="9. BatteryProtection"/>
+      <property name="Sheetfile" value="BatteryProtection.kicad_sch"/>
+      <sheetpath names="/9. BatteryProtection/" tstamps="/71847587-e478-5205-ad6a-d2a4a4e97e5a/"/>
+      <tstamps>1dd578d9-2114-5554-b8b6-f89f80c8142e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F2">
+      <value>0.5A / 1206</value>
+      <footprint>Meshcore:Fuse_1206_3216Metric</footprint>
+      <datasheet>https://www.schurter.com/en/datasheet/MGA</datasheet>
+      <description>MGA fast-acting 1206 in the LTO midpoint. Interrupt rating 300 A at 125 VDC.</description>
+      <fields>
+        <field name="MPN">3410.0027.01</field>
+        <field name="LCSC"/>
+        <field name="Vendor">Schurter</field>
+        <field name="Vendor URL">https://www.schurter.com/en/datasheet/MGA</field>
+        <field name="Assembly">LTO 2S only</field>
+        <field name="Nominal">0.5A / 1206</field>
+        <field name="Value_NaIon">0.5A / 1206</field>
+        <field name="MPN_NaIon">3410.0027.01</field>
+        <field name="Fit_NaIon">no</field>
+        <field name="Value_NaIon_NoCold">0.5A / 1206</field>
+        <field name="MPN_NaIon_NoCold">3410.0027.01</field>
+        <field name="Fit_NaIon_NoCold">no</field>
+        <field name="Value_LTO_2S">0.5A / 1206</field>
+        <field name="MPN_LTO_2S">3410.0027.01</field>
+        <field name="Fit_LTO_2S">yes</field>
+        <field name="Footprint">Meshcore:Fuse_1206_3216Metric</field>
+        <field name="Datasheet">https://www.schurter.com/en/datasheet/MGA</field>
+        <field name="Description">MGA fast-acting 1206 in the LTO midpoint. Interrupt rating 300 A at 125 VDC.</field>
+      </fields>
+      <libsource lib="Meshcore" part="BatteryFuse_H" description=""/>
+      <property name="MPN" value="3410.0027.01"/>
+      <property name="LCSC" value=""/>
+      <property name="Vendor" value="Schurter"/>
+      <property name="Vendor URL" value="https://www.schurter.com/en/datasheet/MGA"/>
+      <property name="Assembly" value="LTO 2S only"/>
+      <property name="Nominal" value="0.5A / 1206"/>
+      <property name="Value_NaIon" value="0.5A / 1206"/>
+      <property name="MPN_NaIon" value="3410.0027.01"/>
+      <property name="Fit_NaIon" value="no"/>
+      <property name="Value_NaIon_NoCold" value="0.5A / 1206"/>
+      <property name="MPN_NaIon_NoCold" value="3410.0027.01"/>
+      <property name="Fit_NaIon_NoCold" value="no"/>
+      <property name="Value_LTO_2S" value="0.5A / 1206"/>
+      <property name="MPN_LTO_2S" value="3410.0027.01"/>
+      <property name="Fit_LTO_2S" value="yes"/>
+      <property name="Sheetname" value="9. BatteryProtection"/>
+      <property name="Sheetfile" value="BatteryProtection.kicad_sch"/>
+      <sheetpath names="/9. BatteryProtection/" tstamps="/71847587-e478-5205-ad6a-d2a4a4e97e5a/"/>
+      <tstamps>b3ade80c-0716-5aac-b5cd-0b6dd30f8318</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
   </components>
   <libparts>
     <libpart lib="Meshcore" part="ATtiny13A">
@@ -8741,6 +9150,32 @@ LTO:49.9k</field>
       <pins>
         <pin num="1" name="+" type="power_out"/>
         <pin num="2" name="-" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Meshcore" part="BatteryFuse_H">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">BatteryFuse_H</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Meshcore" part="BatteryTVS_V">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">BatteryTVS_V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
       </pins>
     </libpart>
     <libpart lib="Meshcore" part="CN3722">
@@ -8865,6 +9300,27 @@ LTO:49.9k</field>
         <field name="Footprint"/>
         <field name="Datasheet"/>
         <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Meshcore" part="D_TVS_Unidirectional">
+      <description>Unidirectional transient-voltage suppressor</description>
+      <docs>https://datasheet.lcsc.com/lcsc/2410121913_JKSEMI-SMBJ3-3A_C362089.pdf</docs>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_TVS_Unidirectional</field>
+        <field name="Footprint">Meshcore:D_SMB</field>
+        <field name="Datasheet">https://datasheet.lcsc.com/lcsc/2410121913_JKSEMI-SMBJ3-3A_C362089.pdf</field>
+        <field name="Description">Unidirectional transient-voltage suppressor</field>
       </fields>
       <pins>
         <pin num="1" name="K" type="passive"/>
@@ -9364,6 +9820,7 @@ LTO:49.9k</field>
       <node ref="TP8" pin="1" pintype="passive"/>
     </net>
     <net code="6" name="/2. Converter/FILTER_OUT" class="Default">
+      <node ref="D5" pin="1" pinfunction="K_1" pintype="passive"/>
       <node ref="J11" pin="1" pintype="passive"/>
       <node ref="L4" pin="2" pintype="passive"/>
       <node ref="R41" pin="1" pintype="passive"/>
@@ -9381,88 +9838,84 @@ LTO:49.9k</field>
       <node ref="R21" pin="2" pintype="passive"/>
       <node ref="U2" pin="2" pinfunction="MODE_2" pintype="input"/>
     </net>
-    <net code="10" name="/2. Converter/SYS_LC_IN" class="Default">
-      <node ref="L3" pin="1" pintype="passive"/>
-      <node ref="R55" pin="2" pintype="passive"/>
-    </net>
-    <net code="11" name="/2. Converter/SYS_PRE" class="Default">
+    <net code="10" name="/2. Converter/SYS_PRE" class="Default">
       <node ref="C14" pin="1" pintype="passive"/>
       <node ref="C54" pin="1" pintype="passive"/>
       <node ref="C55" pin="1" pintype="passive"/>
       <node ref="C67" pin="1" pintype="passive"/>
       <node ref="C68" pin="1" pintype="passive"/>
-      <node ref="R55" pin="1" pintype="passive"/>
+      <node ref="L3" pin="1" pintype="passive"/>
       <node ref="R75" pin="1" pintype="passive"/>
       <node ref="TP3" pin="1" pintype="passive"/>
       <node ref="U2" pin="6" pinfunction="VOUT_6" pintype="power_out"/>
     </net>
-    <net code="12" name="/3. Modules/ANT_RF" class="Default">
+    <net code="11" name="/3. Modules/ANT_RF" class="Default">
       <node ref="FL1" pin="2" pinfunction="IN_2" pintype="passive"/>
       <node ref="M2" pin="1" pinfunction="ANT_1" pintype="passive"/>
       <node ref="NT1" pin="1" pintype="passive"/>
     </net>
-    <net code="13" name="/3. Modules/ANT_SMA" class="Default">
+    <net code="12" name="/3. Modules/ANT_SMA" class="Default">
       <node ref="FL1" pin="5" pinfunction="OUT_5" pintype="passive"/>
       <node ref="J13" pin="1" pinfunction="RF_1" pintype="passive"/>
       <node ref="NT1" pin="2" pintype="passive"/>
     </net>
-    <net code="14" name="/3. Modules/RADIO_BUSY" class="Default">
+    <net code="13" name="/3. Modules/RADIO_BUSY" class="Default">
       <node ref="M1" pin="7" pinfunction="P0.29_/_BUSY_7" pintype="passive"/>
       <node ref="M2" pin="10" pinfunction="BUSY_10" pintype="passive"/>
     </net>
-    <net code="15" name="/3. Modules/RADIO_DIO1" class="Default">
+    <net code="14" name="/3. Modules/RADIO_DIO1" class="Default">
       <node ref="M1" pin="2" pinfunction="P0.10_/_DIO1_2" pintype="passive"/>
       <node ref="M2" pin="6" pinfunction="DIO1_6" pintype="passive"/>
     </net>
-    <net code="16" name="/3. Modules/RADIO_LOCAL_3V3" class="Default">
+    <net code="15" name="/3. Modules/RADIO_LOCAL_3V3" class="Default">
       <node ref="C23" pin="1" pintype="passive"/>
       <node ref="C24" pin="1" pintype="passive"/>
       <node ref="FB1" pin="2" pintype="passive"/>
       <node ref="M2" pin="3" pinfunction="3V3_3" pintype="passive"/>
     </net>
-    <net code="17" name="/3. Modules/RADIO_RST" class="Default">
+    <net code="16" name="/3. Modules/RADIO_RST" class="Default">
       <node ref="M1" pin="1" pinfunction="P0.09_/_RADIO_RST_1" pintype="passive"/>
       <node ref="M2" pin="4" pinfunction="RST_4" pintype="passive"/>
     </net>
-    <net code="18" name="/3. Modules/RADIO_RXEN" class="Default">
+    <net code="17" name="/3. Modules/RADIO_RXEN" class="Default">
       <node ref="M1" pin="21" pinfunction="P0.17_/_RXEN_21" pintype="passive"/>
       <node ref="M2" pin="11" pinfunction="RXEN_11" pintype="passive"/>
     </net>
-    <net code="19" name="/4. RTC_IO/GPS_EN_GATE" class="Default">
+    <net code="18" name="/4. RTC_IO/GPS_EN_GATE" class="Default">
       <node ref="Q3" pin="1" pinfunction="G_1" pintype="input"/>
       <node ref="R43" pin="1" pintype="passive"/>
       <node ref="R44" pin="2" pintype="passive"/>
     </net>
-    <net code="20" name="/4. RTC_IO/GPS_GATE" class="Default">
+    <net code="19" name="/4. RTC_IO/GPS_GATE" class="Default">
       <node ref="Q2" pin="1" pinfunction="G_1" pintype="input"/>
       <node ref="Q3" pin="3" pinfunction="D_3" pintype="passive"/>
       <node ref="R42" pin="2" pintype="passive"/>
     </net>
-    <net code="21" name="/4. RTC_IO/RTC_BAT" class="Default">
+    <net code="20" name="/4. RTC_IO/RTC_BAT" class="Default">
       <node ref="BT1" pin="1" pinfunction="+_1" pintype="power_out"/>
       <node ref="U4" pin="6" pinfunction="VBAT_6" pintype="power_in"/>
     </net>
-    <net code="22" name="/7. Thermal/CHG_G_ENABLE" class="Default">
+    <net code="21" name="/7. Thermal/CHG_G_ENABLE" class="Default">
       <node ref="Q5" pin="1" pinfunction="G_1" pintype="input"/>
       <node ref="R66" pin="2" pintype="passive"/>
       <node ref="R67" pin="1" pintype="passive"/>
     </net>
-    <net code="23" name="/7. Thermal/CHG_HYST_MID" class="Default">
+    <net code="22" name="/7. Thermal/CHG_HYST_MID" class="Default">
       <node ref="R62" pin="2" pintype="passive"/>
       <node ref="R70" pin="1" pintype="passive"/>
     </net>
-    <net code="24" name="/7. Thermal/CHG_PULLDOWN" class="Default">
+    <net code="23" name="/7. Thermal/CHG_PULLDOWN" class="Default">
       <node ref="Q5" pin="3" pinfunction="D_3" pintype="passive"/>
       <node ref="R68" pin="2" pintype="passive"/>
     </net>
-    <net code="25" name="/7. Thermal/CHG_TSENSE" class="Default">
+    <net code="24" name="/7. Thermal/CHG_TSENSE" class="Default">
       <node ref="C61" pin="1" pintype="passive"/>
       <node ref="R59" pin="2" pintype="passive"/>
       <node ref="TH1" pin="1" pintype="passive"/>
       <node ref="U10" pin="2" pinfunction="-_A_2" pintype="input"/>
       <node ref="U10" pin="5" pinfunction="+_B_5" pintype="input"/>
     </net>
-    <net code="26" name="/7. Thermal/CHG_VREF" class="Default">
+    <net code="25" name="/7. Thermal/CHG_VREF" class="Default">
       <node ref="R57" pin="2" pintype="passive"/>
       <node ref="R59" pin="1" pintype="passive"/>
       <node ref="R60" pin="1" pintype="passive"/>
@@ -9470,22 +9923,22 @@ LTO:49.9k</field>
       <node ref="R64" pin="1" pintype="passive"/>
       <node ref="U11" pin="2" pinfunction="K_2" pintype="passive"/>
     </net>
-    <net code="27" name="/7. Thermal/CHG_VSHORT" class="Default">
+    <net code="26" name="/7. Thermal/CHG_VSHORT" class="Default">
       <node ref="R64" pin="2" pintype="passive"/>
       <node ref="R65" pin="1" pintype="passive"/>
       <node ref="U10" pin="6" pinfunction="-_B_6" pintype="input"/>
     </net>
-    <net code="28" name="/7. Thermal/CHG_VTH" class="Default">
+    <net code="27" name="/7. Thermal/CHG_VTH" class="Default">
       <node ref="R61" pin="1" pintype="passive"/>
       <node ref="R69" pin="2" pintype="passive"/>
       <node ref="R70" pin="2" pintype="passive"/>
       <node ref="U10" pin="3" pinfunction="+_A_3" pintype="input"/>
     </net>
-    <net code="29" name="/7. Thermal/CHG_VTH_UP" class="Default">
+    <net code="28" name="/7. Thermal/CHG_VTH_UP" class="Default">
       <node ref="R60" pin="2" pintype="passive"/>
       <node ref="R69" pin="1" pintype="passive"/>
     </net>
-    <net code="30" name="/7. Thermal/CHG_WARM" class="Default">
+    <net code="29" name="/7. Thermal/CHG_WARM" class="Default">
       <node ref="C62" pin="1" pintype="passive"/>
       <node ref="R62" pin="1" pintype="passive"/>
       <node ref="R63" pin="2" pintype="passive"/>
@@ -9493,13 +9946,17 @@ LTO:49.9k</field>
       <node ref="U10" pin="1" pinfunction="OUT_A_1" pintype="open_collector"/>
       <node ref="U10" pin="7" pinfunction="OUT_B_7" pintype="open_collector"/>
     </net>
+    <net code="30" name="/CHG_VSET_TRIM" class="Default">
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="R77" pin="2" pintype="passive"/>
+    </net>
     <net code="31" name="/GATE" class="Default">
       <node ref="Q1" pin="1" pinfunction="G_1" pintype="input"/>
       <node ref="U1" pin="16" pinfunction="DRV_16" pintype="output"/>
     </net>
     <net code="32" name="BAT" class="Default">
-      <node ref="J12" pin="1" pinfunction="PACK+_1" pintype="passive"/>
-      <node ref="J8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="D6" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="F1" pin="2" pintype="passive"/>
       <node ref="R27" pin="1" pintype="passive"/>
       <node ref="R47" pin="1" pintype="passive"/>
       <node ref="R71" pin="2" pintype="passive"/>
@@ -9513,38 +9970,43 @@ LTO:49.9k</field>
       <node ref="R27" pin="2" pintype="passive"/>
       <node ref="R28" pin="1" pintype="passive"/>
     </net>
-    <net code="34" name="BAT_SYS" class="Default">
+    <net code="34" name="BAT_CONN" class="Default">
+      <node ref="F1" pin="1" pintype="passive"/>
+      <node ref="J12" pin="1" pinfunction="PACK+_1" pintype="passive"/>
+      <node ref="J8" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="35" name="BAT_SYS" class="Default">
       <node ref="C12" pin="1" pintype="passive"/>
       <node ref="C13" pin="1" pintype="passive"/>
       <node ref="C30" pin="1" pintype="passive"/>
       <node ref="C4" pin="1" pintype="passive"/>
       <node ref="C52" pin="1" pintype="passive"/>
       <node ref="R1" pin="2" pintype="passive"/>
-      <node ref="R3" pin="1" pintype="passive"/>
       <node ref="R71" pin="1" pintype="passive"/>
       <node ref="R72" pin="1" pintype="passive"/>
+      <node ref="R77" pin="1" pintype="passive"/>
       <node ref="U1" pin="14" pinfunction="BAT_14" pintype="input"/>
       <node ref="U2" pin="10" pinfunction="VIN_10" pintype="power_in"/>
     </net>
-    <net code="35" name="CHG_CS_M" class="Default">
+    <net code="36" name="CHG_CS_M" class="Default">
       <node ref="Q4" pin="3" pinfunction="D_3" pintype="passive"/>
       <node ref="Q6" pin="3" pinfunction="D_3" pintype="passive"/>
       <node ref="Q7" pin="3" pinfunction="D_3" pintype="passive"/>
       <node ref="R1" pin="1" pintype="passive"/>
       <node ref="R56" pin="2" pintype="passive"/>
     </net>
-    <net code="36" name="CHG_G_SHUNT" class="Default">
+    <net code="37" name="CHG_G_SHUNT" class="Default">
       <node ref="Q4" pin="1" pinfunction="G_1" pintype="input"/>
       <node ref="Q6" pin="1" pinfunction="G_1" pintype="input"/>
       <node ref="Q7" pin="1" pinfunction="G_1" pintype="input"/>
       <node ref="R58" pin="2" pintype="passive"/>
       <node ref="R68" pin="1" pintype="passive"/>
     </net>
-    <net code="37" name="CHRG" class="Default">
+    <net code="38" name="CHRG" class="Default">
       <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
       <node ref="U1" pin="4" pinfunction="CHRG_4" pintype="open_collector"/>
     </net>
-    <net code="38" name="CS_P" class="Default">
+    <net code="39" name="CS_P" class="Default">
       <node ref="L1" pin="2" pintype="passive"/>
       <node ref="Q4" pin="2" pinfunction="S_2" pintype="passive"/>
       <node ref="Q6" pin="2" pinfunction="S_2" pintype="passive"/>
@@ -9553,11 +10015,11 @@ LTO:49.9k</field>
       <node ref="R58" pin="1" pintype="passive"/>
       <node ref="U1" pin="13" pinfunction="CSP_13" pintype="input"/>
     </net>
-    <net code="39" name="DONE" class="Default">
+    <net code="40" name="DONE" class="Default">
       <node ref="D4" pin="1" pinfunction="K_1" pintype="passive"/>
       <node ref="U1" pin="5" pinfunction="DONE_5" pintype="open_collector"/>
     </net>
-    <net code="40" name="GND" class="Default">
+    <net code="41" name="GND" class="Default">
       <node ref="BT1" pin="2" pinfunction="-_2" pintype="passive"/>
       <node ref="C1" pin="2" pintype="passive"/>
       <node ref="C12" pin="2" pintype="passive"/>
@@ -9590,9 +10052,14 @@ LTO:49.9k</field>
       <node ref="C65" pin="2" pintype="passive"/>
       <node ref="C67" pin="2" pintype="passive"/>
       <node ref="C68" pin="2" pintype="passive"/>
+      <node ref="C69" pin="2" pintype="passive"/>
       <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C70" pin="2" pintype="passive"/>
       <node ref="C8" pin="2" pintype="passive"/>
       <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D5" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D6" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D7" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="FL1" pin="1" pinfunction="GND_1" pintype="passive"/>
       <node ref="FL1" pin="3" pinfunction="GND_3" pintype="passive"/>
       <node ref="FL1" pin="4" pinfunction="GND_4" pintype="passive"/>
@@ -9650,7 +10117,7 @@ LTO:49.9k</field>
       <node ref="U9" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="U9" pin="5" pinfunction="A_5" pintype="passive"/>
     </net>
-    <net code="41" name="GPS_3V3" class="Default">
+    <net code="42" name="GPS_3V3" class="Default">
       <node ref="C56" pin="1" pintype="passive"/>
       <node ref="C57" pin="1" pintype="passive"/>
       <node ref="J4" pin="7" pinfunction="VCC_7" pintype="passive"/>
@@ -9658,207 +10125,214 @@ LTO:49.9k</field>
       <node ref="R45" pin="1" pintype="passive"/>
       <node ref="U7" pin="8" pinfunction="VCC_GPS_8" pintype="power_in"/>
     </net>
-    <net code="42" name="GPS_EN" class="Default">
+    <net code="43" name="GPS_EN" class="Default">
       <node ref="M1" pin="18" pinfunction="P0.24_/_GPS_EN_/_DIGITAL_OUT_18" pintype="passive"/>
       <node ref="R44" pin="1" pintype="passive"/>
     </net>
-    <net code="43" name="GPS_RX_EXT" class="Default">
+    <net code="44" name="GPS_RX_EXT" class="Default">
       <node ref="J4" pin="4" pinfunction="RXD_GPS_4" pintype="passive"/>
       <node ref="U7" pin="6" pinfunction="1Y_/_GPS_RX_6" pintype="output"/>
     </net>
-    <net code="44" name="GPS_RX_MCU" class="Default">
+    <net code="45" name="GPS_RX_MCU" class="Default">
       <node ref="M1" pin="19" pinfunction="P0.22_/_GPS_RX_19" pintype="passive"/>
       <node ref="U7" pin="3" pinfunction="2Y_/_MCU_RX_3" pintype="output"/>
     </net>
-    <net code="45" name="GPS_TX_EXT" class="Default">
+    <net code="46" name="GPS_TX_EXT" class="Default">
       <node ref="J4" pin="5" pinfunction="TXD_GPS_5" pintype="passive"/>
       <node ref="R45" pin="2" pintype="passive"/>
       <node ref="U7" pin="5" pinfunction="2A_/_GPS_TX_5" pintype="input"/>
     </net>
-    <net code="46" name="GPS_TX_MCU" class="Default">
+    <net code="47" name="GPS_TX_MCU" class="Default">
       <node ref="M1" pin="20" pinfunction="P0.20_/_GPS_TX_20" pintype="passive"/>
       <node ref="R46" pin="2" pintype="passive"/>
       <node ref="U7" pin="2" pinfunction="1A_/_MCU_TX_2" pintype="input"/>
     </net>
-    <net code="47" name="LTO_MID" class="Default">
+    <net code="48" name="LTO_MID" class="Default">
       <node ref="C58" pin="2" pintype="passive"/>
-      <node ref="J12" pin="2" pinfunction="MID_2" pintype="passive"/>
+      <node ref="D7" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="F2" pin="2" pintype="passive"/>
       <node ref="R50" pin="2" pintype="passive"/>
       <node ref="R51" pin="1" pintype="passive"/>
       <node ref="U8" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="U8" pin="5" pinfunction="A_5" pintype="passive"/>
     </net>
-    <net code="48" name="MCU_RESET" class="Default">
+    <net code="49" name="LTO_MID_CONN" class="Default">
+      <node ref="F2" pin="1" pintype="passive"/>
+      <node ref="J12" pin="2" pinfunction="MID_2" pintype="passive"/>
+    </net>
+    <net code="50" name="MCU_RESET" class="Default">
       <node ref="C65" pin="1" pintype="passive"/>
       <node ref="M1" pin="10" pinfunction="RESET_10" pintype="passive"/>
       <node ref="R33" pin="2" pintype="passive"/>
       <node ref="R37" pin="2" pintype="passive"/>
       <node ref="SW2" pin="1" pintype="passive"/>
     </net>
-    <net code="49" name="Net-(C6-Pad1)" class="Default">
+    <net code="51" name="Net-(C6-Pad1)" class="Default">
       <node ref="C6" pin="1" pintype="passive"/>
       <node ref="R6" pin="2" pintype="passive"/>
     </net>
-    <net code="50" name="Net-(C15-Pad1)" class="Default">
+    <net code="52" name="Net-(C15-Pad1)" class="Default">
       <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="C69" pin="1" pintype="passive"/>
       <node ref="R40" pin="2" pintype="passive"/>
     </net>
-    <net code="51" name="Net-(C16-Pad1)" class="Default">
+    <net code="53" name="Net-(C16-Pad1)" class="Default">
       <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="C70" pin="1" pintype="passive"/>
       <node ref="R41" pin="2" pintype="passive"/>
     </net>
-    <net code="52" name="Net-(D1-A)" class="Default">
+    <net code="54" name="Net-(D1-A)" class="Default">
       <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="Q1" pin="3" pinfunction="D_3" pintype="passive"/>
     </net>
-    <net code="53" name="Net-(D1-K)" class="Default">
+    <net code="55" name="Net-(D1-K)" class="Default">
       <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
       <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
       <node ref="L1" pin="1" pintype="passive"/>
     </net>
-    <net code="54" name="Net-(D3-A)" class="Default">
+    <net code="56" name="Net-(D3-A)" class="Default">
       <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="R10" pin="2" pintype="passive"/>
     </net>
-    <net code="55" name="Net-(D4-A)" class="Default">
+    <net code="57" name="Net-(D4-A)" class="Default">
       <node ref="D4" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="R11" pin="2" pintype="passive"/>
     </net>
-    <net code="56" name="Net-(M1-P0.02_{slash}_MISO)" class="Default">
+    <net code="58" name="Net-(M1-P0.02_{slash}_MISO)" class="Default">
       <node ref="M1" pin="6" pinfunction="P0.02_/_MISO_6" pintype="passive"/>
       <node ref="R26" pin="2" pintype="passive"/>
     </net>
-    <net code="57" name="Net-(M1-P1.11_{slash}_SCK)" class="Default">
+    <net code="59" name="Net-(M1-P1.11_{slash}_SCK)" class="Default">
       <node ref="M1" pin="3" pinfunction="P1.11_/_SCK_3" pintype="passive"/>
       <node ref="R23" pin="1" pintype="passive"/>
     </net>
-    <net code="58" name="Net-(M1-P1.13_{slash}_NSS)" class="Default">
+    <net code="60" name="Net-(M1-P1.13_{slash}_NSS)" class="Default">
       <node ref="M1" pin="4" pinfunction="P1.13_/_NSS_4" pintype="passive"/>
       <node ref="R25" pin="1" pintype="passive"/>
     </net>
-    <net code="59" name="Net-(M1-P1.15_{slash}_MOSI)" class="Default">
+    <net code="61" name="Net-(M1-P1.15_{slash}_MOSI)" class="Default">
       <node ref="M1" pin="5" pinfunction="P1.15_/_MOSI_5" pintype="passive"/>
       <node ref="R24" pin="1" pintype="passive"/>
     </net>
-    <net code="60" name="Net-(M2-MISO)" class="Default">
+    <net code="62" name="Net-(M2-MISO)" class="Default">
       <node ref="M2" pin="13" pinfunction="MISO_13" pintype="passive"/>
       <node ref="R26" pin="1" pintype="passive"/>
     </net>
-    <net code="61" name="Net-(M2-MOSI)" class="Default">
+    <net code="63" name="Net-(M2-MOSI)" class="Default">
       <node ref="M2" pin="14" pinfunction="MOSI_14" pintype="passive"/>
       <node ref="R24" pin="2" pintype="passive"/>
     </net>
-    <net code="62" name="Net-(M2-NSS)" class="Default">
+    <net code="64" name="Net-(M2-NSS)" class="Default">
       <node ref="M2" pin="15" pinfunction="NSS_15" pintype="passive"/>
       <node ref="R25" pin="2" pintype="passive"/>
       <node ref="R35" pin="2" pintype="passive"/>
     </net>
-    <net code="63" name="Net-(M2-SCK)" class="Default">
+    <net code="65" name="Net-(M2-SCK)" class="Default">
       <node ref="M2" pin="12" pinfunction="SCK_12" pintype="passive"/>
       <node ref="R23" pin="2" pintype="passive"/>
     </net>
-    <net code="64" name="Net-(R48-Pad2)" class="Default">
+    <net code="66" name="Net-(R48-Pad2)" class="Default">
       <node ref="R48" pin="2" pintype="passive"/>
       <node ref="R49" pin="1" pintype="passive"/>
     </net>
-    <net code="65" name="Net-(R52-Pad2)" class="Default">
+    <net code="67" name="Net-(R52-Pad2)" class="Default">
       <node ref="R52" pin="2" pintype="passive"/>
       <node ref="R53" pin="1" pintype="passive"/>
     </net>
-    <net code="66" name="Net-(U1-COM1)" class="Default">
+    <net code="68" name="Net-(U1-COM1)" class="Default">
       <node ref="C5" pin="1" pintype="passive"/>
       <node ref="R5" pin="1" pintype="passive"/>
       <node ref="U1" pin="8" pinfunction="COM1_8" pintype="passive"/>
     </net>
-    <net code="67" name="Net-(U1-COM2)" class="Default">
+    <net code="69" name="Net-(U1-COM2)" class="Default">
       <node ref="R6" pin="1" pintype="passive"/>
       <node ref="U1" pin="9" pinfunction="COM2_9" pintype="passive"/>
     </net>
-    <net code="68" name="Net-(U1-COM3)" class="Default">
+    <net code="70" name="Net-(U1-COM3)" class="Default">
       <node ref="C7" pin="1" pintype="passive"/>
       <node ref="U1" pin="11" pinfunction="COM3_11" pintype="passive"/>
     </net>
-    <net code="69" name="Net-(U1-FB)" class="Default">
+    <net code="71" name="Net-(U1-FB)" class="Default">
       <node ref="C30" pin="2" pintype="passive"/>
       <node ref="R3" pin="2" pintype="passive"/>
       <node ref="R4" pin="1" pintype="passive"/>
       <node ref="U1" pin="10" pinfunction="FB_10" pintype="input"/>
     </net>
-    <net code="70" name="Net-(U1-MPPT)" class="Default">
+    <net code="72" name="Net-(U1-MPPT)" class="Default">
       <node ref="R7" pin="2" pintype="passive"/>
       <node ref="R8" pin="1" pintype="passive"/>
       <node ref="U1" pin="7" pinfunction="MPPT_7" pintype="input"/>
     </net>
-    <net code="71" name="Net-(U1-TEMP)" class="Default">
+    <net code="73" name="Net-(U1-TEMP)" class="Default">
       <node ref="R9" pin="1" pintype="passive"/>
       <node ref="U1" pin="6" pinfunction="TEMP_6" pintype="input"/>
     </net>
-    <net code="72" name="Net-(U1-VG)" class="Default">
+    <net code="74" name="Net-(U1-VG)" class="Default">
       <node ref="C3" pin="2" pintype="passive"/>
       <node ref="U1" pin="1" pinfunction="VG_1" pintype="power_out"/>
     </net>
-    <net code="73" name="Net-(U6-PB3_{slash}_TXEN_IN)" class="Default">
+    <net code="75" name="Net-(U6-PB3_{slash}_TXEN_IN)" class="Default">
       <node ref="R38" pin="2" pintype="passive"/>
       <node ref="R39" pin="1" pintype="passive"/>
       <node ref="U6" pin="2" pinfunction="PB3_/_TXEN_IN_2" pintype="input"/>
     </net>
-    <net code="74" name="Net-(U8-K)" class="Default">
+    <net code="76" name="Net-(U8-K)" class="Default">
       <node ref="C58" pin="1" pintype="passive"/>
       <node ref="R47" pin="2" pintype="passive"/>
       <node ref="R48" pin="1" pintype="passive"/>
       <node ref="U8" pin="3" pinfunction="K_3" pintype="passive"/>
     </net>
-    <net code="75" name="Net-(U8-REF)" class="Default">
+    <net code="77" name="Net-(U8-REF)" class="Default">
       <node ref="R49" pin="2" pintype="passive"/>
       <node ref="R50" pin="1" pintype="passive"/>
       <node ref="U8" pin="4" pinfunction="REF_4" pintype="input"/>
     </net>
-    <net code="76" name="Net-(U9-K)" class="Default">
+    <net code="78" name="Net-(U9-K)" class="Default">
       <node ref="C59" pin="1" pintype="passive"/>
       <node ref="R51" pin="2" pintype="passive"/>
       <node ref="R52" pin="1" pintype="passive"/>
       <node ref="U9" pin="3" pinfunction="K_3" pintype="passive"/>
     </net>
-    <net code="77" name="Net-(U9-REF)" class="Default">
+    <net code="79" name="Net-(U9-REF)" class="Default">
       <node ref="R53" pin="2" pintype="passive"/>
       <node ref="R54" pin="1" pintype="passive"/>
       <node ref="U9" pin="4" pinfunction="REF_4" pintype="input"/>
     </net>
-    <net code="78" name="Net-(U12-IN+)" class="Default">
+    <net code="80" name="Net-(U12-IN+)" class="Default">
       <node ref="C64" pin="1" pintype="passive"/>
       <node ref="R72" pin="2" pintype="passive"/>
       <node ref="U12" pin="8" pinfunction="IN+_8" pintype="input"/>
     </net>
-    <net code="79" name="Net-(U12-IN-)" class="Default">
+    <net code="81" name="Net-(U12-IN-)" class="Default">
       <node ref="C64" pin="2" pintype="passive"/>
       <node ref="R73" pin="2" pintype="passive"/>
       <node ref="U12" pin="7" pinfunction="IN-_7" pintype="input"/>
     </net>
-    <net code="80" name="RADIO_3V3" class="Default">
+    <net code="82" name="RADIO_3V3" class="Default">
       <node ref="FB1" pin="1" pintype="passive"/>
       <node ref="NT2" pin="2" pintype="passive"/>
     </net>
-    <net code="81" name="RADIO_TXEN" class="Default">
+    <net code="83" name="RADIO_TXEN" class="Default">
       <node ref="M2" pin="5" pinfunction="TXEN_=_DIO2_5" pintype="passive"/>
       <node ref="M2" pin="7" pinfunction="DIO2_=_TXEN_7" pintype="passive"/>
       <node ref="R21" pin="1" pintype="passive"/>
       <node ref="R38" pin="1" pintype="passive"/>
     </net>
-    <net code="82" name="SCL" class="Default">
+    <net code="84" name="SCL" class="Default">
       <node ref="J3" pin="3" pinfunction="3_3" pintype="passive"/>
       <node ref="M1" pin="16" pinfunction="P0.11_/_SCL_16" pintype="passive"/>
       <node ref="R30" pin="2" pintype="passive"/>
       <node ref="U12" pin="4" pinfunction="SCL_4" pintype="input"/>
       <node ref="U4" pin="8" pinfunction="SCL_8" pintype="input"/>
     </net>
-    <net code="83" name="SDA" class="Default">
+    <net code="85" name="SDA" class="Default">
       <node ref="J3" pin="4" pinfunction="4_4" pintype="passive"/>
       <node ref="M1" pin="15" pinfunction="P1.04_/_SDA_15" pintype="passive"/>
       <node ref="R29" pin="2" pintype="passive"/>
       <node ref="U12" pin="3" pinfunction="SDA_3" pintype="bidirectional"/>
       <node ref="U4" pin="7" pinfunction="SDA_7" pintype="bidirectional"/>
     </net>
-    <net code="84" name="SOLAR" class="Default">
+    <net code="86" name="SOLAR" class="Default">
       <node ref="C1" pin="1" pintype="passive"/>
       <node ref="C2" pin="1" pintype="passive"/>
       <node ref="C3" pin="1" pintype="passive"/>
@@ -9874,7 +10348,7 @@ LTO:49.9k</field>
       <node ref="U1" pin="15" pinfunction="VCC_15" pintype="power_in"/>
       <node ref="U10" pin="8" pinfunction="VCC_8" pintype="power_in"/>
     </net>
-    <net code="85" name="SYS_3V3" class="Default">
+    <net code="87" name="SYS_3V3" class="Default">
       <node ref="C21" pin="1" pintype="passive"/>
       <node ref="C22" pin="1" pintype="passive"/>
       <node ref="C27" pin="1" pintype="passive"/>
@@ -9901,84 +10375,84 @@ LTO:49.9k</field>
       <node ref="U4" pin="2" pinfunction="VCC_2" pintype="power_in"/>
       <node ref="U6" pin="8" pinfunction="VCC_8" pintype="power_in"/>
     </net>
-    <net code="86" name="UART_RX" class="Default">
+    <net code="88" name="UART_RX" class="Default">
       <node ref="J5" pin="4" pinfunction="4_4" pintype="passive"/>
       <node ref="M1" pin="24" pinfunction="P0.08_/_UART_RX_24" pintype="passive"/>
     </net>
-    <net code="87" name="UART_TX" class="Default">
+    <net code="89" name="UART_TX" class="Default">
       <node ref="J5" pin="3" pinfunction="3_3" pintype="passive"/>
       <node ref="M1" pin="25" pinfunction="P0.06_/_UART_TX_25" pintype="passive"/>
     </net>
-    <net code="88" name="USER_BTN" class="Default">
+    <net code="90" name="USER_BTN" class="Default">
       <node ref="C26" pin="1" pintype="passive"/>
       <node ref="M1" pin="17" pinfunction="P1.00_/_USER_BTN_17" pintype="passive"/>
       <node ref="R31" pin="2" pintype="passive"/>
       <node ref="SW1" pin="1" pintype="passive"/>
     </net>
-    <net code="89" name="WDT_MISO" class="Default">
+    <net code="91" name="WDT_MISO" class="Default">
       <node ref="J10" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U6" pin="6" pinfunction="PB1_/_MISO_6" pintype="bidirectional"/>
     </net>
-    <net code="90" name="WDT_MOSI_RESET" class="Default">
+    <net code="92" name="WDT_MOSI_RESET" class="Default">
       <node ref="J10" pin="4" pinfunction="4_4" pintype="passive"/>
       <node ref="R37" pin="1" pintype="passive"/>
       <node ref="U6" pin="5" pinfunction="PB0_/_RESET_OD_/_MOSI_5" pintype="bidirectional"/>
     </net>
-    <net code="91" name="WDT_RESET" class="Default">
+    <net code="93" name="WDT_RESET" class="Default">
       <node ref="J10" pin="5" pinfunction="5_5" pintype="passive"/>
       <node ref="R36" pin="2" pintype="passive"/>
       <node ref="U6" pin="1" pinfunction="PB5_/_RESET_1" pintype="input"/>
     </net>
-    <net code="92" name="WDT_SCK" class="Default">
+    <net code="94" name="WDT_SCK" class="Default">
       <node ref="J10" pin="3" pinfunction="3_3" pintype="passive"/>
       <node ref="U6" pin="7" pinfunction="PB2_/_SCK_7" pintype="input"/>
     </net>
-    <net code="93" name="unconnected-(J4-PPS-Pad2)" class="Default">
+    <net code="95" name="unconnected-(J4-PPS-Pad2)" class="Default">
       <node ref="J4" pin="2" pinfunction="PPS_2" pintype="passive+no_connect"/>
     </net>
-    <net code="94" name="unconnected-(J4-RESET_N-Pad1)" class="Default">
+    <net code="96" name="unconnected-(J4-RESET_N-Pad1)" class="Default">
       <node ref="J4" pin="1" pinfunction="RESET_N_1" pintype="passive+no_connect"/>
     </net>
-    <net code="95" name="unconnected-(J4-WAKE_UP-Pad3)" class="Default">
+    <net code="97" name="unconnected-(J4-WAKE_UP-Pad3)" class="Default">
       <node ref="J4" pin="3" pinfunction="WAKE_UP_3" pintype="passive+no_connect"/>
     </net>
-    <net code="96" name="unconnected-(M1-BAT_-_NC-Pad13)" class="Default">
+    <net code="98" name="unconnected-(M1-BAT_-_NC-Pad13)" class="Default">
       <node ref="M1" pin="13" pinfunction="BAT_-_NC_13" pintype="passive+no_connect"/>
     </net>
-    <net code="97" name="unconnected-(M1-P1.06_{slash}_spare-Pad14)" class="Default">
+    <net code="99" name="unconnected-(M1-P1.06_{slash}_spare-Pad14)" class="Default">
       <node ref="M1" pin="14" pinfunction="P1.06_/_spare_14" pintype="passive+no_connect"/>
     </net>
-    <net code="98" name="unconnected-(M1-RAW_-_NC-Pad12)" class="Default">
+    <net code="100" name="unconnected-(M1-RAW_-_NC-Pad12)" class="Default">
       <node ref="M1" pin="12" pinfunction="RAW_-_NC_12" pintype="passive+no_connect"/>
     </net>
-    <net code="99" name="unconnected-(M2-DIO3-Pad8)" class="Default">
+    <net code="101" name="unconnected-(M2-DIO3-Pad8)" class="Default">
       <node ref="M2" pin="8" pinfunction="DIO3_8" pintype="passive+no_connect"/>
     </net>
-    <net code="100" name="unconnected-(U1-NC-Pad12)" class="Default">
+    <net code="102" name="unconnected-(U1-NC-Pad12)" class="Default">
       <node ref="U1" pin="12" pinfunction="NC_12" pintype="no_connect"/>
     </net>
-    <net code="101" name="unconnected-(U2-PG-Pad5)" class="Default">
+    <net code="103" name="unconnected-(U2-PG-Pad5)" class="Default">
       <node ref="U2" pin="5" pinfunction="PG_5" pintype="open_collector+no_connect"/>
     </net>
-    <net code="102" name="unconnected-(U4-32kHz-Pad1)" class="Default">
+    <net code="104" name="unconnected-(U4-32kHz-Pad1)" class="Default">
       <node ref="U4" pin="1" pinfunction="32kHz_1" pintype="open_collector+no_connect"/>
     </net>
-    <net code="103" name="unconnected-(U4-INT/SQW-Pad3)" class="Default">
+    <net code="105" name="unconnected-(U4-INT/SQW-Pad3)" class="Default">
       <node ref="U4" pin="3" pinfunction="INT/SQW_3" pintype="open_collector+no_connect"/>
     </net>
-    <net code="104" name="unconnected-(U4-RST-Pad4)" class="Default">
+    <net code="106" name="unconnected-(U4-RST-Pad4)" class="Default">
       <node ref="U4" pin="4" pinfunction="RST_4" pintype="open_collector+no_connect"/>
     </net>
-    <net code="105" name="unconnected-(U6-PB4-Pad3)" class="Default">
+    <net code="107" name="unconnected-(U6-PB4-Pad3)" class="Default">
       <node ref="U6" pin="3" pinfunction="PB4_3" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="106" name="unconnected-(U8-NC-Pad1)" class="Default">
+    <net code="108" name="unconnected-(U8-NC-Pad1)" class="Default">
       <node ref="U8" pin="1" pinfunction="NC_1" pintype="no_connect"/>
     </net>
-    <net code="107" name="unconnected-(U9-NC-Pad1)" class="Default">
+    <net code="109" name="unconnected-(U9-NC-Pad1)" class="Default">
       <node ref="U9" pin="1" pinfunction="NC_1" pintype="no_connect"/>
     </net>
-    <net code="108" name="unconnected-(U11-NC-Pad1)" class="Default">
+    <net code="110" name="unconnected-(U11-NC-Pad1)" class="Default">
       <node ref="U11" pin="1" pinfunction="NC_1" pintype="no_connect"/>
     </net>
   </nets>

@@ -66,7 +66,14 @@ def assembly_schematic(schematic, bom, board, variant, destination):
             row = parts[ref]
             fit, nominal = row['Fit_' + variant], row['Value_' + variant]
             require(fit in ('yes', 'no') and nominal.strip(), 'Invalid assembly BOM row: ' + ref)
-            fields['Value'][2] = quote(nominal if fit == 'yes' else 'DNP')
+            display = nominal if fit == 'yes' else 'DNP'
+            if display != value(fields['Value'][2]):
+                # Some schematics hide Value and show a separate shortened field.
+                display_fields = sorted((key for key in fields if re.fullmatch(r'Value display \d+', key)),
+                                        key=lambda key: int(key.rsplit(' ', 1)[1]))
+                for index, key in enumerate(display_fields):
+                    fields[key][2] = quote(display if index == 0 else '')
+            fields['Value'][2] = quote(display)
             if 'MPN' in fields:
                 fields['MPN'][2] = quote(row['MPN_' + variant] if fit == 'yes' else '')
             dnp = one(symbol, 'dnp')

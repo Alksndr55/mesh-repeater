@@ -16,12 +16,12 @@ Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**.
 
 CC BY-NC-SA 4.0 применяется к собственным охраняемым вкладам Mesh Repeater:
 
-- схемам и разводке в `design/Meshcore_NaIon/`, а также собственным частям
+- схемам и разводке в `design/MeshRepeater_v1/`, а также собственным частям
   полученных из них PDF, Gerber/Excellon, изображений и архивов в `output/`;
 - собственным документации, BOM, отчётам и описаниям в `README.md`, `docs/`,
   `bom/` и `audit/`, кроме прямо обозначенных сторонних материалов;
 - собственным посадочным местам и моделям, отмеченным как `project_generated`
-  в [asset_manifest.json](design/Meshcore_NaIon/asset_manifest.json);
+  в [asset_manifest.json](design/MeshRepeater_v1/asset_manifest.json);
 - собственному исходнику watchdog, Makefile, результату сборки и пояснениям
   в `design/watchdog_reference/`.
 

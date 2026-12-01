@@ -59,7 +59,7 @@ https://gitlab.com/ohwr/project/cernohl/-/wikis/uploads/3eff4154d05e7a0459f3ddbf
 Эти библиотечные материалы распространяются под CC-BY-SA-4.0 с исключением
 KiCad для электронных проектов и полученных из них файлов. Исключение не
 отменяет условия при распространении библиотеки или её частей как коллекции.
-Список конкретных файлов и изменений приведён в design/Meshcore_NaIon/asset_manifest.json.
+Список конкретных файлов и изменений приведён в design/MeshRepeater_v1/asset_manifest.json.
 
 FB1_BLM21_0805.step — копия стандартной модели KiCad
 Inductor_SMD.3dshapes/L_0805_2012Metric.step, переименованная для FB1.

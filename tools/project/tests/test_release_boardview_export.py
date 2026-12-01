@@ -8,7 +8,7 @@ import tempfile
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from release_boardview import BoardviewError, _assembly_metadata, _match, _normalize_units, _parse, _repair, _validate_geometry
+from release_boardview import BoardviewError, _assembly_metadata, _match, _normalize_units, _parse, _repair, _validate_fab_outlines, _validate_geometry
 
 
 RAW = '''$HEADER
@@ -59,10 +59,32 @@ class Footprint:
     def Pads(self): return [self.pad]
     def GetValue(self): return '1.7mm TEST'
     def GetOrientationDegrees(self): return 0
+    def GetFPIDAsString(self): return 'Meshcore:TestPoint'
 
 
-PCBNEW = SimpleNamespace(F_Cu=0, B_Cu=2, ToMM=lambda x: x,
+class CanBody:
+    def GetLayer(self): return 1
+    def GetShape(self): return 1
+    def GetStart(self): return SimpleNamespace(x=-4, y=1.5)
+    def GetEnd(self): return SimpleNamespace(x=4, y=21.5)
+
+
+class FilterCap(Footprint):
+    def __init__(self):
+        self.pads = [Pad(x=-1.75, number='1'), Pad(x=1.75, number='2')]
+    def Pads(self): return self.pads
+    def GetFPIDAsString(self): return 'Meshcore:CP_Panasonic_EEUFC1C681L_Horizontal'
+    def GetReference(self): return 'C15'
+    def GetPosition(self): return SimpleNamespace(x=0, y=0)
+    def GraphicalItems(self): return [CanBody()]
+
+
+PCBNEW = SimpleNamespace(F_Cu=0, F_Fab=1, B_Cu=2, SHAPE_T_RECT=1, ToMM=lambda x: x,
                          PAD_SHAPE_CIRCLE=0, PAD_SHAPE_RECT=1, PAD_SHAPE_OVAL=2, PAD_SHAPE_ROUNDRECT=4)
+
+RAW_CAP = RAW.replace('TP9', 'C15').replace(
+    'PIN "1" STACK 0 0 TOP 0 0',
+    'PIN "1" STACK -0.0688976377952756 0 TOP 0 0\nPIN "2" STACK 0.0688976377952756 0 TOP 0 0')
 
 
 class BoardviewExportTests(unittest.TestCase):
@@ -137,6 +159,24 @@ class BoardviewExportTests(unittest.TestCase):
         assembly = _assembly_metadata({'TP9': Footprint(Pad())}, 'LTO_2S', model)
         self.assertEqual(assembly['component_device_text'], {'TP9': 'DNP'})
         self.assertEqual(assembly['component_fitted'], {'TP9': False})
+
+    def test_horizontal_filter_can_gets_checked_body_outline(self):
+        native = {'C15': FilterCap()}
+        repaired, report = _repair(RAW_CAP, native, PCBNEW)
+        self.assertEqual(report['fab_body_edges_added'], 4)
+        converted = _normalize_units(repaired)
+        self.assertEqual(_validate_fab_outlines(_parse(converted), native, PCBNEW), ['C15'])
+        self.assertEqual(converted.count('LINE '), 4)
+        missing_edge = converted.replace(next(line for line in converted.splitlines() if line.startswith('LINE ')) + '\n', '', 1)
+        with self.assertRaisesRegex(BoardviewError, 'Missing filter capacitor body outline'):
+            _validate_fab_outlines(_parse(missing_edge), native, PCBNEW)
+
+    def test_existing_filter_can_body_edges_are_not_duplicated(self):
+        native = {'C15': FilterCap()}
+        repaired, _ = _repair(RAW_CAP, native, PCBNEW)
+        again, report = _repair(repaired, native, PCBNEW)
+        self.assertEqual(report['fab_body_edges_added'], 0)
+        self.assertEqual(again.count('LINE '), 4)
 
     def test_model_references_must_be_exact_and_unique(self):
         native = {'TP9': Footprint(Pad())}

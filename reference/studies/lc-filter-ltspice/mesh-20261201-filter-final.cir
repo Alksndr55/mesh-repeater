@@ -1,0 +1,50 @@
+* Mesh Repeater accepted LC filter. L3=10u, L4=2.4u, four EEUFC1C681L.
+* Cases: nominal, maximum load-step corner, maximum ripple corner.
+* R40/R41=56/33mOhm, 1%; capacitor bank 1360uF nominal, 1088uF at -20%.
+* ESR 5..33mOhm and ESL 8..20nH per bank are model assumptions.
+* Rtrace=5mOhm represents previous copper estimate 4mOhm plus former
+* jumper allowance 1mOhm. Physical R55 part does not exist in this revision.
+* Rboard=13mOhm is assumed output copper resistance to J11.1.
+.step param Build 1 3 1
+.param Condition=mod(Build-1,3)
+.param CapBank=if(Condition==0,1360u,1088u)
+.param Lfirst=table(Condition,0,10u,1,12u,2,8u)
+.param Lsecond=table(Condition,0,2.4u,1,3.12u,2,1.68u)
+.param DCRfirst=if(Condition==1,19.5m,15m)
+.param DCRsecond=if(Condition==1,10.5m,8.1m)
+.param Rfirst=56m*if(Condition==0,1,1.01)
+.param Rsecond=33m*if(Condition==0,1,if(Build==2,0.99,1.01))
+.param ESRfirst=if(Condition==0,20m,33m)
+.param ESRsecond=if(Build==2,5m,ESRfirst)
+.param ESLbank=if(Condition==0,12n,8n)
+.param Iidle=11m
+
+.subckt POST_FILTER TP3 J11_1
+Rtrace TP3 l3_input 5m
+L3 l3_input middle {Lfirst} Rser={DCRfirst}
+R40 middle c15 {Rfirst}
+C15 c15 0 {CapBank} Rser={ESRfirst} Lser={ESLbank}
+L4 middle before_j11 {Lsecond} Rser={DCRsecond+2.3m}
+R41 before_j11 c16 {Rsecond}
+C16 c16 0 {CapBank} Rser={ESRsecond} Lser={ESLbank}
+Rboard before_j11 J11_1 13m
+.ends POST_FILTER
+
+Vmeasured tp3 0 PWL file="mesh-20261130-tp3-ripple.pwl"
+Xripple tp3 output_ripple POST_FILTER
+Iidleload output_ripple 0 {Iidle}
+
+Vquiet supply 0 3.3
+Xstep supply output_step POST_FILTER
+Istep output_step 0 PULSE({Iidle} 200m 2m 1u 1u 500m 2)
+
+.options plotwinsize=0 method=gear
+.tran 0 40m 0 4u
+.save V(tp3) V(output_ripple) V(output_step)
+.meas TRAN ripple_pp PP V(output_ripple) FROM 5m TO 35m
+.meas TRAN idle_v AVG V(output_step) FROM 1m TO 1.9m
+.meas TRAN lowest_v MIN V(output_step) FROM 2m TO 12m
+.meas TRAN plateau_v AVG V(output_step) FROM 10m TO 12m
+.meas TRAN peak_drop PARAM idle_v-lowest_v
+.meas TRAN plateau_drop PARAM idle_v-plateau_v
+.end

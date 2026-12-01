@@ -3,15 +3,15 @@
   "leading_product": "v1",
   "authority": "Shared native circuit is the electrical authority; it derives from leading v1. Physical product schematics are checked projections, not automatically generated files.",
   "canonical": "shared/schematic/MeshRepeater.kicad_sch",
-  "canonical_components": 154,
-  "canonical_net_groups": 108,
+  "canonical_components": 161,
+  "canonical_net_groups": 110,
   "products": {
     "v1": {
-      "version": "v1.28",
-      "native_components": 158,
-      "canonical_components": 154,
+      "version": "v1.37",
+      "native_components": 165,
+      "canonical_components": 161,
       "physical_extras": 4,
-      "projected_net_groups": 108,
+      "projected_net_groups": 110,
       "models_checked": [
         "MAIN"
       ]
@@ -30,13 +30,13 @@
       "passed": true,
       "detail": {
         "returncode": 0,
-        "file": "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\tps63802-revision\\final-build-trim\\v1\\audit\\current\\circuit\\COMMON.xml"
+        "file": "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\v1\\audit\\current\\circuit\\COMMON.xml"
       }
     },
     {
       "name": "canonical component count",
       "passed": true,
-      "detail": 154
+      "detail": 161
     },
     {
       "name": "canonical contains functional circuit only",
@@ -67,7 +67,7 @@
       "passed": true,
       "detail": {
         "returncode": 0,
-        "file": "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\tps63802-revision\\final-build-trim\\v1\\audit\\current\\circuit\\v1_MAIN.xml"
+        "file": "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\v1\\audit\\current\\circuit\\v1_MAIN.xml"
       }
     },
     {
@@ -133,6 +133,8 @@
   "source_sha256": {
     "shared/schematic/3dmodels/Coilcraft_XGL4020.step": "b6bd76d01981e885ab7167550fa756113c7c8f41f9a80b5c0d8a5ae3be9c8e67",
     "shared/schematic/3dmodels/CR2032_Cell.step": "2e61853937eaed4a26c043eb43a569b183f40fc3d1a451455ee6cdb7bc57140e",
+    "shared/schematic/3dmodels/Degson_15EDGVC_1x02_P3.50mm_Approx.step": "9b35991d6a1cbeda9263205ab9f68e4368228f3a9ea928f38a3e2154c363f6f8",
+    "shared/schematic/3dmodels/Degson_15EDGVC_1x03_P3.50mm_Approx.step": "c654f5e19317526c28adad9ed16c977dc5eb25faaacead6395532de9226a8bcc",
     "shared/schematic/3dmodels/FB1_BLM21_0805.step": "751a8ae26d20698bfe8303aa2fc7ec986a8b9a7154699b94bf2a13d4ad401425",
     "shared/schematic/3dmodels/Heltec_HT_RA62_Approx.step": "8f01259c84ab23507bb623e440bbcba2db85635ddbbfbc85315013359566e15e",
     "shared/schematic/3dmodels/kicad_standard/Battery.3dshapes/BatteryHolder_Keystone_1060_1x2032.step": "221c5c6510ed7e6fa3bd621ccee0bb883d86eb1e0e34ab2e2a32fb4d4ae7548d",
@@ -144,7 +146,9 @@
     "shared/schematic/3dmodels/kicad_standard/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x03_P2.54mm_Vertical.step": "b91b4ac5acf1a0d28a676703db972d17b8f11ef26a85b58d60786a69246b921b",
     "shared/schematic/3dmodels/kicad_standard/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x04_P2.54mm_Vertical.step": "a74079b8d06bda78847623b39ee1855ffd1d9a8c1e896b349e4f1dc2056d44d9",
     "shared/schematic/3dmodels/kicad_standard/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x03_P2.54mm_Vertical.step": "30c87dd7aa515b02055124826d8c4054084971d49d819c644cd6b21295ac52c8",
+    "shared/schematic/3dmodels/kicad_standard/Diode_SMD.3dshapes/D_SMA.step": "1cfddd4e3b1bf22b8fc6ee3258c2aade882ed7b85b528e23b9db42437775a1db",
     "shared/schematic/3dmodels/kicad_standard/Diode_SMD.3dshapes/D_SMB.step": "029466277d91e9f5492556be93e46611049e07115c7913880c547afa96058ed4",
+    "shared/schematic/3dmodels/kicad_standard/Fuse.3dshapes/Fuse_1206_3216Metric.step": "5e6dcbe286696143d35a8ea37d91eef4b54ff3d1bd7c2c2b4dedda83d3f8e203",
     "shared/schematic/3dmodels/kicad_standard/LED_SMD.3dshapes/LED_0805_2012Metric.step": "0aa8b791804f5d72a2fc7d1bf231dd9959207d83df8ad801176fbc459f575b98",
     "shared/schematic/3dmodels/kicad_standard/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step": "07f46cff378d30e6c27dfd5a03092c795323f86d91c71fc7e743f4f418dc553a",
     "shared/schematic/3dmodels/kicad_standard/Package_SO.3dshapes/TSSOP-16_4.4x5mm_P0.65mm.step": "6ad5e98224d02a427d9a6b929a28dbc158b9925fba5adec12db05079f1016948",
@@ -156,29 +160,40 @@
     "shared/schematic/3dmodels/KLS_TS6604_4p3.step": "12b3864afbb63c919c627dcfe6d0e122fcfd31d0f67970d48b67b4047a153e8a",
     "shared/schematic/3dmodels/NiceNano_Clone_Approx.step": "d0171b50564695dc8925d020891c3b814ea1b3340944900e3f424e6dfdfda088",
     "shared/schematic/3dmodels/Panasonic_EEEFK1E471P.step": "8725db6b1c1b39e6fd1d8c27f2a8772d692146a237296cada7101262b555b776",
+    "shared/schematic/3dmodels/Panasonic_EEUFC1C681L_Horizontal.step": "b0950e20c08644eec3db65772f8fb84f08d0c1d600cc0fa32169c0818a899f28",
     "shared/schematic/3dmodels/S869M000S003_Approx.step": "f014778833906a7ee87329e0ef6e8959c5eaa838f1694c58b1b39a34db635efd",
     "shared/schematic/3dmodels/SMA_KLS1_SMA002_B_Approx.step": "6d4fe1194d68cf1f6bb598c5a9eca8142b4ff96218b0d503e7e3cd4f3e645574",
     "shared/schematic/3dmodels/Sumida_CDRH127_LD.step": "94832871efb6205b0fb77c3eaac46e01d9efcbe52f2ebd014d618ab59f0b05be",
+    "shared/schematic/3dmodels/Sumida_CDRH127_LD_100.step": "d75e6f4d3cbc15356f402a08af059f69747d109662b5137d4802d7931b64d69e",
     "shared/schematic/3dmodels/Sumida_CDRH127_LD_101.step": "265f65dc07053daaac33a0108cd1bee9a0c71254f2f165f372a7b99773cb2199",
     "shared/schematic/3dmodels/TDK_B57861S_Vertical_Approx.step": "605a437a0adc4d4ea826ad05a57c8fddf7ad756bc49f4fd55659f5e829762dc2",
     "shared/schematic/3dmodels/TI_DCT0008A.step": "5507e436c9a888714db3be0ead2e8a9dd78ebebcb8ebf748070695de62ec673e",
     "shared/schematic/3dmodels/TPS63802_DLA0010A.step": "e5e3775caacbf170bd75cf228bb8f9e615edc705298a8c430399939a4b3fd667",
-    "shared/schematic/BatteryMonitor.kicad_sch": "75e1259cdeaeaec07447fb8987b52d63affad51b5ca59126d4b642d29c6d83f3",
-    "shared/schematic/Converter.kicad_sch": "4028abf4f34577e3ad2c9652c3af8b873183b59f15fac9db7875ec6e4f337cd1",
+    "shared/schematic/BatteryMonitor.kicad_sch": "7f5cbcbed7f0b4c01b6e8124f113485c7303034e9c3f62620b38931e9db9936a",
+    "shared/schematic/BatteryProtection.kicad_sch": "8e6ae35d1315183e31b4d066a905d889465d62690ad9ee59e0e0bcff1afc33d2",
+    "shared/schematic/Converter.kicad_sch": "6b5ab3f045b335c2fa9f8262afbd95fbd119dd92f1b93b7048fed971eb070406",
     "shared/schematic/datasheets/LM393XK-Runic-datasheet.pdf": "deef619283f72ffca88edec89b63f7bb21b92f39e30a4d77501c68f83325ef71",
     "shared/schematic/fp-lib-table": "929ebd8ad899d3a0c4231cffab5f806e51cf756a4f2dc32f538793e41bb6aac7",
-    "shared/schematic/LTO_Balancer.kicad_sch": "9fda95356f06a2c28a4019c9cf88150eb7823c19dd7c9e3121db1e1a019a4217",
-    "shared/schematic/Meshcore.kicad_sym": "19d4253538c44e5035b8866fef46422965dbf2c815ba1079547e4142a655886c",
+    "shared/schematic/LTO_Balancer.kicad_sch": "e930ae119d50a5217b68785a4c8e6332d8d469793b6c2c694dea0d7437e21443",
+    "shared/schematic/Meshcore.kicad_sym": "ffa91a9648ea4e3ef0d877036ff60543c685777d65a3d86295bb76a94f1b93e0",
     "shared/schematic/Meshcore.pretty/BatteryHolder_Keystone_1060_1x2032.kicad_mod": "318b78aa5d1358a85ee459ab3066c94891e282421ccde246afc1680b9b5e97f9",
+    "shared/schematic/Meshcore.pretty/C_0603_1608Metric.kicad_mod": "b572d165cd408fc7f013191402e4b4032f46d5d5042c51f2c8e89db2f02a1e54",
     "shared/schematic/Meshcore.pretty/C_0805_2012Metric.kicad_mod": "0245e163141ea35355f5f869c5fbb49e9341062d4bf9fcfd2bc6828619e17b55",
     "shared/schematic/Meshcore.pretty/C_1206_3216Metric.kicad_mod": "f3edc714e67d7692a1b69be6d55d0510da3827e65e6e319a0f650d234eabc6df",
     "shared/schematic/Meshcore.pretty/CP_Elec_10x10.2.kicad_mod": "f168d5807d1652894dc96a4d313a880066dcec89e626523d0f15a3ff3040c895",
     "shared/schematic/Meshcore.pretty/CP_Elec_Panasonic_FK_D_6.3x5.8.kicad_mod": "f708ddb39401254d61ae133a1c9fa7503bf0807057d07d5ae4a77ae8988d7a9d",
+    "shared/schematic/Meshcore.pretty/CP_Panasonic_EEUFC1C681L_Horizontal.kicad_mod": "a77718a57d71b58470151204096c4f66a4cdb4d8a239657ae6a9840b96d821b4",
+    "shared/schematic/Meshcore.pretty/D_SMA.kicad_mod": "0bc6d13c16ba7933a98d15a0f9f3f25d7c0464244274fbc7b05009cb92ab418e",
     "shared/schematic/Meshcore.pretty/D_SMB.kicad_mod": "6fda1a86ab98cd0e176e27f5bd08903ae616be6b07fdd2d009e8f565955e18b7",
+    "shared/schematic/Meshcore.pretty/Degson_15EDGVC_1x02_P3.50mm.kicad_mod": "58766e37c41d583123bc8999a334bb19028b16203f3cf21cc7c28cede1052e32",
+    "shared/schematic/Meshcore.pretty/Degson_15EDGVC_1x03_P3.50mm.kicad_mod": "7f8bc0e0cc22bf6919fb1980280f8ef013401f8bc63cacd6e3710607b14ad130",
     "shared/schematic/Meshcore.pretty/Ferrite_Murata_BLM21PG.kicad_mod": "05ade9b3116576a9570b4b78f95209b59094b27b3fe21d523016d959f61f564b",
+    "shared/schematic/Meshcore.pretty/Fuse_1206_3216Metric.kicad_mod": "2e80c725959af26e62785975ac054d5ddd30382fb912c398384ee7c11dfa33e1",
     "shared/schematic/Meshcore.pretty/HT_RA62.kicad_mod": "fd2071032464197b8483f57a3e85ac808193e368e3865887e9ac70206697fe2b",
+    "shared/schematic/Meshcore.pretty/L_Coilcraft_XGL4020_471MEC.kicad_mod": "e3cbf76ae8fc3785af6ea3310443fe7e7981c184f1725e7985099b7182cab4dd",
     "shared/schematic/Meshcore.pretty/L_Coilcraft_XGL4020_471MEC_HandSolderUniversal.kicad_mod": "473b20fa7136b5122648a3611793aa0520de9c7f2236916fe187fa14f415b247",
     "shared/schematic/Meshcore.pretty/L_Sumida_CDRH127_LD.kicad_mod": "a980e32083b08ff442be4d6ae5eaebdaf8918529ab5bb2e1a0a1922e431a0bb7",
+    "shared/schematic/Meshcore.pretty/L_Sumida_CDRH127_LDNP_100MC.kicad_mod": "058fa209d14b32427b0e75965bf22607be7f213e7af9508b1ec754a2c9bef3fe",
     "shared/schematic/Meshcore.pretty/L_Sumida_CDRH127_LDNP_101MC.kicad_mod": "0e84c55693e604a1f3e7f6dbe43986e627c869f02617824f32395cc501e3d6c3",
     "shared/schematic/Meshcore.pretty/LED_0805_2012Metric.kicad_mod": "cf411dd95dab5fe0328bb91e21f50e36223e4f0ea61dfedc1127f34b468ccc8e",
     "shared/schematic/Meshcore.pretty/Molex_PicoBlade_53261-0871_1x08-1MP_P1.25mm_Horizontal.kicad_mod": "9333ce84456f5cbd85bcc36980085a2d2b35bf668a6043598612aae652f0f6bf",
@@ -208,31 +223,32 @@
     "shared/schematic/Meshcore.pretty/TO-92_Inline.kicad_mod": "b3b1292f098ae1e8197761170e29fa91c56ddae16a96cb9936b6d893a1d7e778",
     "shared/schematic/Meshcore.pretty/TPS63802_DLA0010A.kicad_mod": "24d0f2becb9ec1c6b0840ecd46221e9e3a781b94c0cc926b18d09178c4b98952",
     "shared/schematic/Meshcore.pretty/TSSOP-16_4.4x5mm_P0.65mm.kicad_mod": "13f3e661d41daf99a48abae25d82fff9e31d24f7361004050d3e087208ca7f5a",
-    "shared/schematic/MeshRepeater.kicad_pro": "803dbee50a78b732c6a49bb499e3ff0db99058fe5e3bbadee11c2f4d1a93c8e7",
-    "shared/schematic/MeshRepeater.kicad_sch": "79ebc9e4927ec3d1f5234a517e3c652eec7eeeb716266867f88ba1fcde093941",
-    "shared/schematic/Modules.kicad_sch": "cee0f969ea2eaf888e752c03698fe9c1fd7f6618aa6930cd359493c9fc4a1505",
-    "shared/schematic/RTC_IO.kicad_sch": "cffcff7343eb5a1df3f098f8521e3bf5ff31fae8c6e55f7b0e2f01f1eeaa2df8",
+    "shared/schematic/MeshRepeater.kicad_pro": "b5a3b5a13fe05efe62b57ff8734eca78883de712c5381efbe3c55b90149dede7",
+    "shared/schematic/MeshRepeater.kicad_sch": "866b75dc13fdfdf3e73fc781d1e7d2a45551513a7e8630f4ade9471e9126aed8",
+    "shared/schematic/Modules.kicad_sch": "9c697fb1b2b1a022944bb4e17c73642fe55dacdb04ac151ca4846375a31292c0",
+    "shared/schematic/RTC_IO.kicad_sch": "0579547b606238849255dcf78e788fe3f0cef82f14a7e6a4ba59b3e101413ebe",
     "shared/schematic/sym-lib-table": "de9c5f16b051d9120f3e3276ba4ff164cdfd3dbf03ff7e7c7aa164f605c4678d",
-    "shared/schematic/Thermal.kicad_sch": "0a76470cef9ab0c903d9d4e81c6a3374c4c0b65f2c0a4ea2f1eaf3c8f2390180",
-    "shared/schematic/Watchdog.kicad_sch": "846032eadccb27833c476066867db0204c9d8953427cff4f57479079b8072749",
-    "v1/design/Meshcore_NaIon/BatteryMonitor.kicad_sch": "4500da597f460060d337bedbbeaafd1209fae2ced3e3312eb0380367ee17b010",
-    "v1/design/Meshcore_NaIon/Converter.kicad_sch": "d42156f7643de4cc754c4c305ff5f5712acda18e2b9aeaae12a19e93f96bc71e",
-    "v1/design/Meshcore_NaIon/fp-lib-table": "929ebd8ad899d3a0c4231cffab5f806e51cf756a4f2dc32f538793e41bb6aac7",
-    "v1/design/Meshcore_NaIon/LTO_Balancer.kicad_sch": "e0f2473767fe76bab46f2224ceaa0b7721b20c48f86fdb4f34aee2de023cf207",
-    "v1/design/Meshcore_NaIon/Meshcore.kicad_sym": "19d4253538c44e5035b8866fef46422965dbf2c815ba1079547e4142a655886c",
-    "v1/design/Meshcore_NaIon/Meshcore_NaIon.kicad_pcb": "80dbc3c6420a821a3b1fa7c727c2e4761911442bc0aafb2df6a4f5d4c9aa47fa",
-    "v1/design/Meshcore_NaIon/Meshcore_NaIon.kicad_pro": "cc77e5610fdf374ba5e8cf1094dc471fd1b19e86800d658192fd7111224fc078",
-    "v1/design/Meshcore_NaIon/Meshcore_NaIon.kicad_sch": "04c41bda3a2e5eff9a2d143b3dec384085fa99b34c6235d17e7c3f54f03ceace",
-    "v1/design/Meshcore_NaIon/model.json": "651d4e5aaae7d8afe353d80a046d80826472899436fb6a1f1c962be5b988b47e",
-    "v1/design/Meshcore_NaIon/Modules.kicad_sch": "711b1056396dbc0460f9d6203cea31547c81e625dcca39341aef60be4482c842",
-    "v1/design/Meshcore_NaIon/RTC_IO.kicad_sch": "a9ffa2a2479b59210d019b907c467988f55f5caa509b52f87c34717c59f62e4d",
-    "v1/design/Meshcore_NaIon/sym-lib-table": "de9c5f16b051d9120f3e3276ba4ff164cdfd3dbf03ff7e7c7aa164f605c4678d",
-    "v1/design/Meshcore_NaIon/Thermal.kicad_sch": "bc45fc4c0ca5ff145e7b391c7c47bcc620e1f25b298a9ed1891a2c166a505acb",
-    "v1/design/Meshcore_NaIon/Watchdog.kicad_sch": "df25292a432657f7a60968a6aa6aeacbd19372b93c8d2a57baf21dea4ffc026e"
+    "shared/schematic/Thermal.kicad_sch": "55fa00f2dcef137aa8c57b5c872ab3e4826403785d50e29346968d48a22e3e69",
+    "shared/schematic/Watchdog.kicad_sch": "44882284c0b36699e17f1136b82c96eb8a9a481ebb8d8bf9754ac95940f09316",
+    "v1/design/MeshRepeater_v1/BatteryMonitor.kicad_sch": "5830f46bf961982c72fd989c2ad59932ef53133235362657964ea671296dd15b",
+    "v1/design/MeshRepeater_v1/BatteryProtection.kicad_sch": "6785c8ecaa33e5c859c97fc11537636c91ea1bc8b2d69d8146c0c3579a16638f",
+    "v1/design/MeshRepeater_v1/Converter.kicad_sch": "88b95e5e6546989640cbc96d94cb7a7253261556469b8c95a203fe027323d14f",
+    "v1/design/MeshRepeater_v1/fp-lib-table": "929ebd8ad899d3a0c4231cffab5f806e51cf756a4f2dc32f538793e41bb6aac7",
+    "v1/design/MeshRepeater_v1/LTO_Balancer.kicad_sch": "9409623a9facdf23092deb8f5d7a4b74cdcd795b8582ffc61fde7dee28622400",
+    "v1/design/MeshRepeater_v1/Meshcore.kicad_sym": "ffa91a9648ea4e3ef0d877036ff60543c685777d65a3d86295bb76a94f1b93e0",
+    "v1/design/MeshRepeater_v1/MeshRepeater_v1.kicad_pcb": "a41319fcba8ad876ba20122612000f035220baa9a32276ceccd4f56a5f1b579c",
+    "v1/design/MeshRepeater_v1/MeshRepeater_v1.kicad_pro": "ef187de2a67cd11d272dea07259a8a76b79cdffd25ae29602ef231ba3e1b4c8d",
+    "v1/design/MeshRepeater_v1/MeshRepeater_v1.kicad_sch": "6e40444f26190ed64868f636e856552b0ad72eddfbc60e87bf412c5cdc7a74dd",
+    "v1/design/MeshRepeater_v1/model.json": "953d05bf35047294690a45ab7372d662d2988643dec153b29d0d7d93b4b3f6fa",
+    "v1/design/MeshRepeater_v1/Modules.kicad_sch": "5028d1751f04cfabb6b670c848ad3483e38594eb9f322254447b38b9df4e399e",
+    "v1/design/MeshRepeater_v1/RTC_IO.kicad_sch": "0e27e272bfe0a3dde5779bee977b858ef81cf378fb32f36725863b19937cc110",
+    "v1/design/MeshRepeater_v1/sym-lib-table": "de9c5f16b051d9120f3e3276ba4ff164cdfd3dbf03ff7e7c7aa164f605c4678d",
+    "v1/design/MeshRepeater_v1/Thermal.kicad_sch": "6ccedabf48fe90a47f0ceb1b54b4dc57d36c1a9818385d60764f4abd323a8fa0",
+    "v1/design/MeshRepeater_v1/Watchdog.kicad_sch": "ee808bd76251e67e764018fc19567de8e863272c610cef7e605d9c4a729e02d4"
   },
   "configuration_sha256": {
-    "project.json": "ae9a9f90ab13a18535ab9b40ee4ed9606477f3775e06e80d8b4ba10fb854a20a",
-    "shared/variants.json": "f05c7ee3616ff9d1c7ce586d497d73a0982ba30d1da486ff8c5676649d3b0c42"
+    "project.json": "f3eb281a0c1312c38b9d3fd925c447de22443b5075e3d4edb7c029bc699d99fe",
+    "shared/variants.json": "24e470324ca987fe0dad3fd008255b381942232105e4c8c87248bb2ab623ad17"
   },
   "commands": [
     {
@@ -243,8 +259,8 @@
         "--format",
         "kicadxml",
         "-o",
-        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\tps63802-revision\\final-build-trim\\v1\\audit\\current\\circuit\\COMMON.xml",
-        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\tps63802-revision\\shared\\schematic\\MeshRepeater.kicad_sch"
+        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\v1\\audit\\current\\circuit\\COMMON.xml",
+        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\shared\\schematic\\MeshRepeater.kicad_sch"
       ],
       "returncode": 0,
       "stdout": "",
@@ -259,11 +275,11 @@
         "--severity-all",
         "--exit-code-violations",
         "-o",
-        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\tps63802-revision\\final-build-trim\\v1\\audit\\current\\circuit\\COMMON_erc.json",
-        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\tps63802-revision\\shared\\schematic\\MeshRepeater.kicad_sch"
+        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\v1\\audit\\current\\circuit\\COMMON_erc.json",
+        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\shared\\schematic\\MeshRepeater.kicad_sch"
       ],
       "returncode": 0,
-      "stdout": "Найдено 0 нарушений\nОтчёт ERC сохранен в C:/Users/Alksndr/Desktop/codex/Meshcore/output/tps63802-revision/final-build-trim/v1/audit/current/circuit/COMMON_erc.json\n",
+      "stdout": "Найдено 0 нарушений\nОтчёт ERC сохранен в C:/Users/Alksndr/Desktop/codex/Meshcore/v1/audit/current/circuit/COMMON_erc.json\n",
       "stderr": ""
     },
     {
@@ -274,8 +290,8 @@
         "--format",
         "kicadxml",
         "-o",
-        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\tps63802-revision\\final-build-trim\\v1\\audit\\current\\circuit\\v1_MAIN.xml",
-        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\output\\tps63802-revision\\v1\\design\\Meshcore_NaIon\\Meshcore_NaIon.kicad_sch"
+        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\v1\\audit\\current\\circuit\\v1_MAIN.xml",
+        "C:\\Users\\Alksndr\\Desktop\\codex\\Meshcore\\v1\\design\\MeshRepeater_v1\\MeshRepeater_v1.kicad_sch"
       ],
       "returncode": 0,
       "stdout": "",

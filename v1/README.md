@@ -1,23 +1,11 @@
-# Mesh Repeater v1.27
+# Mesh Repeater v1.37
 
-Designed by @Alksndritm. Текущее исполнение общего проекта.
-Ведущая разводка.
-C65 (100 нФ, 0805) расположен на стороне NiceNano у R33 и подключён между
-MCU_RESET и GND. Следующий номер — v1.28.
+Designed by @Alksndritm. Одноплатное исполнение MAIN и ведущая разводка общего проекта.
 
-[MAIN](design/Meshcore_NaIon/Meshcore_NaIon.kicad_pro)
+[Открыть проект KiCad](design/MeshRepeater_v1/MeshRepeater_v1.kicad_pro) · [Плата](design/MeshRepeater_v1/MeshRepeater_v1.kicad_pcb) · [Схема](design/MeshRepeater_v1/MeshRepeater_v1.kicad_sch) · [PDF общей схемы](output/current/shared_schematic.pdf).
 
-[Общая схема](../shared/schematic/MeshRepeater.kicad_pro) ·
-[BOM](bom/COMPONENT_BOM.csv) · [Сборка](docs/ASSEMBLY_RU.md) ·
-[Порядок выпуска](../docs/WORKFLOW_RU.md) · [Лицензия](LICENSE.md).
+[BOM](bom/COMPONENT_BOM.csv) · [Сборка](docs/ASSEMBLY_RU.md) · [Общая электрическая часть](../docs/ASSEMBLY_COMMON_RU.md) · [LC-фильтр](../docs/LC_FILTER_RU.md) · [Расчёт LiFePO₄ 1S](../docs/LIFEPO4_1S_RU.md) · [Порядок выпуска](../docs/WORKFLOW_RU.md) · [Лицензия](LICENSE.md).
 
-Текущие экспорты находятся в output/current, проверки — в audit/current.
-Версия и состав задаются корневым project.json. CAD остаётся редактируемым;
-общий процесс выпуска сохраняет геометрию и проверяет соответствие общей схеме.
-Опубликованные исторические теги сохраняют свои прежние имена.
+Нативные файлы KiCad и проверенные экспорты находятся в `design/` и `output/current/`. Готовый локальный архив — `../releases/v1.37/`. После распаковки архива NexusBV запускается через `START_NaIon_COLD.cmd` или `START_LTO_2S.cmd`; отдельного `Start.cmd` нет. Профиль LiFePO₄ 1S пока является только расчётом. Новый LC-фильтр включён в эту ревизию, но ещё не испытан на собранной плате.
 
-Дорожки и GND-переходы приведены к [общим правилам](../docs/ROUTING_RULES_RU.md).
-[Результат и исключения сетки](../docs/ROUTING_RESULT_RU.md).
-Включён [watchdog v1.00](design/watchdog_reference/INTEGRATION_RU.txt)
-с каноническими исходником и HEX; LFUSE=0x73, HFUSE=0xFB, ISP 100 мкс.
-Локальный архив этого выпуска создаётся в `../releases/v1.26/`.
+На плате установлен watchdog v1.00. [Исходники и порядок программирования](design/watchdog_reference/INTEGRATION_RU.txt). Разводка описана в [правилах](../docs/ROUTING_RULES_RU.md) и [отчёте](../docs/ROUTING_RESULT_RU.md).

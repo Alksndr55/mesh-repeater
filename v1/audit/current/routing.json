@@ -1,11 +1,11 @@
 {
   "status": "PASS",
-  "product_version": "v1.28",
+  "product_version": "v1.37",
   "boards": [
     {
-      "pcb_sha256": "80dbc3c6420a821a3b1fa7c727c2e4761911442bc0aafb2df6a4f5d4c9aa47fa",
-      "segments": 830,
-      "via_count": 321,
+      "pcb_sha256": "a41319fcba8ad876ba20122612000f035220baa9a32276ceccd4f56a5f1b579c",
+      "segments": 868,
+      "via_count": 330,
       "short_segments_below_0_05mm": [
         {
           "uuid": "30e5e30f-4f26-4a84-b427-461705815ecf",
@@ -83,21 +83,6 @@
           "length_mm": 0.0375
         },
         {
-          "uuid": "a887d300-c340-43d5-aaff-177cc67b2d72",
-          "net": "BAT_SYS",
-          "layer": "F.Cu",
-          "start_mm": [
-            30.0375,
-            95.0
-          ],
-          "end_mm": [
-            30.0375,
-            94.9625
-          ],
-          "width_mm": 0.2,
-          "length_mm": 0.0375
-        },
-        {
           "uuid": "75711406-0ea6-4d76-b50e-30900a9a0a16",
           "net": "/7. Thermal/CHG_VREF",
           "layer": "F.Cu",
@@ -159,10 +144,10 @@
         }
       ],
       "name": "MAIN",
-      "ground_vias": 167,
-      "ground_on_grid": 140,
-      "ground_off_grid": 27,
-      "review_sha256": "26ad88de7225746e050376fe7778cd135411b9ce2b0ff54946d16be5242b53ff",
+      "ground_vias": 163,
+      "ground_on_grid": 137,
+      "ground_off_grid": 26,
+      "review_sha256": "0c5e88545569a6e396fa410c4ad1189fdd8920660b231871947f0e1c9d962ad0",
       "retained_ground_tracks": 3,
       "solid_ground_connections": 9,
       "failures": [],

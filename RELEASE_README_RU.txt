@@ -1,4 +1,4 @@
-Mesh Repeater v1.28
+Mesh Repeater v1.37
 
 Полностью распакуйте ZIP в обычную папку перед открытием файлов.
 Portable NexusBV 0.9 для Windows 10/11 x64 включён; установка не требуется.
@@ -7,14 +7,21 @@ Portable NexusBV 0.9 для Windows 10/11 x64 включён; установка
 Для SHIELD открывается только CAD. Не запускайте команды прямо из ZIP.
 Сохраняйте структуру папок пакета: программа и схемы нужны для запуска.
 Откройте нужный проект платы в KiCad 10:
-  MAIN: v1/design/Meshcore_NaIon/Meshcore_NaIon.kicad_pro
+  MAIN: v1/design/MeshRepeater_v1/MeshRepeater_v1.kicad_pro
 Все используемые 3D-модели включены и используют относительные пути.
+Если открыть .kicad_pcb прямо внутри ZIP, Windows запускает временную копию
+без папки 3dmodels: по Alt+3 будет видна только плата.
+Открывайте .kicad_pro из полностью распакованной папки.
 Для 3D включите категории «Модели выводные» и «Модели SMD».
+D5 — необязательный TVS, DNP во всех сборках. Его STEP включён, но
+KiCad скрывает DNP в обычном 3D-виде. Для просмотра D5 включите
+«Показывать 3D-модели с пометкой Не устанавливать (DNP)».
 Общая схема: shared/schematic/MeshRepeater.kicad_sch
 У общей схемы нет собственной PCB; физические платы перечислены выше.
 Boardview с номиналами: откройте CAD через File → Open в NexusBV:
-  v1/output/current/MAIN/Mesh_Repeater_v1.28_MAIN_NaIon_COLD.cad
-  v1/output/current/MAIN/Mesh_Repeater_v1.28_MAIN_LTO_2S.cad
+  v1/output/current/MAIN/Mesh_Repeater_v1.37_MAIN_NaIon_COLD.cad
+  v1/output/current/MAIN/Mesh_Repeater_v1.37_MAIN_LTO_2S.cad
+NexusBV показывает двумерные контуры корпусов; STEP-модели смотрите в KiCad.
 NaIon_COLD — натрий с COLD-защитой; LTO_2S — LTO 2S.
 Номиналы соответствуют сборке; DNP означает «не устанавливать».
 Top / Bottom — стороны; номинал виден в Info и карточке компонента.

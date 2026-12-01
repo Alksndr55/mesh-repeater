@@ -6,9 +6,9 @@ import unittest
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from circuit_io import sexpr
+from circuit_io import one, properties, sexpr
 from release_pdf import (PdfEnhancementError, PT_PER_MM, body_bounds, graphic_bounds,
-                         schematic_pages, enhance_schematic_pdf)
+                         schematic_pages, enhance_schematic_pdf, assembly_schematic)
 from pypdf import PdfWriter, PdfReader
 from pypdf.generic import (DictionaryObject, NameObject, DecodedStreamObject)
 
@@ -53,6 +53,23 @@ class PdfBodyTargetTests(unittest.TestCase):
     def test_body_excludes_far_pin_and_contains_stroke(self):
         symbol = sexpr('(symbol (at 50 50 0) (unit 1))')
         self.assertEqual(body_bounds(symbol,sexpr(LIBRARY)),(47.9,48.9,52.1,51.1))
+
+    def test_assembly_replaces_visible_value_fields_for_lto(self):
+        source = self.folder / 'charge.kicad_sch'
+        source.write_text('(kicad_sch (symbol (property "Reference" "R3") (dnp no)'
+                          ' (property "Value" "60.4k 1%" (hide yes))'
+                          ' (property "Value display 1" "60.4k")'
+                          ' (property "Value display 2" "1%")))', encoding='utf-8')
+        bom = self.folder / 'bom.csv'
+        bom.write_text('Board,Reference,Value_LTO_2S,Fit_LTO_2S\nMAIN,R3,118k 1%,yes\n',
+                       encoding='utf-8')
+        dest = self.folder / 'plot'
+        dest.mkdir()
+        projected = assembly_schematic(source, bom, 'MAIN', 'LTO_2S', dest)
+        fields = properties(one(sexpr(projected.read_text('utf-8')), 'symbol'))
+        self.assertEqual(fields['Value'], '118k 1%')
+        self.assertEqual(fields['Value display 1'], '118k 1%')
+        self.assertEqual(fields['Value display 2'], '')
 
     def test_unverified_transforms_fail_closed(self):
         for fields in ('(at 50 50 90) (unit 1)', '(at 50 50 0) (unit 1) (mirror x)',

@@ -2,7 +2,7 @@
   "format_version": 1,
   "leading_product": "v1",
   "decision_policy": "Ведущая схема и разводка — v1. Каноническая native-схема shared создаётся из v1; электрические решения сначала согласуются с v1, затем переносятся в физическое исполнение v2. Разводку не копировать между исполнениями.",
-  "canonical_component_count": 154,
+  "canonical_component_count": 161,
   "net_anchors": {
     "GND": [
       "U12",
@@ -75,6 +75,8 @@
           "C65",
           "C67",
           "C68",
+          "C69",
+          "C70",
           "D1",
           "D2",
           "D3",
@@ -155,7 +157,6 @@
           "R52",
           "R53",
           "R54",
-          "R55",
           "R56",
           "R57",
           "R58",
@@ -176,6 +177,7 @@
           "R73",
           "R75",
           "R76",
+          "R77",
           "SW1",
           "SW2",
           "TH1",
@@ -194,7 +196,12 @@
           "U9",
           "U10",
           "U11",
-          "U12"
+          "U12",
+          "D5",
+          "D6",
+          "D7",
+          "F1",
+          "F2"
         ]
       },
       "physical_overrides": {},
@@ -276,6 +283,8 @@
           "C64",
           "C67",
           "C68",
+          "C69",
+          "C70",
           "D1",
           "D2",
           "D3",
@@ -324,7 +333,6 @@
           "R52",
           "R53",
           "R54",
-          "R55",
           "R56",
           "R57",
           "R58",
@@ -345,6 +353,7 @@
           "R73",
           "R75",
           "R76",
+          "R77",
           "TH1",
           "TP1",
           "TP3",
@@ -357,7 +366,12 @@
           "U9",
           "U10",
           "U11",
-          "U12"
+          "U12",
+          "D5",
+          "D6",
+          "D7",
+          "F1",
+          "F2"
         ],
         "LOGIC": [
           "BT1",
@@ -460,11 +474,11 @@
           "Footprint": "Meshcore:LED_0805_2012Metric__V2_D4"
         },
         "J7": {
-          "Footprint": "Meshcore:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal__V2_J7",
-          "MPN": "JST S2B-XH-A(LF)(SN)",
-          "MPN_NaIon": "JST S2B-XH-A(LF)(SN)",
-          "MPN_NaIon_NoCold": "JST S2B-XH-A(LF)(SN)",
-          "MPN_LTO_2S": "JST S2B-XH-A(LF)(SN)"
+          "Footprint": "Meshcore:Degson_15EDGRC_1x02_P3.50mm",
+          "MPN": "15EDGRC-3.5-02P",
+          "MPN_NaIon": "15EDGRC-3.5-02P",
+          "MPN_NaIon_NoCold": "15EDGRC-3.5-02P",
+          "MPN_LTO_2S": "15EDGRC-3.5-02P"
         },
         "L1": {
           "Footprint": "Meshcore:L_Sumida_CDRH127_LDNP_101MC__V2_L1"
@@ -561,14 +575,14 @@
         },
         "J12": {
           "Value": "LTO",
-          "Footprint": "Meshcore:KLS_XH_L_KLS1_2_50_04_R_Horizontal__V2_J12",
-          "MPN": "KLS L-KLS1-2.50-04-R",
+          "Footprint": "Meshcore:Degson_15EDGRC_1x03_P3.50mm",
+          "MPN": "15EDGRC-3.5-03P",
           "Value_NaIon": "LTO",
           "Value_NaIon_NoCold": "LTO",
           "Value_LTO_2S": "LTO",
-          "MPN_NaIon": "KLS L-KLS1-2.50-04-R",
-          "MPN_NaIon_NoCold": "KLS L-KLS1-2.50-04-R",
-          "MPN_LTO_2S": "KLS L-KLS1-2.50-04-R"
+          "MPN_NaIon": "15EDGRC-3.5-03P",
+          "MPN_NaIon_NoCold": "15EDGRC-3.5-03P",
+          "MPN_LTO_2S": "15EDGRC-3.5-03P"
         },
         "R47": {
           "Footprint": "Meshcore:R_0805_2012Metric__V2_R47"
@@ -680,14 +694,14 @@
         },
         "J8": {
           "Value": "Na-ion",
-          "Footprint": "Meshcore:JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal__V2_J8",
-          "MPN": "JST S2B-XH-A(LF)(SN)",
+          "Footprint": "Meshcore:Degson_15EDGRC_1x02_P3.50mm",
+          "MPN": "15EDGRC-3.5-02P",
           "Value_NaIon": "Na-ion",
           "Value_NaIon_NoCold": "Na-ion",
           "Value_LTO_2S": "Na-ion",
-          "MPN_NaIon": "JST S2B-XH-A(LF)(SN)",
-          "MPN_NaIon_NoCold": "JST S2B-XH-A(LF)(SN)",
-          "MPN_LTO_2S": "JST S2B-XH-A(LF)(SN)"
+          "MPN_NaIon": "15EDGRC-3.5-02P",
+          "MPN_NaIon_NoCold": "15EDGRC-3.5-02P",
+          "MPN_LTO_2S": "15EDGRC-3.5-02P"
         },
         "R72": {
           "Footprint": "Meshcore:R_0805_2012Metric__V2_R72"
@@ -883,6 +897,9 @@
         },
         "R76": {
           "Footprint": "Meshcore:R_0805_2012Metric__V2_R15"
+        },
+        "R77": {
+          "Footprint": "Meshcore:R_0805_2012Metric__V2_R3"
         }
       },
       "extra_components": [
@@ -1052,12 +1069,7 @@
           }
         }
       ],
-      "allowed_extra_nc_pins": [
-        [
-          "J12",
-          "4"
-        ]
-      ],
+      "allowed_extra_nc_pins": [],
       "interconnects": [
         {
           "first": {

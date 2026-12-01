@@ -25,6 +25,9 @@ class BoardviewError(ValueError):
     """Export or verification failed; an existing destination is preserved."""
 
 
+FILTER_CAP_FOOTPRINT = 'Meshcore:CP_Panasonic_EEUFC1C681L_Horizontal'
+
+
 def _require(ok, message):
     if not ok:
         raise BoardviewError(message)
@@ -148,6 +151,51 @@ def _geometry(pad, name, pcbnew):
     return result
 
 
+def _fab_body_edges(footprint, pcbnew):
+    """Return the four local GenCAD edges of the horizontal filter can body, in mm."""
+    if footprint.GetFPIDAsString() != FILTER_CAP_FOOTPRINT:
+        return []
+    _require(abs(footprint.GetOrientationDegrees()) < 1e-5,
+             'Unsupported filter capacitor orientation for boardview body: ' + footprint.GetReference())
+    rects = [graphic for graphic in footprint.GraphicalItems()
+             if graphic.GetLayer() == pcbnew.F_Fab and hasattr(graphic, 'GetShape')
+             and graphic.GetShape() == pcbnew.SHAPE_T_RECT]
+    _require(len(rects) == 1, 'Expected one F.Fab body rectangle: ' + footprint.GetReference())
+    rect = rects[0]
+    origin = footprint.GetPosition()
+    x0, x1 = sorted((pcbnew.ToMM(point.x - origin.x) for point in (rect.GetStart(), rect.GetEnd())))
+    y0, y1 = sorted((-pcbnew.ToMM(point.y - origin.y) for point in (rect.GetStart(), rect.GetEnd())))
+    _require(abs(x1-x0-8) < 1e-5 and abs(y1-y0-20) < 1e-5,
+             'Unexpected 8 x 20 mm filter capacitor body: ' + footprint.GetReference())
+    return [(x0, y0, x1, y0), (x1, y0, x1, y1),
+            (x1, y1, x0, y1), (x0, y1, x0, y0)]
+
+
+def _shape_edges(sections, scale):
+    edges = defaultdict(set)
+    ref = None
+    for _, t in sections:
+        if t[0] == 'SHAPE':
+            ref = t[1]
+        elif t[0] == 'LINE' and ref is not None:
+            a = (float(t[1])*scale, float(t[2])*scale)
+            z = (float(t[3])*scale, float(t[4])*scale)
+            edges[ref].add(_edge(a, z))
+    return edges
+
+
+def _validate_fab_outlines(parsed, native, pcbnew):
+    exported = _shape_edges(parsed['sections']['SHAPES'], parsed['scale'])
+    refs = []
+    for ref, footprint in native.items():
+        body = _fab_body_edges(footprint, pcbnew)
+        if body:
+            expected = {_edge(line[:2], line[2:]) for line in body}
+            _require(expected.issubset(exported[ref]), 'Missing filter capacitor body outline: ' + ref)
+            refs.append(ref)
+    return sorted(refs)
+
+
 def _assembly_metadata(native, assembly_variant, model_path):
     """Select assembly values/fit without removing any physical PCB objects."""
     variant = 'NaIon_COLD' if assembly_variant is None else assembly_variant
@@ -191,8 +239,9 @@ def _repair(text, native, pcbnew, device_values=None):
     _require(parsed['units'] == 'INCH', 'Expected INCH output from native KiCad GenCAD exporter')
     _require(set(parsed['components']) == set(native), 'Native/GenCAD component set differs')
     remaining = {ref: list(fp.Pads()) for ref, fp in native.items()}
+    exported_edges = _shape_edges(parsed['sections']['SHAPES'], parsed['scale'])
     output, newpads, newstacks = [], [], []
-    removed = corrected = 0
+    removed = corrected = added_body_edges = 0
     section = ref = ''
     for line in text.splitlines():
         if line.startswith('$'):
@@ -201,6 +250,12 @@ def _repair(text, native, pcbnew, device_values=None):
         if t and section == '$SHAPES':
             if t[0] == 'SHAPE':
                 ref = t[1]
+                output.append(line)
+                for x0, y0, x1, y1 in _fab_body_edges(native[ref], pcbnew):
+                    if _edge((x0, y0), (x1, y1)) not in exported_edges[ref]:
+                        output.append('LINE ' + ' '.join(format(v / 25.4, '.16g') for v in (x0, y0, x1, y1)))
+                        added_body_edges += 1
+                continue
             elif t[0] == 'PIN':
                 component = parsed['components'][ref]
                 pad = _match(remaining[ref], t, _world(component, t, 25.4), pcbnew, ref)
@@ -255,7 +310,8 @@ def _repair(text, native, pcbnew, device_values=None):
     if newpads:
         result = result.replace('$ENDPADS', '\n'.join(newpads) + '\n$ENDPADS', 1)
         result = result.replace('$ENDPADSTACKS', '\n'.join(newstacks) + '\n$ENDPADSTACKS', 1)
-    return result, {'removed_non_copper_pads': removed, 'repaired_padstacks': corrected}
+    return result, {'removed_non_copper_pads': removed, 'repaired_padstacks': corrected,
+                    'fab_body_edges_added': added_body_edges}
 
 
 def _normalize_units(text):
@@ -339,6 +395,7 @@ def _validate(text, board, native, pcbnew, device_values=None):
     parsed = _parse(text)
     _require(parsed['units'] == 'THOU', 'Boardview must use THOU')
     _require(set(parsed['components']) == set(native), 'Component reference set mismatch')
+    filter_cap_bodies = _validate_fab_outlines(parsed, native, pcbnew)
     nodes = Counter(parsed['nodes'])
     expected_nodes = Counter()
     nodes_by_pin = defaultdict(set)
@@ -435,7 +492,8 @@ def _validate(text, board, native, pcbnew, device_values=None):
             'signal_nodes': sum(nodes.values()), 'nets': len({net for _, _, net in nodes}),
             'tracks': sum(native_tracks.values()), 'vias': sum(native_vias.values()),
             'outline_segments': sum(native_edges.values()), 'duplicate_pad_numbers': duplicates,
-            'component_values': {ref: fp.GetValue() for ref, fp in sorted(native.items())}}
+            'component_values': {ref: fp.GetValue() for ref, fp in sorted(native.items())},
+            'filter_cap_body_outlines': filter_cap_bodies}
 
 
 def _worker(pcb_path, cad_path, kicad_cli, *, assembly_variant=None, model_path=None):
