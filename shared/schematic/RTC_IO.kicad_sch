@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "DS3231M / разъёмы")
-		(date "2026-12-01")
-		(rev "v1.37 / v2.20")
+		(date "2026-12-21")
+		(rev "v1.37 / v2.22")
 		(comment 1 "Общая электрическая схема; ведущая версия v1")
 	)
 	(lib_symbols
@@ -8617,7 +8617,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Проверять OSF; снять после установки времени."
+	(text "После установки времени сбросьте флаг OSF.\n\nJ3 — 1 питание 3,3 В, 2 GND, 3 SCL, 4 SDA.\nJ5 — 1 GND, 2 питание 3,3 В, 3 TX, 4 RX."
 		(exclude_from_sim no)
 		(at 15.24 157.48 0)
 		(effects
@@ -8628,12 +8628,12 @@
 		)
 		(uuid "06c9f1fc-b514-4175-a577-462244498909")
 	)
-	(text "J4.6: резерв 3,3 В постоянно; J4.7: питание через Q2."
+	(text "J4.4 — RX модуля GPS, J4.5 — TX. J4.6 — постоянные 3,3 В, J4.7 — питание через Q2, J4.8 — GND."
 		(exclude_from_sim no)
 		(at 240.03 204.47 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -8641,7 +8641,7 @@
 	)
 	(text "SOT-23"
 		(exclude_from_sim no)
-		(at 270.51 76.2 0)
+		(at 261.62 76.2 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -8649,12 +8649,12 @@
 		)
 		(uuid "0a162530-85d9-49aa-aff5-1754299bc563")
 	)
-	(text "T114 V2.1 P3: порядок контактов; корпус кабеля проверить."
+	(text "J4 — Molex 53261-0871. Восемь контактов с шагом 1,25 мм. Со стороны деталей контакт 1 справа."
 		(exclude_from_sim no)
 		(at 240.03 223.52 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -8665,7 +8665,7 @@
 		(at 240.03 210.82 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -8673,7 +8673,7 @@
 	)
 	(text "AO3401A"
 		(exclude_from_sim no)
-		(at 270.51 73.66 0)
+		(at 261.62 73.66 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -8725,12 +8725,12 @@
 	)
 	(text "CL21B104KBCNNNC"
 		(exclude_from_sim no)
-		(at 41.91 66.04 0)
+		(at 34.29 66.04 0)
 		(effects
 			(font
 				(size 0.95 0.95)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "28590f52-6790-41a4-8b38-5159e217336e")
 	)
@@ -8745,7 +8745,7 @@
 		)
 		(uuid "36338684-09ce-4314-847e-58654ea3038b")
 	)
-	(text "DS3231M / CR2032, разъёмы и экран"
+	(text "DS3231MZ+, CR2032, GPS и разъёмы"
 		(exclude_from_sim no)
 		(at 15.24 15.24 0)
 		(effects
@@ -8766,7 +8766,7 @@
 		)
 		(uuid "3ec484ab-6336-4c50-9e32-e951b8c29f63")
 	)
-	(text "v1.37 / v2.20 / 2026-12-01 / инженерный прототип"
+	(text "v1.37 / v2.22 / 2026-12-21 / инженерный прототип"
 		(exclude_from_sim no)
 		(at 15.24 21.59 0)
 		(effects
@@ -8779,7 +8779,7 @@
 	)
 	(text "0805"
 		(exclude_from_sim no)
-		(at 248.92 85.09 0)
+		(at 248.92 83.82 0)
 		(effects
 			(font
 				(size 0.95 0.95)
@@ -8788,7 +8788,7 @@
 		)
 		(uuid "49017f32-4808-42df-877d-4d5393bedbd0")
 	)
-	(text "CR2032: без зарядки. Установить после пайки."
+	(text "После пайки вставьте CR2032 плюсом наружу. Подзарядки нет."
 		(exclude_from_sim no)
 		(at 15.24 132.08 0)
 		(effects
@@ -8843,12 +8843,12 @@
 		)
 		(uuid "66417c66-f49e-46ec-8d3d-c2237aea0e00")
 	)
-	(text "J4.1 / .3: внутренние подтяжки L76K; .2 PPS не используется."
+	(text "Контакты J4.1, J4.2 и J4.3 на плате не подключены."
 		(exclude_from_sim no)
 		(at 240.03 217.17 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -8949,12 +8949,12 @@
 	)
 	(text "0805"
 		(exclude_from_sim no)
-		(at 41.91 68.58 0)
+		(at 34.29 68.58 0)
 		(effects
 			(font
 				(size 0.95 0.95)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "bbae7e05-3d19-4848-91f8-c45ca766adc0")
 	)
@@ -9003,7 +9003,7 @@
 	)
 	(text "RC0805FR-07100KL"
 		(exclude_from_sim no)
-		(at 248.92 82.55 0)
+		(at 248.92 81.9 0)
 		(effects
 			(font
 				(size 0.95 0.95)
@@ -9048,7 +9048,7 @@
 		(at 240.03 199.39 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -11585,7 +11585,7 @@
 		(dnp no)
 		(uuid "42f13467-c716-5090-a721-a62052e811c8")
 		(property "Reference" "Q3"
-			(at 270.51 87.63 0)
+			(at 261.62 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11595,7 +11595,7 @@
 			)
 		)
 		(property "Value" "2N7002K"
-			(at 270.51 90.17 0)
+			(at 261.62 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14615,25 +14615,25 @@
 		(dnp no)
 		(uuid "b49fae99-2d69-5785-83ef-4414ca0232f1")
 		(property "Reference" "C27"
-			(at 41.91 59.69 0)
+			(at 34.29 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "100nF 50V X7R"
-			(at 41.91 62.23 0)
+			(at 34.29 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Meshcore:C_0805_2012Metric"
@@ -14939,7 +14939,7 @@
 		(dnp no)
 		(uuid "c6bfd62c-ee67-5ecb-9387-477aced380b6")
 		(property "Reference" "Q2"
-			(at 270.51 41.91 0)
+			(at 261.62 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14949,7 +14949,7 @@
 			)
 		)
 		(property "Value" "AO3401A"
-			(at 270.51 44.45 0)
+			(at 261.62 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

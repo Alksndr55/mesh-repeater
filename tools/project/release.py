@@ -580,6 +580,13 @@ class Product:
         portable_config['products'] = {self.key: self.spec}
         portable_config.pop('managed_by_thread', None)
         members['project.json'] = json_bytes(portable_config)
+        if 'AGENTS.md' in members:
+            # Keep the hardware workflow, omit the private workspace's thread and state.
+            notes = members['AGENTS.md'].decode('utf-8-sig').split('<!-- ai-bridge:codex-state -->')[0]
+            local_thread = self.config.get('managed_by_thread')
+            if local_thread:
+                notes = ''.join(line for line in notes.splitlines(True) if local_thread not in line)
+            members['AGENTS.md'] = (notes.rstrip() + '\n').encode('utf-8')
         for path, expected in exports['artifacts_sha256'].items():
             file = self.output / path
             require(file.is_file() and digest(file) == expected, 'Export changed: ' + path)
@@ -603,6 +610,10 @@ class Product:
         members['RELEASE_README_RU.txt'] = (
             'Mesh Repeater ' + self.version + '\n\n'
             'Полностью распакуйте ZIP в обычную папку перед открытием файлов.\n'
+            + ''.join('Инструкция по сборке: ' + path + '\n'
+                      for path in self.spec.get('documents', [])
+                      if '/docs/' in path and '_Assembly_R' in path and path.endswith('.pdf'))
+            + 'Выберите аккумулятор на странице 2. Перед подключением USB снимите J11.\n'
             'Portable NexusBV 0.9 для Windows 10/11 x64 включён; установка не требуется.\n'
             'Запустите START_NaIon_COLD.cmd или START_LTO_2S.cmd в корне пакета.\n'
             'Для v2 выберите плату в меню. CAD и PDF выбранной платы откроются вместе.\n'
@@ -649,6 +660,7 @@ class Product:
                     'source_sha256': check['source_sha256'], 'local_dependencies': self.dependencies,
                     'external_standard_models': sorted(self.standard_models),
                     'package_transformations': ['project.json selects only this product and omits local chat metadata',
+                        'AGENTS.md omits private workspace state and local chat identifiers',
                         'shared PDF and verification entry points alias the current product run bytes',
                         'two battery-specific launchers use package-relative NexusBV, CAD and PDF paths'],
                     'files': {p: {'sha256': hashlib.sha256(raw).hexdigest(), 'bytes': len(raw)}

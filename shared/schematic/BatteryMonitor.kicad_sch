@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "INA219 / батарея и ток")
-		(date "2026-12-01")
-		(rev "v1.37 / v2.20")
+		(date "2026-12-21")
+		(rev "v1.37 / v2.22")
 		(comment 1 "Общая электрическая схема; ведущая версия v1")
 	)
 	(lib_symbols
@@ -9002,12 +9002,12 @@
 		)
 		(uuid "090a0d07-523e-5905-ad8c-d094a4812e06")
 	)
-	(text "CN3722 FB/BAT sense остаются до R71 на BAT_SYS; EN и BAT_ADC — от BAT."
+	(text "CN3722 измеряет напряжение на BAT_SYS. Делитель EN и вход BAT_ADC подключены к BAT."
 		(exclude_from_sim no)
 		(at 20.32 193.04 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9028,7 +9028,7 @@
 		(at 20.32 185.42 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9129,7 +9129,7 @@
 		)
 		(uuid "7e34bfa6-0ca7-5770-913b-7c89ba404938")
 	)
-	(text "v1.37 / v2.20 / 2026-12-01 / инженерный прототип"
+	(text "v1.37 / v2.22 / 2026-12-21 / инженерный прототип"
 		(exclude_from_sim no)
 		(at 15.24 21.59 0)
 		(effects
@@ -9140,18 +9140,18 @@
 		)
 		(uuid "9e51ce78-4190-5b3c-bbb3-71a7a1536c95")
 	)
-	(text "VS: SYS_3V3 после J11; при снятой J11 питание от USB через Nice!Nano и NT2."
+	(text "INA219 питается от SYS_3V3 после J11. При снятой J11 питание от USB поступает через Nice!Nano."
 		(exclude_from_sim no)
 		(at 20.32 177.8 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "a4f76959-fecf-5864-a136-02a733848278")
 	)
-	(text "BAT: J8.1 / J12.1"
+	(text "BAT после F1"
 		(exclude_from_sim no)
 		(at 220.98 50.8 0)
 		(effects
@@ -9172,12 +9172,12 @@
 		)
 		(uuid "c0404b4a-d6ef-5edf-b0b9-74a1096900db")
 	)
-	(text "Балансиры подключены к ячейкам напрямую: их токи не входят в основной ток INA219."
+	(text "Токи балансира и делителей EN и BAT_ADC обходят шунт R71."
 		(exclude_from_sim no)
 		(at 20.32 200.66 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9193,12 +9193,12 @@
 		)
 		(uuid "dc3615fe-bd26-5a59-840f-add6ccf94e33")
 	)
-	(text "A1=A0=GND: адрес 0x40. SDA/SCL — существующий I2C NiceNano."
+	(text "A1 и A0 подключены к GND. Адрес INA219 на шине I²C — 0x40."
 		(exclude_from_sim no)
 		(at 20.32 170.18 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9215,7 +9215,7 @@
 		)
 		(uuid "ebb6bc7b-6fdf-5198-9ced-bbdf3f2436a3")
 	)
-	(text "EN / BAT_ADC / балансиры: до R71"
+	(text "EN и BAT_ADC со стороны BAT"
 		(exclude_from_sim no)
 		(at 220.98 58.42 0)
 		(effects

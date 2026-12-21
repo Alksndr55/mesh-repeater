@@ -21,9 +21,12 @@ def main():
     for product_id, product in config['products'].items():
         if product_id not in ('v1', 'v2') or not re.fullmatch(re.escape(product_id) + r'\.\d{2,}', product['version']):
             raise ValueError(f"Invalid version for {product_id}: {product['version']}")
+        if product.get('board_date'):
+            date.fromisoformat(product['board_date'])
     changes = []
     for product_id, product in config['products'].items():
         version = product['version']
+        board_date = product.get('board_date', config.get('date'))
         seen = set()
         for board in product['boards']:
             folder = (ROOT / board['project']).parent
@@ -33,8 +36,14 @@ def main():
                 seen.add(path)
                 before = path.read_text('utf-8')
                 after = re.sub(r'\(rev "[^"\n]*"\)', f'(rev "{version}")', before)
-                if config.get('date'):
-                    after = re.sub(r'\(date "[^"\n]*"\)', f'(date "{config["date"]}")', after)
+                if board_date:
+                    after = re.sub(r'\(date "[^"\n]*"\)', f'(date "{board_date}")', after)
+                if path.suffix == '.kicad_sch' and board_date:
+                    # The engineering footer is a free text item, separate from the title block.
+                    after = re.sub(r'(\(text ")(?:S4\.\d+|V2\.0-A\d+|v[12]\.\d{2,}) / \d{4}-\d\d-\d\d / инженерный прототип"',
+                                   lambda m: m[1]+version+' / '+board_date+' / инженерный прототип"', after)
+                    after = re.sub(r'(\(text "Mesh Repeater )(?:2\.0|v2\.\d{2,})( — (?:POWER|LOGIC) / межплатные соединения")',
+                                   lambda m: m[1]+version+m[2], after)
                 if path.suffix == '.kicad_pcb':
                     # Only board graphic text is changed, never pads, tracks or zones.
                     def label(match):
@@ -60,8 +69,8 @@ def main():
                     if key in model and model[key] != version:
                         model[key] = version
                         modified = True
-                if 'date' in model and config.get('date') and model['date'] != config['date']:
-                    model['date'] = config['date']
+                if 'date' in model and board_date and model['date'] != board_date:
+                    model['date'] = board_date
                     modified = True
                 if modified:
                     changes.append({'path': model_path.relative_to(ROOT).as_posix(), 'metadata_only': True})
@@ -72,8 +81,8 @@ def main():
                 before = asset_path.read_text('utf-8')
                 asset = json.loads(before)
                 asset.update(revision=version, board_sha256=hashlib.sha256(pcb_after.encode()).hexdigest())
-                if config.get('date'):
-                    asset['date'] = config['date']
+                if board_date:
+                    asset['date'] = board_date
                 after = json.dumps(asset, ensure_ascii=False, indent=2) + '\n'
                 if json.loads(before) != asset:
                     changes.append({'path': asset_path.relative_to(ROOT).as_posix(), 'metadata_only': True})

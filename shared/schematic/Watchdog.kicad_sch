@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "ATtiny13A / watchdog")
-		(date "2026-12-01")
-		(rev "v1.37 / v2.20")
+		(date "2026-12-21")
+		(rev "v1.37 / v2.22")
 		(comment 1 "Общая электрическая схема; ведущая версия v1")
 	)
 	(lib_symbols
@@ -8622,13 +8622,13 @@
 		(at 15.24 152.4 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.5 1.5)
 			)
 			(justify left)
 		)
 		(uuid "00b23ac4-645b-4d9e-92b4-edeba6607228")
 	)
-	(text "ATtiny13A — внешний watchdog из пользовательского проекта"
+	(text "ATtiny13A — аппаратный контроль зависаний, watchdog v1.00"
 		(exclude_from_sim no)
 		(at 15.24 15.24 0)
 		(effects
@@ -8661,12 +8661,12 @@
 		)
 		(uuid "3a7f8e99-1ce8-404f-a53d-9e9f900259dc")
 	)
-	(text "Плата питается сама: питание цели от программатора отключить. Для ISP снять R37."
+	(text "При записи через J10 питание от программатора отключите. R37 ставьте после записи на обесточенную плату."
 		(exclude_from_sim no)
 		(at 15.24 167.64 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.5 1.5)
 			)
 			(justify left)
 		)
@@ -8720,7 +8720,7 @@
 		(at 15.24 137.16 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.5 1.5)
 			)
 			(justify left)
 		)
@@ -8737,18 +8737,18 @@
 		)
 		(uuid "9214ac14-c363-40a2-838f-874b371728ce")
 	)
-	(text "J10: стандартный AVR ISP, уровни 3,3 В; SCK ≤ 10 кГц после установки fuse."
+	(text "J10 — AVR ISP, уровни 3,3 В. Для программирования используйте частоту SCK не выше 10 кГц."
 		(exclude_from_sim no)
 		(at 15.24 160.02 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.5 1.5)
 			)
 			(justify left)
 		)
 		(uuid "935f2c4d-010f-4d29-bed5-31729a0f0888")
 	)
-	(text "DS1021-2X5SF11-B"
+	(text "Три пары из DS1021-2X5SF11-B"
 		(exclude_from_sim no)
 		(at 220.98 110.49 0)
 		(effects
@@ -8768,12 +8768,12 @@
 		)
 		(uuid "95934d60-32fb-4d70-a790-aae4202766bd")
 	)
-	(text "BOD следит за SYS_3V3; порог EN батареи не меняется. Проверить восстановление и ток сна."
+	(text "BOD следит за питанием SYS_3V3. Порог отключения по напряжению батареи задаёт делитель EN."
 		(exclude_from_sim no)
 		(at 15.24 190.5 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.5 1.5)
 			)
 			(justify left)
 		)
@@ -8822,18 +8822,18 @@
 		)
 		(uuid "b3f716b9-d6ed-4bcf-8071-61456b5f05f1")
 	)
-	(text "Сначала FLASH, затем LFUSE=0x7B / HFUSE=0xFB: 128 кГц, SUT ≈64 мс, BOD 2,7 В."
+	(text "Сначала запишите watchdog.hex, затем LFUSE = 0x73 и HFUSE = 0xFB. Частота 128 кГц, SUT = 00, BOD 2,7 В."
 		(exclude_from_sim no)
 		(at 15.24 175.26 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.5 1.5)
 			)
 			(justify left)
 		)
 		(uuid "b7a91862-d77c-4a83-953b-c7e54fa02e46")
 	)
-	(text "v1.37 / v2.20 / 2026-12-01 / инженерный прототип"
+	(text "v1.37 / v2.22 / 2026-12-21 / инженерный прототип"
 		(exclude_from_sim no)
 		(at 15.24 21.59 0)
 		(effects
@@ -8854,7 +8854,7 @@
 		)
 		(uuid "cad266b0-e47c-47ba-bf6f-7556acd28fa3")
 	)
-	(text "2 x 3 / 2.54 mm"
+	(text "2 × 3 / 2,54 мм"
 		(exclude_from_sim no)
 		(at 220.98 113.03 0)
 		(effects
@@ -8875,23 +8875,23 @@
 		)
 		(uuid "e2119331-589c-4c5b-b01b-874c72cde9d4")
 	)
-	(text "Прошивка: watchdog/main.c. Штатное молчание радио более ≈3 ч также вызовет сброс."
+	(text "J10 — 1 MISO, 2 питание 3,3 В, 3 SCK, 4 MOSI, 5 RESET, 6 GND. Квадратная площадка — контакт 1."
 		(exclude_from_sim no)
 		(at 15.24 182.88 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.5 1.5)
 			)
 			(justify left)
 		)
 		(uuid "e687a274-4b77-4789-ba93-f81c4978aa27")
 	)
-	(text "Нет импульсов TXEN: 1350 тактов WDT по 8 с ≈ 3 ч; затем RESET ≈ 1 с."
+	(text "Если передач нет около трёх часов (1350 периодов WDT по 8 с), контроллер получает импульс RESET около 1 с."
 		(exclude_from_sim no)
 		(at 15.24 144.78 0)
 		(effects
 			(font
-				(size 1.15 1.15)
+				(size 1.5 1.5)
 			)
 			(justify left)
 		)

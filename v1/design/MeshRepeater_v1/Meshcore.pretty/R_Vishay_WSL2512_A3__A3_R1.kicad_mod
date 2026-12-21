@@ -39,7 +39,7 @@
 			)
 		)
 	)
-	(property "Description" "Base 0.28 ohm 1% 0.5W current shunt, unchanged for both batteries. Thermal option adds R56 upstream. CN3722 CSP senses upstream of R56, BAT downstream of R1; Kelvin connections. Cold ~96mA; warm ~665mA with three parallel AO3401A; bypass/no thermal nominal 714mA."
+	(property "Description" "Base 0.28 ohm 1% 1W current shunt, unchanged for both batteries. Thermal option adds R56 upstream. CN3722 CSP senses upstream of R56, BAT_SYS downstream of R1; Kelvin connections. Cold ~96mA; warm ~665mA with three parallel AO3401A; bypass/no thermal nominal 714mA."
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
@@ -72,7 +72,7 @@
 			)
 		)
 	)
-	(property "LCSC" "C5710536"
+	(property "LCSC" ""
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)
@@ -226,7 +226,7 @@
 			)
 		)
 	)
-	(property "Package" "2512 / 6.3 x 3.2 mm"
+	(property "Package" "2512 / 1 W"
 		(at 0 0 180)
 		(layer "F.SilkS")
 		(hide yes)

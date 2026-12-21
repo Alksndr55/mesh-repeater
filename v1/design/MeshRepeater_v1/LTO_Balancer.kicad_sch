@@ -8628,9 +8628,9 @@
 		)
 		(uuid "0257d022-25f1-4ab5-86c8-8b6e1ff6dddb")
 	)
-	(text "LMV431AIM5/NOPB / LTO only"
+	(text "LMV431AIM5/NOPB"
 		(exclude_from_sim no)
-		(at 96.52 118.11 0)
+		(at 114.3 118.11 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -8638,7 +8638,7 @@
 		)
 		(uuid "113f8219-76ef-493e-ae64-de1d45f504ed")
 	)
-	(text "MPN TBD / 47nF X7R 16V / LTO only"
+	(text "47 нФ, 16 В, X7R"
 		(exclude_from_sim no)
 		(at 135.89 101.6 0)
 		(effects
@@ -8649,7 +8649,7 @@
 		)
 		(uuid "12bb86e0-f0f7-40b1-9ef9-3bc9142be2d2")
 	)
-	(text "RC0805FR-07120KL / LTO only"
+	(text "RC0805FR-07120KL"
 		(exclude_from_sim no)
 		(at 219.71 83.82 0)
 		(effects
@@ -8671,12 +8671,12 @@
 		)
 		(uuid "22a52f62-a80e-413f-8ceb-c1081e58ec8a")
 	)
-	(text "RC0805FR-072K49L / LTO only"
+	(text "RC0805FR-072K49L"
 		(exclude_from_sim no)
-		(at 219.71 101.6 0)
+		(at 219.075 101.6 0)
 		(effects
 			(font
-				(size 0.95 0.95)
+				(size 0.87 0.87)
 			)
 			(justify left)
 		)
@@ -8684,7 +8684,7 @@
 	)
 	(text "SOT-23-5"
 		(exclude_from_sim no)
-		(at 259.08 120.65 0)
+		(at 276.86 120.65 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -8692,18 +8692,18 @@
 		)
 		(uuid "340781a0-7fc8-4357-826f-e3b4446868cb")
 	)
-	(text "RC0805FR-072K49L / LTO only"
+	(text "RC0805FR-072K49L"
 		(exclude_from_sim no)
-		(at 57.15 101.6 0)
+		(at 56.515 101.6 0)
 		(effects
 			(font
-				(size 0.95 0.95)
+				(size 0.87 0.87)
 			)
 			(justify left)
 		)
 		(uuid "34c2a35a-35b3-4611-8591-b08960ee5425")
 	)
-	(text "RC0805FR-07100KL / LTO only"
+	(text "RC0805FR-07100KL"
 		(exclude_from_sim no)
 		(at 219.71 125.73 0)
 		(effects
@@ -8716,7 +8716,7 @@
 	)
 	(text "SOT-23-5"
 		(exclude_from_sim no)
-		(at 96.52 120.65 0)
+		(at 114.3 120.65 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -8757,7 +8757,7 @@
 		)
 		(uuid "63d172d0-ed66-4792-bee5-298f3160901e")
 	)
-	(text "1 x 3 / 2.54 mm"
+	(text "1 × 3 / 3,5 мм"
 		(exclude_from_sim no)
 		(at 30.48 194.31 0)
 		(effects
@@ -8789,18 +8789,18 @@
 		)
 		(uuid "792d106a-b349-4a31-bcd6-857c2ea6924a")
 	)
-	(text "S4.15: отдельной защиты ячеек и защиты от перенапряжения нет."
+	(text "Балансир выравнивает напряжения ячеек. Отключения при перезаряде нет. Диоды подавляют кратковременные выбросы."
 		(exclude_from_sim no)
 		(at 86.36 207.01 0)
 		(effects
 			(font
-				(size 1.2 1.2)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "8a65d8fc-c47e-4691-8cd1-772527bcd97d")
 	)
-	(text "S4.22 / 2026-10-24 / инженерный прототип"
+	(text "v1.37 / 2026-12-01 / инженерный прототип"
 		(exclude_from_sim no)
 		(at 15.24 21.59 0)
 		(effects
@@ -8822,7 +8822,7 @@
 		)
 		(uuid "97d5243a-e5dc-4d28-b8c9-38d88a72d378")
 	)
-	(text "MPN TBD / 47nF X7R 16V / LTO only"
+	(text "47 нФ, 16 В, X7R"
 		(exclude_from_sim no)
 		(at 298.45 101.6 0)
 		(effects
@@ -8838,13 +8838,13 @@
 		(at 86.36 198.12 0)
 		(effects
 			(font
-				(size 1.2 1.2)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "9d035a3b-3527-4807-a152-c3680300be62")
 	)
-	(text "RC0805FR-072RL / LTO only"
+	(text "RC0805FR-072RL"
 		(exclude_from_sim no)
 		(at 100.33 66.04 0)
 		(effects
@@ -8855,18 +8855,18 @@
 		)
 		(uuid "9f269dec-90a6-4d79-a450-c057c558ac1a")
 	)
-	(text "Плата: балансир под общей крышкой. Отдельные линии к J12: 1 PACK+ / 2 MID / 3 PACK-."
+	(text "У J12 три контакта. 1 — плюс, 2 — средняя точка, 3 — минус. На средний провод поставьте F2 и D7."
 		(exclude_from_sim no)
 		(at 86.36 224.79 0)
 		(effects
 			(font
-				(size 1.2 1.2)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "a18b3658-e8a3-4968-a2b4-2f56f176bac9")
 	)
-	(text "RC0805FR-07120KL / LTO only"
+	(text "RC0805FR-07120KL"
 		(exclude_from_sim no)
 		(at 57.15 83.82 0)
 		(effects
@@ -8882,7 +8882,7 @@
 		(at 86.36 189.23 0)
 		(effects
 			(font
-				(size 1.2 1.2)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -8899,9 +8899,9 @@
 		)
 		(uuid "a9019a44-a86b-445f-8ee0-45ec865d2067")
 	)
-	(text "LMV431AIM5/NOPB / LTO only"
+	(text "LMV431AIM5/NOPB"
 		(exclude_from_sim no)
-		(at 259.08 118.11 0)
+		(at 276.86 118.11 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -8909,7 +8909,7 @@
 		)
 		(uuid "aa94dbea-4fa6-446d-9c13-37d52488e328")
 	)
-	(text "RC0805FR-072RL / LTO only"
+	(text "RC0805FR-072RL"
 		(exclude_from_sim no)
 		(at 262.89 66.04 0)
 		(effects
@@ -8931,7 +8931,7 @@
 		)
 		(uuid "ba38fe42-cc54-4ae8-8e52-e95fd42ff5a9")
 	)
-	(text "DS1021-1X40SF11-B / LTO only"
+	(text "15EDGVC-3.5-03P"
 		(exclude_from_sim no)
 		(at 30.48 191.77 0)
 		(effects
@@ -8941,7 +8941,7 @@
 		)
 		(uuid "be092417-94ad-44df-9f03-54984e600197")
 	)
-	(text "RC0805FR-07100KL / LTO only"
+	(text "RC0805FR-07100KL"
 		(exclude_from_sim no)
 		(at 57.15 125.73 0)
 		(effects
@@ -8952,23 +8952,23 @@
 		)
 		(uuid "cc5886ea-ef00-48e7-b197-89a1a760cbf4")
 	)
-	(text "Балласт R47/R51 = 2R по выбору пользователя; ток LMV431 на углах допусков не ограничен до 15 мА."
+	(text "При R47 и R51 по 2 Ом разброс параметров может привести к току LMV431A выше 15 мА."
 		(exclude_from_sim no)
 		(at 86.36 215.9 0)
 		(effects
 			(font
-				(size 1.2 1.2)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
 		(uuid "ceee95bd-7359-4235-abf8-cf1da46fcdd5")
 	)
-	(text "Na-ion: R3=60,4k / R4=100k / C30=12pF. LTO: 118k / 100k / 6,8pF. Допуск R: 1%."
+	(text "Na-ion — R3 60,4 кОм, C30 12 пФ. LTO — R3 118 кОм, C30 6,8 пФ. В обоих случаях R4 100 кОм, R77 0 Ом."
 		(exclude_from_sim no)
 		(at 86.36 180.34 0)
 		(effects
 			(font
-				(size 1.3 1.3)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -9007,12 +9007,12 @@
 		)
 		(uuid "f9552137-445e-4700-a397-f5a9e9f45e4e")
 	)
-	(text "Na-ion: этот лист не запаивать. LTO 2S: запаять все компоненты этого листа."
+	(text "Для LTO 2S запаяйте все детали на этом листе. Для Na-ion этот узел не паять."
 		(exclude_from_sim no)
 		(at 86.36 171.45 0)
 		(effects
 			(font
-				(size 1.3 1.3)
+				(size 1.27 1.27)
 			)
 			(justify left)
 		)
@@ -10150,7 +10150,7 @@
 		(dnp no)
 		(uuid "5296ea59-908a-5455-b180-96cbc4db20f0")
 		(property "Reference" "U8"
-			(at 96.52 81.28 0)
+			(at 110.49 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10160,7 +10160,7 @@
 			)
 		)
 		(property "Value" "LMV431A"
-			(at 96.52 83.82 0)
+			(at 110.49 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12774,7 +12774,7 @@
 		(dnp no)
 		(uuid "fa971b56-321f-5f37-abc1-d4a82ab7c76a")
 		(property "Reference" "U9"
-			(at 259.08 81.28 0)
+			(at 273.05 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12784,7 +12784,7 @@
 			)
 		)
 		(property "Value" "LMV431A"
-			(at 259.08 83.82 0)
+			(at 273.05 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

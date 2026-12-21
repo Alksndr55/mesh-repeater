@@ -27,7 +27,7 @@
 			)
 		)
 	)
-	(property "Datasheet" ""
+	(property "Datasheet" "https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L"
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
@@ -38,7 +38,7 @@
 			)
 		)
 	)
-	(property "Description" "Optional cold-current series shunt 1.8 ohm 1%, in series with R1 0.28 ohm. Cold CC approximately96mA, dissipation approximately16.6mW. LTO or no-thermal build: fit0R jumper here; R1 stays0.28ohm."
+	(property "Description" "Cold shunt 1.8 ohm 1% in 2512; base nominal cold current unchanged. No-COLD/LTO fit 0R 2512 jumper. R1 remains 0.28 ohm; no electrical value change."
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
@@ -61,9 +61,10 @@
 			)
 		)
 	)
-	(property "MPN" "RC0805FR-071R8L"
+	(property "MPN" "RC2512FK-071R8L"
 		(at 0 0 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "a643fbc7-0341-4d12-ad5b-aab478efce4f")
 		(effects
 			(font
@@ -74,6 +75,7 @@
 	(property "Vendor" "Danomsk / Yageo"
 		(at 0 0 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "c04983b0-c8b1-46b5-a7df-10a76ae13dd2")
 		(effects
 			(font
@@ -81,9 +83,10 @@
 			)
 		)
 	)
-	(property "Vendor URL" "https://www.danomsk.ru/shop/6-rezistory/86-rezistory-postoyannye/268-rezistory-chip-0805/140061-chip-0805-1-8-1-rc0805fr-071r8l-yageo/"
+	(property "Vendor URL" ""
 		(at 0 0 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "c25a7188-d28f-42ad-afb3-87c3cea6670c")
 		(effects
 			(font
@@ -94,6 +97,7 @@
 	(property "Fit_NaIon" "yes"
 		(at 0 0 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "d6e43372-6140-413f-8e31-9f819d71a5cb")
 		(effects
 			(font
@@ -104,6 +108,7 @@
 	(property "Fit_LTO_2S" "yes"
 		(at 0 0 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "7cea13e9-722e-46f3-a611-e16d39a9203f")
 		(effects
 			(font
@@ -111,9 +116,10 @@
 			)
 		)
 	)
-	(property "Value_NaIon" "1.8 ohm 1% 0.125W"
+	(property "Value_NaIon" "1.8R 1% 1W"
 		(at 0 0 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "c4300d90-0426-490d-8cac-bfb047b6b242")
 		(effects
 			(font
@@ -124,6 +130,7 @@
 	(property "Value_LTO_2S" "0R jumper"
 		(at 0 0 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "5f928064-44ca-460a-9cce-b472e3e52ef8")
 		(effects
 			(font
@@ -134,6 +141,7 @@
 	(property "Assembly" "Na-ion cold option: FIT; LTO 2S: 0R JUMPER"
 		(at 0 0 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "eef8e6fe-cdc1-4d5d-b377-e952a49f790d")
 		(effects
 			(font
@@ -144,6 +152,7 @@
 	(property "Nominal" "Na:1.8R\nLTO:0R"
 		(at 0 0 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "b0c973cd-aaf4-4911-a2d0-cf6d5cfff5a8")
 		(effects
 			(font
@@ -151,9 +160,10 @@
 			)
 		)
 	)
-	(property "MPN_NaIon" "RC0805FR-071R8L"
+	(property "MPN_NaIon" "RC2512FK-071R8L"
 		(at 0 0 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "bfb1c608-11ae-49bb-af83-7ef19b6ae5c2")
 		(effects
 			(font
@@ -161,9 +171,10 @@
 			)
 		)
 	)
-	(property "MPN_LTO_2S" "RC0805JR-070RL"
+	(property "MPN_LTO_2S" "RC2512JK-070RL"
 		(at 0 0 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "eca13b39-e4c9-4cd6-9566-167021a876fa")
 		(effects
 			(font
@@ -174,6 +185,7 @@
 	(property "LCSC" ""
 		(at 0 0 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "daa536c6-b270-429d-a726-1807e3857b4b")
 		(effects
 			(font
@@ -184,6 +196,7 @@
 	(property "Fit_NaIon_NoCold" "yes"
 		(at 0 0 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "91d82803-e812-4697-8f4e-a793b6fcd891")
 		(effects
 			(font
@@ -194,6 +207,7 @@
 	(property "Value_NaIon_NoCold" "0R jumper"
 		(at 0 0 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "93b2638a-078f-4a64-aec5-c3e4aad85ddf")
 		(effects
 			(font
@@ -201,9 +215,10 @@
 			)
 		)
 	)
-	(property "MPN_NaIon_NoCold" "RC0805JR-070RL"
+	(property "MPN_NaIon_NoCold" "RC2512JK-070RL"
 		(at 0 0 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "7851b2d6-ce10-43a4-a0a3-5ceac4ebc964")
 		(effects
 			(font

@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "Mesh Repeater")
-		(date "2026-12-01")
-		(rev "v1.37 / v2.20")
+		(date "2026-12-21")
+		(rev "v1.37 / v2.22")
 		(comment 1 "Общая электрическая схема; ведущая версия v1")
 	)
 	(lib_symbols
@@ -8639,9 +8639,9 @@
 		)
 		(uuid "036a0772-2ddb-4529-b299-b504f1c41d31")
 	)
-	(text "Kelvin: CSP до R56; BAT после R1"
+	(text "Kelvin\nCSP до R56\nBAT после R1"
 		(exclude_from_sim no)
-		(at 173.99 59.69 0)
+		(at 179.07 59.69 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -8663,7 +8663,7 @@
 	)
 	(text "WSL2512R2800FEA"
 		(exclude_from_sim no)
-		(at 257.81 50.8 0)
+		(at 254 50.8 0)
 		(effects
 			(font
 				(size 0.95 0.95)
@@ -8717,7 +8717,7 @@
 	)
 	(text "2512 / 1 W"
 		(exclude_from_sim no)
-		(at 257.81 53.34 0)
+		(at 254 53.34 0)
 		(effects
 			(font
 				(size 0.95 0.95)
@@ -8725,7 +8725,7 @@
 		)
 		(uuid "1d17e710-4760-40e5-b853-32633e22b3a8")
 	)
-	(text "TEMP: защита\nотключена по заданию."
+	(text "R9 = 10 кОм.\nTEMP без датчика."
 		(exclude_from_sim no)
 		(at 181.61 144.78 0)
 		(effects
@@ -8824,7 +8824,7 @@
 		)
 		(uuid "4b795826-69d6-43a6-85d7-9a8830c649a7")
 	)
-	(text "DS1021-1X40SF11-B"
+	(text "15EDGVC-3.5-02P"
 		(exclude_from_sim no)
 		(at 328.93 107.95 0)
 		(effects
@@ -8889,7 +8889,7 @@
 		)
 		(uuid "5aae892f-f4ed-4638-83c1-217e781ac6aa")
 	)
-	(text "1 x 2 / 2.54 mm"
+	(text "1 × 2 / 3,5 мм"
 		(exclude_from_sim no)
 		(at 25.4 59.69 0)
 		(effects
@@ -8899,9 +8899,9 @@
 		)
 		(uuid "5abd697b-e56b-4f78-95cf-e4d0a85d8c3e")
 	)
-	(text "Na-ion: R3 60,4k / R4 100k; C30 12pF; CV тип.3,878 В, расч.max3,982 В\nLTO 2S: R3 118k / R4 100k; C30 6,8pF; CV тип.5,273 В, расч.max5,452 В\n1%; ТКС ±100 ppm/°C, ΔT=65°C. Установившийся режим; выбросы не учтены."
+	(text "Na-ion — R3 60,4 кОм, C30 12 пФ. Заряд 3,878 В, до 3,982 В.\nLTO — R3 118 кОм, C30 6,8 пФ. Заряд 5,273 В, до 5,452 В.\nВ обоих случаях R4 100 кОм, R77 0 Ом. Допуск 1%, ТКС ±100 ppm/°C.\nДля расчёта принят перепад 65 °C. Выбросы не учтены."
 		(exclude_from_sim no)
-		(at 304.8 119.38 0)
+		(at 304.8 121.92 0)
 		(effects
 			(font
 				(size 1.05 1.05)
@@ -8943,7 +8943,7 @@
 		)
 		(uuid "71146fbb-c9ac-43c5-b915-e788442272a1")
 	)
-	(text "DS1021-1X40SF11-B"
+	(text "15EDGVC-3.5-02P"
 		(exclude_from_sim no)
 		(at 25.4 57.15 0)
 		(effects
@@ -8964,9 +8964,9 @@
 		)
 		(uuid "7fb561c3-d662-47f6-95eb-730b178de443")
 	)
-	(text "RC2512FK-071R8L"
+	(text "1,8 Ом / 0 Ом"
 		(exclude_from_sim no)
-		(at 207.01 50.8 0)
+		(at 209.55 50.8 0)
 		(effects
 			(font
 				(size 0.95 0.95)
@@ -9028,7 +9028,7 @@
 		)
 		(uuid "8d83cdb4-58c3-4294-9c00-1d72bc5670d8")
 	)
-	(text "v1.37 / v2.20 / 2026-12-01 / инженерный прототип"
+	(text "v1.37 / v2.22 / 2026-12-21 / инженерный прототип"
 		(exclude_from_sim no)
 		(at 15.24 21.59 0)
 		(effects
@@ -9039,7 +9039,7 @@
 		)
 		(uuid "91273f98-4155-4738-9ee3-2765122fb979")
 	)
-	(text "Панель 12 В.\nХолодный Voc ≤ 24 В."
+	(text "Панель 12 В. На холоде Voc ≤ 24 В.\nНа J7 контакт 1 — плюс, 2 — минус."
 		(exclude_from_sim no)
 		(at 20.32 163.83 0)
 		(effects
@@ -9050,7 +9050,7 @@
 		)
 		(uuid "92dfd703-5037-4af9-8bcb-bdcb534794a1")
 	)
-	(text "1 x 2 / 2.54 mm"
+	(text "1 × 2 / 3,5 мм"
 		(exclude_from_sim no)
 		(at 328.93 110.49 0)
 		(effects
@@ -9167,7 +9167,7 @@
 		)
 		(uuid "af472d50-a210-4708-b2f1-1ba9413c1f91")
 	)
-	(text "01. Солнечная зарядка CN3722 / аккумулятор Na-ion 1S"
+	(text "01. Солнечный зарядник CN3722 для Na-ion 1S и LTO 2S"
 		(exclude_from_sim no)
 		(at 15.24 15.24 0)
 		(effects
@@ -9361,12 +9361,12 @@
 		)
 		(uuid "e682ac98-e7a7-47c8-ac0d-33d637bed145")
 	)
-	(text "Na-ion / опция: R56 = 1,8 Ом; холод ≈ 96 мА; тепло ≈ 665 мА. Управление: лист 7.\nLTO / без опции: R56 = 0 Ом; узел листа 7 не ставить. R1 = 0,28 Ом: ток ≈ 714 мА, максимум ≈ 784 мА."
+	(text "R56 нужен всегда. Для Na-ion с COLD поставьте 1,8 Ом. На холоде ток около 96 мА, в тепле около 665 мА.\nДля Na-ion без COLD и LTO ставьте 0 Ом. При R1 = 0,28 Ом предел около 714 мА (до 784 мА), при слабом солнце ток ниже."
 		(exclude_from_sim no)
-		(at 101.6 181.61 0)
+		(at 101.6 184.15 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.18 1.18)
 			)
 			(justify left)
 		)
